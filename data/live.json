@@ -8,18 +8,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:10:55.880Z"
+    "fetched_at": "2026-08-15T06:21:44.150Z"
   },
   "adobe-spectrum": {
-    "stars": 15787,
-    "open_issues": 569,
-    "last_commit_at": "2026-08-14T06:10:00Z",
+    "stars": 15794,
+    "open_issues": 570,
+    "last_commit_at": "2026-08-15T01:56:28Z",
     "contributors_count": 518,
     "latest_release_tag": "react-aria-components@1.20.0",
     "latest_release_at": "2026-07-31T17:11:02Z",
     "npm_weekly_downloads": 1015305,
     "npm_package_size_kb": 105,
-    "fetched_at": "2026-08-14T07:10:56.382Z"
+    "fetched_at": "2026-08-15T06:21:44.651Z"
   },
   "adjust-atlas": {
     "stars": null,
@@ -30,7 +30,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:11:16.952Z"
+    "fetched_at": "2026-08-15T06:21:46.554Z"
   },
   "alaska-airlines": {
     "stars": 1,
@@ -41,18 +41,18 @@
     "latest_release_at": "2026-08-07T16:45:22Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:11:17.709Z"
+    "fetched_at": "2026-08-15T06:21:47.275Z"
   },
   "alibaba-ant-design": {
-    "stars": 99079,
-    "open_issues": 1102,
-    "last_commit_at": "2026-08-14T06:25:16Z",
+    "stars": 99086,
+    "open_issues": 1105,
+    "last_commit_at": "2026-08-14T11:45:01Z",
     "contributors_count": 2749,
     "latest_release_tag": "6.6.0",
     "latest_release_at": "2026-08-10T09:00:04Z",
     "npm_weekly_downloads": 3621277,
     "npm_package_size_kb": 441,
-    "fetched_at": "2026-08-14T07:11:19.086Z"
+    "fetched_at": "2026-08-15T06:21:48.475Z"
   },
   "amplify-ui": {
     "stars": 1140,
@@ -63,7 +63,7 @@
     "latest_release_at": "2026-07-28T11:25:55Z",
     "npm_weekly_downloads": 366656,
     "npm_package_size_kb": 154,
-    "fetched_at": "2026-08-14T07:11:23.523Z"
+    "fetched_at": "2026-08-15T06:21:49.683Z"
   },
   "apple-developer-design-guidelines": {
     "stars": null,
@@ -74,7 +74,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:11:28.615Z"
+    "fetched_at": "2026-08-15T06:21:51.264Z"
   },
   "aragon-ui": {
     "stars": 343,
@@ -85,7 +85,7 @@
     "latest_release_at": "2021-08-17T14:24:08Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:11:29.115Z"
+    "fetched_at": "2026-08-15T06:21:51.765Z"
   },
   "artsy-palette": {
     "stars": 222,
@@ -96,7 +96,7 @@
     "latest_release_at": "2026-06-24T14:09:44Z",
     "npm_weekly_downloads": 7108,
     "npm_package_size_kb": 68,
-    "fetched_at": "2026-08-14T07:11:30.526Z"
+    "fetched_at": "2026-08-15T06:21:53.034Z"
   },
   "astro-uxds": {
     "stars": null,
@@ -107,7 +107,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 11283,
     "npm_package_size_kb": 0,
-    "fetched_at": "2026-08-14T07:11:34.029Z"
+    "fetched_at": "2026-08-15T06:21:54.651Z"
   },
   "at-uikit": {
     "stars": 2318,
@@ -117,8 +117,8 @@
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 217,
-    "npm_package_size_kb": 61,
-    "fetched_at": "2026-08-14T07:12:04.257Z"
+    "npm_package_size_kb": 62,
+    "fetched_at": "2026-08-15T06:21:55.685Z"
   },
   "atlassian-design-system": {
     "stars": null,
@@ -129,7 +129,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 605269,
     "npm_package_size_kb": 1,
-    "fetched_at": "2026-08-14T07:12:15.382Z"
+    "fetched_at": "2026-08-15T06:21:57.316Z"
   },
   "aurora-government-of-canada": {
     "stars": 94,
@@ -140,7 +140,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:12:17.902Z"
+    "fetched_at": "2026-08-15T06:21:58.180Z"
   },
   "autoguru-overdrive": {
     "stars": 49,
@@ -151,18 +151,18 @@
     "latest_release_at": "2026-08-12T23:15:43Z",
     "npm_weekly_downloads": 942,
     "npm_package_size_kb": 110,
-    "fetched_at": "2026-08-14T07:12:19.984Z"
+    "fetched_at": "2026-08-15T06:21:59.882Z"
   },
   "aws-cloudscape-design-system": {
     "stars": 2629,
-    "open_issues": 204,
-    "last_commit_at": "2026-08-14T05:49:27Z",
+    "open_issues": 205,
+    "last_commit_at": "2026-08-14T14:55:13Z",
     "contributors_count": 87,
-    "latest_release_tag": "3.0.1345",
-    "latest_release_at": "2026-08-12T14:07:53Z",
+    "latest_release_tag": "3.0.1347",
+    "latest_release_at": "2026-08-14T09:38:43Z",
     "npm_weekly_downloads": 118182,
-    "npm_package_size_kb": 222,
-    "fetched_at": "2026-08-14T07:12:27.570Z"
+    "npm_package_size_kb": 225,
+    "fetched_at": "2026-08-15T06:22:10.814Z"
   },
   "backpack-skyscanner": {
     "stars": 543,
@@ -173,7 +173,7 @@
     "latest_release_at": "2026-08-04T08:08:02Z",
     "npm_weekly_downloads": 7230,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:12:35.551Z"
+    "fetched_at": "2026-08-15T06:22:19.089Z"
   },
   "bbc-gel-global-experience-language": {
     "stars": 48,
@@ -184,7 +184,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:12:44.898Z"
+    "fetched_at": "2026-08-15T06:22:23.783Z"
   },
   "bento-ds": {
     "stars": 145,
@@ -194,30 +194,30 @@
     "latest_release_tag": "v0.23.6",
     "latest_release_at": "2026-07-29T10:15:37Z",
     "npm_weekly_downloads": 479,
-    "npm_package_size_kb": 357,
-    "fetched_at": "2026-08-14T07:12:46.281Z"
+    "npm_package_size_kb": 340,
+    "fetched_at": "2026-08-15T06:22:25.390Z"
   },
   "blueprint": {
-    "stars": 21989,
-    "open_issues": 964,
-    "last_commit_at": "2026-08-14T04:50:35Z",
+    "stars": 21990,
+    "open_issues": 962,
+    "last_commit_at": "2026-08-15T00:01:31Z",
     "contributors_count": 465,
     "latest_release_tag": "@blueprintjs/labs@6.4.4",
     "latest_release_at": "2026-07-28T17:56:34Z",
     "npm_weekly_downloads": 483773,
     "npm_package_size_kb": 89,
-    "fetched_at": "2026-08-14T07:13:20.180Z"
+    "fetched_at": "2026-08-15T06:22:26.978Z"
   },
   "bold-bridge-design-system": {
     "stars": 81,
-    "open_issues": 52,
-    "last_commit_at": "2026-08-11T17:38:50Z",
+    "open_issues": 51,
+    "last_commit_at": "2026-08-14T17:30:34Z",
     "contributors_count": 56,
     "latest_release_tag": "v1.2.0",
     "latest_release_at": "2026-06-01T20:53:20Z",
     "npm_weekly_downloads": 202,
-    "npm_package_size_kb": 246,
-    "fetched_at": "2026-08-14T07:13:25.683Z"
+    "npm_package_size_kb": 244,
+    "fetched_at": "2026-08-15T06:22:28.529Z"
   },
   "bolt-design-system": {
     "stars": null,
@@ -228,7 +228,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:13:29.139Z"
+    "fetched_at": "2026-08-15T06:22:30.421Z"
   },
   "braid-design-system": {
     "stars": 1570,
@@ -239,7 +239,7 @@
     "latest_release_at": "2026-08-12T00:02:53Z",
     "npm_weekly_downloads": 14828,
     "npm_package_size_kb": 142,
-    "fetched_at": "2026-08-14T07:13:29.852Z"
+    "fetched_at": "2026-08-15T06:22:31.075Z"
   },
   "british-gas-nucleus": {
     "stars": 4,
@@ -250,7 +250,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:13:32.823Z"
+    "fetched_at": "2026-08-15T06:22:35.241Z"
   },
   "buzzvil-design-system": {
     "stars": null,
@@ -261,7 +261,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:13:34.245Z"
+    "fetched_at": "2026-08-15T06:22:36.586Z"
   },
   "cedar": {
     "stars": 51,
@@ -272,18 +272,18 @@
     "latest_release_at": "2026-06-08T23:49:08Z",
     "npm_weekly_downloads": 2635,
     "npm_package_size_kb": 96,
-    "fetched_at": "2026-08-14T07:13:34.746Z"
+    "fetched_at": "2026-08-15T06:22:37.086Z"
   },
   "chakra-ui": {
-    "stars": 40576,
-    "open_issues": 18,
-    "last_commit_at": "2026-08-11T16:54:40Z",
+    "stars": 40577,
+    "open_issues": 20,
+    "last_commit_at": "2026-08-14T16:39:42Z",
     "contributors_count": 814,
     "latest_release_tag": "@chakra-ui/panda-preset@3.36.1",
     "latest_release_at": "2026-07-19T14:32:22Z",
     "npm_weekly_downloads": 1739277,
-    "npm_package_size_kb": 296,
-    "fetched_at": "2026-08-14T07:13:38.905Z"
+    "npm_package_size_kb": 293,
+    "fetched_at": "2026-08-15T06:22:38.961Z"
   },
   "city-of-boston-fleet": {
     "stars": 22,
@@ -294,7 +294,7 @@
     "latest_release_at": "2026-03-05T19:23:17Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:13:43.356Z"
+    "fetched_at": "2026-08-15T06:22:40.381Z"
   },
   "cloudflare": {
     "stars": 1293,
@@ -305,7 +305,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:13:44.702Z"
+    "fetched_at": "2026-08-15T06:22:41.586Z"
   },
   "co-op-experience-library": {
     "stars": null,
@@ -316,18 +316,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 448,
     "npm_package_size_kb": 7,
-    "fetched_at": "2026-08-14T07:13:46.075Z"
+    "fetched_at": "2026-08-15T06:22:42.791Z"
   },
   "contentful-forma-36": {
     "stars": 362,
-    "open_issues": 35,
-    "last_commit_at": "2026-08-14T06:45:50Z",
+    "open_issues": 27,
+    "last_commit_at": "2026-08-15T02:35:11Z",
     "contributors_count": 162,
     "latest_release_tag": "@contentful/f36-components@6.19.0",
     "latest_release_at": "2026-08-12T06:56:33Z",
     "npm_weekly_downloads": 110533,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:01.909Z"
+    "npm_package_size_kb": 168,
+    "fetched_at": "2026-08-15T06:22:43.811Z"
   },
   "decathlon-design-system-vitamin": {
     "stars": 288,
@@ -338,7 +338,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 108,
     "npm_package_size_kb": 8,
-    "fetched_at": "2026-08-14T07:14:04.598Z"
+    "fetched_at": "2026-08-15T06:22:49.650Z"
   },
   "decentraland-ui": {
     "stars": 210,
@@ -349,7 +349,7 @@
     "latest_release_at": "2026-02-03T11:13:09Z",
     "npm_weekly_downloads": 3102,
     "npm_package_size_kb": 162,
-    "fetched_at": "2026-08-14T07:14:15.682Z"
+    "fetched_at": "2026-08-15T06:22:51.684Z"
   },
   "dell-design-system": {
     "stars": null,
@@ -360,7 +360,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:22.163Z"
+    "fetched_at": "2026-08-15T06:22:53.162Z"
   },
   "denmark-common-design-system": {
     "stars": 52,
@@ -371,7 +371,7 @@
     "latest_release_at": "2026-01-28T16:19:11Z",
     "npm_weekly_downloads": 3037,
     "npm_package_size_kb": 20,
-    "fetched_at": "2026-08-14T07:14:22.664Z"
+    "fetched_at": "2026-08-15T06:22:53.663Z"
   },
   "duet": {
     "stars": null,
@@ -381,8 +381,8 @@
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 4890,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:24.779Z"
+    "npm_package_size_kb": 22,
+    "fetched_at": "2026-08-15T06:22:55.436Z"
   },
   "duolingo": {
     "stars": null,
@@ -393,7 +393,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:25.418Z"
+    "fetched_at": "2026-08-15T06:22:56.526Z"
   },
   "ebay-evo": {
     "stars": null,
@@ -404,18 +404,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:25.918Z"
+    "fetched_at": "2026-08-15T06:22:57.027Z"
   },
   "elastic-ui-framework": {
     "stars": 6343,
-    "open_issues": 206,
-    "last_commit_at": "2026-08-14T07:06:28Z",
+    "open_issues": 208,
+    "last_commit_at": "2026-08-15T06:17:18Z",
     "contributors_count": 315,
     "latest_release_tag": "@elastic/eslint-plugin-eui@2.16.0",
     "latest_release_at": "2026-08-10T14:24:55Z",
     "npm_weekly_downloads": 424072,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:26.418Z"
+    "npm_package_size_kb": 915,
+    "fetched_at": "2026-08-15T06:22:57.528Z"
   },
   "engie-fluid-design-system": {
     "stars": null,
@@ -425,8 +425,8 @@
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 1409,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:28.092Z"
+    "npm_package_size_kb": 56,
+    "fetched_at": "2026-08-15T06:23:07.152Z"
   },
   "enel": {
     "stars": null,
@@ -437,7 +437,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:28.818Z"
+    "fetched_at": "2026-08-15T06:23:08.965Z"
   },
   "enigma-boundless": {
     "stars": 239,
@@ -447,19 +447,19 @@
     "latest_release_tag": "1.1.0",
     "latest_release_at": "2017-06-06T04:49:06Z",
     "npm_weekly_downloads": 77,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:29.318Z"
+    "npm_package_size_kb": 18,
+    "fetched_at": "2026-08-15T06:23:09.466Z"
   },
   "esri-calcite": {
     "stars": 373,
-    "open_issues": 991,
-    "last_commit_at": "2026-08-14T04:56:09Z",
+    "open_issues": 1001,
+    "last_commit_at": "2026-08-15T05:52:15Z",
     "contributors_count": 77,
     "latest_release_tag": "@esri/calcite-components-react@5.1.2",
     "latest_release_at": "2026-07-03T00:19:48Z",
     "npm_weekly_downloads": 264184,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:30.977Z"
+    "npm_package_size_kb": 4,
+    "fetched_at": "2026-08-15T06:23:11.310Z"
   },
   "brand-estonia": {
     "stars": null,
@@ -470,7 +470,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:32.379Z"
+    "fetched_at": "2026-08-15T06:23:13.049Z"
   },
   "evergreen": {
     "stars": 12425,
@@ -480,8 +480,8 @@
     "latest_release_tag": "v7.1.9",
     "latest_release_at": "2023-06-21T19:59:06Z",
     "npm_weekly_downloads": 14107,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:32.879Z"
+    "npm_package_size_kb": 245,
+    "fetched_at": "2026-08-15T06:23:13.550Z"
   },
   "firefox-photon-design-system": {
     "stars": null,
@@ -492,43 +492,43 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:34.373Z"
+    "fetched_at": "2026-08-15T06:23:15.139Z"
   },
   "flowbite-design-system": {
-    "stars": 9320,
+    "stars": 9319,
     "open_issues": 257,
     "last_commit_at": "2026-06-27T08:36:12Z",
     "contributors_count": 100,
     "latest_release_tag": "v4.0.2",
     "latest_release_at": "2026-05-13T17:27:25Z",
     "npm_weekly_downloads": 595304,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:34.874Z"
+    "npm_package_size_kb": 29,
+    "fetched_at": "2026-08-15T06:23:15.639Z"
   },
   "fluent-ui": {
-    "stars": 20210,
-    "open_issues": 749,
-    "last_commit_at": "2026-08-13T22:04:47Z",
-    "contributors_count": 965,
+    "stars": 20214,
+    "open_issues": 752,
+    "last_commit_at": "2026-08-14T19:05:22Z",
+    "contributors_count": 966,
     "latest_release_tag": "@fluentui/react-virtualizer_v9.0.0-alpha.113",
     "latest_release_at": "2026-05-26T12:09:24Z",
     "npm_weekly_downloads": 416285,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:36.243Z"
+    "npm_package_size_kb": 311,
+    "fetched_at": "2026-08-15T06:23:17.192Z"
   },
   "foundation": {
-    "stars": 29787,
+    "stars": 29788,
     "open_issues": 80,
     "last_commit_at": "2025-01-21T22:11:53Z",
     "contributors_count": 1335,
     "latest_release_tag": "v6.9.0",
     "latest_release_at": "2024-09-27T20:00:30Z",
     "npm_weekly_downloads": 104890,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:37.769Z"
+    "npm_package_size_kb": 35,
+    "fetched_at": "2026-08-15T06:23:27.891Z"
   },
   "french-government-design-system": {
-    "stars": 386,
+    "stars": 387,
     "open_issues": 161,
     "last_commit_at": "2026-08-12T12:34:21Z",
     "contributors_count": 31,
@@ -536,7 +536,7 @@
     "latest_release_at": "2026-08-12T12:49:10Z",
     "npm_weekly_downloads": 22473,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:39.231Z"
+    "fetched_at": "2026-08-15T06:23:29.640Z"
   },
   "futurelearn-pattern-library": {
     "stars": null,
@@ -547,18 +547,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:40.746Z"
+    "fetched_at": "2026-08-15T06:23:32.609Z"
   },
   "github-primer": {
-    "stars": 3884,
-    "open_issues": 86,
-    "last_commit_at": "2026-08-13T22:17:04Z",
+    "stars": 3885,
+    "open_issues": 85,
+    "last_commit_at": "2026-08-15T00:03:58Z",
     "contributors_count": 245,
     "latest_release_tag": "@primer/react@38.35.1",
     "latest_release_at": "2026-08-11T13:43:13Z",
     "npm_weekly_downloads": 53501,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:41.246Z"
+    "npm_package_size_kb": 37,
+    "fetched_at": "2026-08-15T06:23:33.110Z"
   },
   "gitlab-design-system-pajamas": {
     "stars": null,
@@ -568,8 +568,8 @@
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 66891,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:42.627Z"
+    "npm_package_size_kb": 169,
+    "fetched_at": "2026-08-15T06:23:37.285Z"
   },
   "goodbarber-design-system": {
     "stars": null,
@@ -580,29 +580,29 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:43.211Z"
+    "fetched_at": "2026-08-15T06:23:38.182Z"
   },
   "google-material-design": {
-    "stars": 11166,
-    "open_issues": 177,
-    "last_commit_at": "2026-08-11T20:23:04Z",
+    "stars": 11167,
+    "open_issues": 178,
+    "last_commit_at": "2026-08-14T21:35:58Z",
     "contributors_count": 143,
     "latest_release_tag": "v2.5.0",
     "latest_release_at": "2026-07-15T14:38:06Z",
     "npm_weekly_downloads": 132665,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:43.711Z"
+    "fetched_at": "2026-08-15T06:23:38.683Z"
   },
   "gov-uk-design-system": {
-    "stars": 1439,
-    "open_issues": 433,
-    "last_commit_at": "2026-08-13T10:27:07Z",
+    "stars": 1440,
+    "open_issues": 430,
+    "last_commit_at": "2026-08-14T12:15:59Z",
     "contributors_count": 109,
     "latest_release_tag": "v6.4.0",
     "latest_release_at": "2026-07-16T10:22:48Z",
     "npm_weekly_downloads": 247678,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:45.126Z"
+    "npm_package_size_kb": 11,
+    "fetched_at": "2026-08-15T06:23:40.560Z"
   },
   "gympass-yoga": {
     "stars": 246,
@@ -612,19 +612,19 @@
     "latest_release_tag": "@gympass/yoga@7.144.5",
     "latest_release_at": "2026-08-10T18:39:57Z",
     "npm_weekly_downloads": 1168,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:46.513Z"
+    "npm_package_size_kb": 157,
+    "fetched_at": "2026-08-15T06:23:42.330Z"
   },
   "hashicorp-helios": {
     "stars": 511,
-    "open_issues": 45,
-    "last_commit_at": "2026-08-13T23:09:35Z",
+    "open_issues": 42,
+    "last_commit_at": "2026-08-15T00:17:17Z",
     "contributors_count": 52,
-    "latest_release_tag": "@hashicorp/design-system-components@6.4.0",
-    "latest_release_at": "2026-07-09T22:05:35Z",
+    "latest_release_tag": "@hashicorp/flight-icons@5.1.0",
+    "latest_release_at": "2026-08-14T17:53:48Z",
     "npm_weekly_downloads": 22127,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:48.114Z"
+    "fetched_at": "2026-08-15T06:23:44.002Z"
   },
   "heroku-purple3": {
     "stars": null,
@@ -635,7 +635,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:49.927Z"
+    "fetched_at": "2026-08-15T06:23:45.814Z"
   },
   "helsinki-design-system": {
     "stars": 194,
@@ -646,18 +646,18 @@
     "latest_release_at": "2026-07-17T11:00:26Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:50.428Z"
+    "fetched_at": "2026-08-15T06:23:46.315Z"
   },
   "hpe-design-system": {
     "stars": 60,
-    "open_issues": 948,
-    "last_commit_at": "2026-08-13T23:07:50Z",
+    "open_issues": 957,
+    "last_commit_at": "2026-08-14T16:50:32Z",
     "contributors_count": 46,
     "latest_release_tag": "hpe-design-tokens@2.2.3",
     "latest_release_at": "2026-03-18T17:20:54Z",
     "npm_weekly_downloads": 37648,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:51.826Z"
+    "npm_package_size_kb": 174,
+    "fetched_at": "2026-08-15T06:23:47.771Z"
   },
   "hubspot-canvas": {
     "stars": 33,
@@ -668,7 +668,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:53.445Z"
+    "fetched_at": "2026-08-15T06:23:49.311Z"
   },
   "hudl-design-system": {
     "stars": null,
@@ -679,18 +679,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:54.725Z"
+    "fetched_at": "2026-08-15T06:23:50.594Z"
   },
   "carbon": {
-    "stars": 9352,
-    "open_issues": 1069,
-    "last_commit_at": "2026-08-14T06:34:05Z",
-    "contributors_count": 675,
+    "stars": 9356,
+    "open_issues": 1060,
+    "last_commit_at": "2026-08-15T02:49:29Z",
+    "contributors_count": 678,
     "latest_release_tag": "v11.114.0",
     "latest_release_at": "2026-08-12T18:55:38Z",
     "npm_weekly_downloads": 154622,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:55.226Z"
+    "fetched_at": "2026-08-15T06:23:51.095Z"
   },
   "intuit-harmony": {
     "stars": null,
@@ -701,18 +701,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:56.776Z"
+    "fetched_at": "2026-08-15T06:23:52.591Z"
   },
   "italia-design-system": {
     "stars": 356,
-    "open_issues": 130,
-    "last_commit_at": "2026-08-11T09:35:25Z",
+    "open_issues": 131,
+    "last_commit_at": "2026-08-14T09:51:20Z",
     "contributors_count": 41,
     "latest_release_tag": "v3.0.0-beta.4",
     "latest_release_at": "2026-08-04T08:09:14Z",
     "npm_weekly_downloads": 10995,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:57.277Z"
+    "npm_package_size_kb": 293,
+    "fetched_at": "2026-08-15T06:23:53.092Z"
   },
   "inps-sirio": {
     "stars": 18,
@@ -723,29 +723,29 @@
     "latest_release_at": "2026-07-03T12:56:09Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:14:59.053Z"
+    "fetched_at": "2026-08-15T06:23:54.732Z"
   },
   "jb-design-system": {
     "stars": 9,
     "open_issues": 0,
-    "last_commit_at": "2026-08-13T22:16:53Z",
+    "last_commit_at": "2026-08-15T00:32:29Z",
     "contributors_count": 4,
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 342,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:00.260Z"
+    "npm_package_size_kb": 1,
+    "fetched_at": "2026-08-15T06:23:55.887Z"
   },
   "jetbrains-ring-ui": {
     "stars": 3786,
-    "open_issues": 12,
-    "last_commit_at": "2026-08-13T15:41:44Z",
+    "open_issues": 7,
+    "last_commit_at": "2026-08-14T18:39:00Z",
     "contributors_count": 219,
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 69972,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:01.841Z"
+    "fetched_at": "2026-08-15T06:23:57.588Z"
   },
   "jobber": {
     "stars": null,
@@ -756,18 +756,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 24452,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:03.968Z"
+    "fetched_at": "2026-08-15T06:23:59.258Z"
   },
   "just-eat-takeaway-com-pie-design-system": {
     "stars": 40,
-    "open_issues": 14,
-    "last_commit_at": "2026-08-13T16:16:40Z",
+    "open_issues": 11,
+    "last_commit_at": "2026-08-14T13:23:29Z",
     "contributors_count": 46,
-    "latest_release_tag": "@justeattakeaway/pie-thumbnail@0.8.38",
-    "latest_release_at": "2026-08-13T14:15:38Z",
+    "latest_release_tag": "@justeattakeaway/pie-storybook@1.89.1",
+    "latest_release_at": "2026-08-14T08:57:58Z",
     "npm_weekly_downloads": 4593,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:04.777Z"
+    "fetched_at": "2026-08-15T06:24:00.352Z"
   },
   "kaizen": {
     "stars": 175,
@@ -778,29 +778,29 @@
     "latest_release_at": "2026-08-14T06:04:02Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:06.115Z"
+    "fetched_at": "2026-08-15T06:24:01.933Z"
   },
   "kolibri": {
     "stars": 275,
-    "open_issues": 218,
-    "last_commit_at": "2026-08-14T07:13:17Z",
+    "open_issues": 221,
+    "last_commit_at": "2026-08-15T02:49:25Z",
     "contributors_count": 43,
     "latest_release_tag": "4.3.0",
     "latest_release_at": "2026-08-04T07:12:11Z",
     "npm_weekly_downloads": 5787,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:07.479Z"
+    "npm_package_size_kb": 17,
+    "fetched_at": "2026-08-15T06:24:03.167Z"
   },
   "kontur": {
     "stars": 270,
     "open_issues": 142,
-    "last_commit_at": "2026-08-14T07:03:01Z",
+    "last_commit_at": "2026-08-14T07:38:24Z",
     "contributors_count": 232,
     "latest_release_tag": "@skbkontur/react-ui@5.0.16",
     "latest_release_at": "2025-04-04T05:22:51Z",
     "npm_weekly_downloads": 18182,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:08.798Z"
+    "fetched_at": "2026-08-15T06:24:04.608Z"
   },
   "korea-design-system": {
     "stars": 262,
@@ -811,7 +811,7 @@
     "latest_release_at": "2026-01-12T04:18:17Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:10.356Z"
+    "fetched_at": "2026-08-15T06:24:06.174Z"
   },
   "kiwi-com-orbit": {
     "stars": 1439,
@@ -821,8 +821,8 @@
     "latest_release_tag": "@kiwicom/orbit-components@27.7.0",
     "latest_release_at": "2025-10-31T08:42:39Z",
     "npm_weekly_downloads": 261367,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:11.540Z"
+    "npm_package_size_kb": 230,
+    "fetched_at": "2026-08-15T06:24:07.255Z"
   },
   "lexicon": {
     "stars": 242,
@@ -833,7 +833,7 @@
     "latest_release_at": "2026-01-07T14:31:40Z",
     "npm_weekly_downloads": 3579,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:13.007Z"
+    "fetched_at": "2026-08-15T06:24:09.013Z"
   },
   "louder-than-ten-manual": {
     "stars": null,
@@ -844,7 +844,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:14.291Z"
+    "fetched_at": "2026-08-15T06:24:10.730Z"
   },
   "mail-ru-group-paradigm": {
     "stars": null,
@@ -855,18 +855,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:14.792Z"
+    "fetched_at": "2026-08-15T06:24:11.230Z"
   },
   "mantine": {
-    "stars": 31554,
-    "open_issues": 55,
+    "stars": 31563,
+    "open_issues": 57,
     "last_commit_at": "2026-08-11T07:00:21Z",
     "contributors_count": 778,
     "latest_release_tag": "9.5.1",
     "latest_release_at": "2026-08-02T07:53:10Z",
     "npm_weekly_downloads": 2325508,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:15.293Z"
+    "npm_package_size_kb": 157,
+    "fetched_at": "2026-08-15T06:24:11.731Z"
   },
   "marvel-styleguide": {
     "stars": null,
@@ -877,29 +877,29 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:16.723Z"
+    "fetched_at": "2026-08-15T06:24:13.132Z"
   },
   "material-minimal": {
-    "stars": 24258,
+    "stars": 24256,
     "open_issues": 26,
     "last_commit_at": "2026-03-24T12:10:47Z",
     "contributors_count": 121,
     "latest_release_tag": "9.3.0",
     "latest_release_at": "2025-12-08T08:16:44Z",
     "npm_weekly_downloads": 12729,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:17.224Z"
+    "npm_package_size_kb": 34,
+    "fetched_at": "2026-08-15T06:24:13.633Z"
   },
   "materializecss": {
     "stars": 989,
     "open_issues": 51,
-    "last_commit_at": "2026-08-13T14:19:15Z",
+    "last_commit_at": "2026-08-14T17:43:11Z",
     "contributors_count": 376,
     "latest_release_tag": "v2.3.3",
     "latest_release_at": "2026-04-12T14:37:57Z",
     "npm_weekly_downloads": 5915,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:18.708Z"
+    "npm_package_size_kb": 37,
+    "fetched_at": "2026-08-15T06:24:15.216Z"
   },
   "mesh-design-system": {
     "stars": null,
@@ -910,7 +910,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:20.293Z"
+    "fetched_at": "2026-08-15T06:24:16.898Z"
   },
   "mixpanel-design-system": {
     "stars": null,
@@ -921,7 +921,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:21.032Z"
+    "fetched_at": "2026-08-15T06:24:17.822Z"
   },
   "mongodb-design-system": {
     "stars": 272,
@@ -931,8 +931,8 @@
     "latest_release_tag": "@leafygreen-ui/descendants@3.1.1",
     "latest_release_at": "2026-07-21T20:46:33Z",
     "npm_weekly_downloads": 52788,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:21.533Z"
+    "npm_package_size_kb": 42,
+    "fetched_at": "2026-08-15T06:24:18.322Z"
   },
   "monzo-tone-of-voice": {
     "stars": null,
@@ -943,7 +943,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:23.262Z"
+    "fetched_at": "2026-08-15T06:24:19.941Z"
   },
   "morningstar-design-system": {
     "stars": null,
@@ -954,7 +954,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:23.763Z"
+    "fetched_at": "2026-08-15T06:24:20.442Z"
   },
   "mozilla-protocol": {
     "stars": 294,
@@ -964,8 +964,8 @@
     "latest_release_tag": "v21.0.0",
     "latest_release_at": "2025-05-02T20:19:11Z",
     "npm_weekly_downloads": 1729,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:24.264Z"
+    "npm_package_size_kb": 10,
+    "fetched_at": "2026-08-15T06:24:20.942Z"
   },
   "nationbuilder-radius": {
     "stars": null,
@@ -976,18 +976,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:25.764Z"
+    "fetched_at": "2026-08-15T06:24:22.560Z"
   },
   "nhs-uk-service-manual": {
     "stars": 681,
-    "open_issues": 51,
-    "last_commit_at": "2026-08-13T16:27:23Z",
+    "open_issues": 54,
+    "last_commit_at": "2026-08-14T15:15:58Z",
     "contributors_count": 75,
     "latest_release_tag": "v10.6.0",
     "latest_release_at": "2026-08-13T16:33:06Z",
     "npm_weekly_downloads": 29651,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:26.264Z"
+    "fetched_at": "2026-08-15T06:24:23.058Z"
   },
   "nordhealth": {
     "stars": null,
@@ -998,7 +998,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 13840,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:27.761Z"
+    "fetched_at": "2026-08-15T06:24:24.782Z"
   },
   "nsw-design-system": {
     "stars": 89,
@@ -1008,30 +1008,30 @@
     "latest_release_tag": "v3.25.2",
     "latest_release_at": "2026-08-07T04:42:21Z",
     "npm_weekly_downloads": 3180,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:28.387Z"
+    "npm_package_size_kb": 48,
+    "fetched_at": "2026-08-15T06:24:25.721Z"
   },
   "new-york-state-design-system": {
     "stars": 54,
-    "open_issues": 108,
-    "last_commit_at": "2026-08-13T19:51:22Z",
+    "open_issues": 112,
+    "last_commit_at": "2026-08-14T18:21:46Z",
     "contributors_count": 9,
     "latest_release_tag": "v1.20.0",
     "latest_release_at": "2026-08-07T14:48:44Z",
     "npm_weekly_downloads": 759,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:29.830Z"
+    "npm_package_size_kb": 158,
+    "fetched_at": "2026-08-15T06:24:27.550Z"
   },
   "ontario-design-system": {
     "stars": 10,
-    "open_issues": 18,
-    "last_commit_at": "2026-08-13T21:11:38Z",
+    "open_issues": 19,
+    "last_commit_at": "2026-08-14T20:50:28Z",
     "contributors_count": 35,
     "latest_release_tag": "v9.0.0",
     "latest_release_at": "2026-07-27T15:51:55Z",
     "npm_weekly_downloads": 962,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:31.446Z"
+    "fetched_at": "2026-08-15T06:24:29.122Z"
   },
   "orange-unified-design-system": {
     "stars": null,
@@ -1041,8 +1041,8 @@
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 271,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:33.032Z"
+    "npm_package_size_kb": 67,
+    "fetched_at": "2026-08-15T06:24:30.871Z"
   },
   "oracle-redwood": {
     "stars": null,
@@ -1053,18 +1053,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:33.950Z"
+    "fetched_at": "2026-08-15T06:24:31.974Z"
   },
   "privy-persona-design-system": {
     "stars": 67,
     "open_issues": 28,
-    "last_commit_at": "2026-08-11T23:38:34Z",
+    "last_commit_at": "2026-08-14T19:09:42Z",
     "contributors_count": 23,
     "latest_release_tag": "1.2.0",
     "latest_release_at": "2025-04-29T04:56:01Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:34.451Z"
+    "fetched_at": "2026-08-15T06:24:32.475Z"
   },
   "persona-design-system": {
     "stars": null,
@@ -1075,29 +1075,29 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:35.630Z"
+    "fetched_at": "2026-08-15T06:24:33.667Z"
   },
   "patternfly": {
-    "stars": 859,
-    "open_issues": 237,
-    "last_commit_at": "2026-08-13T17:45:08Z",
+    "stars": 860,
+    "open_issues": 238,
+    "last_commit_at": "2026-08-14T19:15:54Z",
     "contributors_count": 196,
     "latest_release_tag": "v6.6.0",
     "latest_release_at": "2026-07-28T20:07:53Z",
     "npm_weekly_downloads": 144344,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:36.131Z"
+    "npm_package_size_kb": 142,
+    "fetched_at": "2026-08-15T06:24:34.167Z"
   },
   "pharos-jstor-s-design-system": {
     "stars": 131,
-    "open_issues": 75,
-    "last_commit_at": "2026-08-13T20:36:23Z",
+    "open_issues": 70,
+    "last_commit_at": "2026-08-14T20:42:45Z",
     "contributors_count": 40,
     "latest_release_tag": "@ithaka/pharos@14.25.0",
     "latest_release_at": "2026-07-08T20:51:07Z",
     "npm_weekly_downloads": 3609,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:37.693Z"
+    "npm_package_size_kb": 74,
+    "fetched_at": "2026-08-15T06:24:35.918Z"
   },
   "pinterest-gestalt": {
     "stars": 4366,
@@ -1107,8 +1107,8 @@
     "latest_release_tag": "v177.0.13",
     "latest_release_at": "2026-01-07T17:32:36Z",
     "npm_weekly_downloads": 28694,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:39.292Z"
+    "npm_package_size_kb": 181,
+    "fetched_at": "2026-08-15T06:24:38.523Z"
   },
   "pluralsight-design-system": {
     "stars": 295,
@@ -1119,18 +1119,18 @@
     "latest_release_at": "2017-08-22T16:15:15Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:40.728Z"
+    "fetched_at": "2026-08-15T06:24:40.011Z"
   },
   "porsche-design-system": {
-    "stars": 644,
+    "stars": 645,
     "open_issues": 190,
     "last_commit_at": "2026-08-13T15:03:13Z",
     "contributors_count": 43,
     "latest_release_tag": "v4.5.0",
     "latest_release_at": "2026-07-21T09:29:34Z",
     "npm_weekly_downloads": 24739,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:42.799Z"
+    "npm_package_size_kb": 8,
+    "fetched_at": "2026-08-15T06:24:41.771Z"
   },
   "priceline-design-system": {
     "stars": 728,
@@ -1140,30 +1140,30 @@
     "latest_release_tag": "pcln-icons_v7.0.1",
     "latest_release_at": "2025-12-08T15:38:48Z",
     "npm_weekly_downloads": 14954,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:44.878Z"
+    "npm_package_size_kb": 114,
+    "fetched_at": "2026-08-15T06:24:43.596Z"
   },
   "radix": {
-    "stars": 19160,
-    "open_issues": 330,
+    "stars": 19163,
+    "open_issues": 332,
     "last_commit_at": "2026-08-08T16:39:51Z",
     "contributors_count": 107,
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 992761,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:46.403Z"
+    "npm_package_size_kb": 62,
+    "fetched_at": "2026-08-15T06:24:45.092Z"
   },
   "razorpay-blade": {
     "stars": 645,
-    "open_issues": 262,
-    "last_commit_at": "2026-08-14T06:58:52Z",
+    "open_issues": 267,
+    "last_commit_at": "2026-08-14T21:06:27Z",
     "contributors_count": 119,
-    "latest_release_tag": "@razorpay/blade-core@0.12.0",
-    "latest_release_at": "2026-08-14T06:06:02Z",
+    "latest_release_tag": "@razorpay/blade-mcp@1.29.0",
+    "latest_release_at": "2026-08-14T16:02:35Z",
     "npm_weekly_downloads": 5264,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:47.786Z"
+    "fetched_at": "2026-08-15T06:24:46.652Z"
   },
   "ratio": {
     "stars": 192,
@@ -1173,8 +1173,8 @@
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 1529,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:49.242Z"
+    "npm_package_size_kb": 133,
+    "fetched_at": "2026-08-15T06:24:48.619Z"
   },
   "reshaped": {
     "stars": null,
@@ -1184,8 +1184,8 @@
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 26773,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:50.925Z"
+    "npm_package_size_kb": 41,
+    "fetched_at": "2026-08-15T06:24:50.265Z"
   },
   "salesforce-lightning-design-system": {
     "stars": 3700,
@@ -1196,7 +1196,7 @@
     "latest_release_at": "2025-07-10T04:15:33Z",
     "npm_weekly_downloads": 54651,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:51.646Z"
+    "fetched_at": "2026-08-15T06:24:51.090Z"
   },
   "sage-by-kajabi": {
     "stars": 26,
@@ -1207,7 +1207,7 @@
     "latest_release_at": "2026-08-07T16:28:43Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:53.244Z"
+    "fetched_at": "2026-08-15T06:24:52.652Z"
   },
   "samsung-design-system": {
     "stars": null,
@@ -1218,7 +1218,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:54.938Z"
+    "fetched_at": "2026-08-15T06:24:54.195Z"
   },
   "sap-fiori": {
     "stars": null,
@@ -1229,29 +1229,29 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:55.439Z"
+    "fetched_at": "2026-08-15T06:24:54.696Z"
   },
   "sap-openui": {
     "stars": 3310,
     "open_issues": 119,
-    "last_commit_at": "2026-08-13T15:19:47Z",
+    "last_commit_at": "2026-08-14T16:54:19Z",
     "contributors_count": 593,
     "latest_release_tag": "1.148.6",
     "latest_release_at": "2026-08-10T06:53:17Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:55.940Z"
+    "fetched_at": "2026-08-15T06:24:55.197Z"
   },
   "scania-digital-design-system": {
     "stars": 37,
     "open_issues": 27,
-    "last_commit_at": "2026-08-14T05:39:32Z",
+    "last_commit_at": "2026-08-14T15:02:45Z",
     "contributors_count": 40,
     "latest_release_tag": "@scania/tegel@1.61.0",
     "latest_release_at": "2026-08-06T08:55:30Z",
     "npm_weekly_downloads": 1860,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:57.178Z"
+    "npm_package_size_kb": 120,
+    "fetched_at": "2026-08-15T06:24:56.336Z"
   },
   "scottish-government-design-system": {
     "stars": 45,
@@ -1261,8 +1261,8 @@
     "latest_release_tag": "v4.1.1",
     "latest_release_at": "2026-06-03T12:46:00Z",
     "npm_weekly_downloads": 502,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:15:58.625Z"
+    "npm_package_size_kb": 17,
+    "fetched_at": "2026-08-15T06:24:57.951Z"
   },
   "seeds": {
     "stars": null,
@@ -1273,29 +1273,29 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:00.193Z"
+    "fetched_at": "2026-08-15T06:24:59.558Z"
   },
   "semi-design": {
-    "stars": 10280,
+    "stars": 10283,
     "open_issues": 34,
     "last_commit_at": "2026-08-06T07:48:08Z",
     "contributors_count": 161,
     "latest_release_tag": "v2.88.2",
     "latest_release_at": "2025-11-18T09:36:58Z",
     "npm_weekly_downloads": 31274,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:00.694Z"
+    "npm_package_size_kb": 75,
+    "fetched_at": "2026-08-15T06:25:00.058Z"
   },
   "semrush-intergalactic-design-system": {
     "stars": 181,
-    "open_issues": 22,
-    "last_commit_at": "2026-08-13T19:26:42Z",
+    "open_issues": 25,
+    "last_commit_at": "2026-08-14T19:06:09Z",
     "contributors_count": 44,
     "latest_release_tag": "v17.5.0",
     "latest_release_at": "2026-07-30T16:46:21Z",
     "npm_weekly_downloads": 10715,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:02.062Z"
+    "fetched_at": "2026-08-15T06:25:01.693Z"
   },
   "shoelace": {
     "stars": 13851,
@@ -1305,41 +1305,41 @@
     "latest_release_tag": "v2.20.1",
     "latest_release_at": "2025-03-11T18:37:48Z",
     "npm_weekly_downloads": 137905,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:03.524Z"
+    "npm_package_size_kb": 105,
+    "fetched_at": "2026-08-15T06:25:03.379Z"
   },
   "shopify-polaris": {
-    "stars": 6176,
-    "open_issues": 73,
+    "stars": 6177,
+    "open_issues": 72,
     "last_commit_at": "2026-08-11T07:11:56Z",
     "contributors_count": 544,
     "latest_release_tag": "@shopify/polaris@13.9.5",
     "latest_release_at": "2025-03-26T17:16:31Z",
     "npm_weekly_downloads": 243786,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:04.858Z"
+    "npm_package_size_kb": 113,
+    "fetched_at": "2026-08-15T06:25:04.945Z"
   },
   "shadcn-ui": {
-    "stars": 121300,
-    "open_issues": 2281,
+    "stars": 121336,
+    "open_issues": 2283,
     "last_commit_at": "2026-08-13T18:44:30Z",
     "contributors_count": 623,
     "latest_release_tag": "shadcn@4.18.0",
     "latest_release_at": "2026-08-13T18:44:31Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:07.158Z"
+    "fetched_at": "2026-08-15T06:25:07.073Z"
   },
   "siemens-ix": {
     "stars": 364,
-    "open_issues": 92,
-    "last_commit_at": "2026-08-14T06:59:19Z",
+    "open_issues": 85,
+    "last_commit_at": "2026-08-14T16:42:07Z",
     "contributors_count": 68,
-    "latest_release_tag": "@siemens/ix@5.1.1",
-    "latest_release_at": "2026-07-20T14:23:28Z",
+    "latest_release_tag": "@siemens/ix-aggrid@5.1.0",
+    "latest_release_at": "2026-08-14T12:51:16Z",
     "npm_weekly_downloads": 18131,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:08.387Z"
+    "fetched_at": "2026-08-15T06:25:08.291Z"
   },
   "singapore-government-design-system": {
     "stars": 18,
@@ -1349,8 +1349,8 @@
     "latest_release_tag": "v3.26.0",
     "latest_release_at": "2026-08-05T02:59:24Z",
     "npm_weekly_downloads": 23430,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:09.932Z"
+    "npm_package_size_kb": 101,
+    "fetched_at": "2026-08-15T06:25:10.117Z"
   },
   "stacks-stack-overflow": {
     "stars": 668,
@@ -1360,8 +1360,8 @@
     "latest_release_tag": "@stackoverflow/stacks-svelte@0.7.0",
     "latest_release_at": "2026-06-24T12:35:50Z",
     "npm_weekly_downloads": 6871,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:11.528Z"
+    "npm_package_size_kb": 25,
+    "fetched_at": "2026-08-15T06:25:11.916Z"
   },
   "strapi-design-system": {
     "stars": 541,
@@ -1371,19 +1371,19 @@
     "latest_release_tag": "@strapi/icons@2.2.4",
     "latest_release_at": "2026-08-07T07:05:14Z",
     "npm_weekly_downloads": 262224,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:13.169Z"
+    "npm_package_size_kb": 264,
+    "fetched_at": "2026-08-15T06:25:13.684Z"
   },
   "sumup-circuit": {
     "stars": 975,
     "open_issues": 26,
-    "last_commit_at": "2026-08-13T21:54:22Z",
+    "last_commit_at": "2026-08-14T20:48:28Z",
     "contributors_count": 95,
     "latest_release_tag": "@sumup-oss/circuit-ui@11.15.1",
     "latest_release_at": "2026-08-07T14:21:40Z",
     "npm_weekly_downloads": 3811,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:14.583Z"
+    "npm_package_size_kb": 73,
+    "fetched_at": "2026-08-15T06:25:15.407Z"
   },
   "teambition-clarity-design": {
     "stars": null,
@@ -1394,18 +1394,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:16.283Z"
+    "fetched_at": "2026-08-15T06:25:16.983Z"
   },
   "telef-nica-m-stica": {
     "stars": 71,
-    "open_issues": 36,
-    "last_commit_at": "2026-08-14T07:12:23Z",
+    "open_issues": 35,
+    "last_commit_at": "2026-08-14T23:31:54Z",
     "contributors_count": 43,
-    "latest_release_tag": "v17.0.0",
-    "latest_release_at": "2026-07-15T23:21:14Z",
+    "latest_release_tag": "v17.1.0",
+    "latest_release_at": "2026-08-14T07:37:34Z",
     "npm_weekly_downloads": 10661,
-    "npm_package_size_kb": 1524,
-    "fetched_at": "2026-08-14T07:16:16.784Z"
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-08-15T06:25:17.483Z"
   },
   "thumbprint": {
     "stars": 12,
@@ -1415,8 +1415,8 @@
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 1481,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:23.840Z"
+    "npm_package_size_kb": 13,
+    "fetched_at": "2026-08-15T06:25:19.409Z"
   },
   "twilio-paste": {
     "stars": 476,
@@ -1426,8 +1426,8 @@
     "latest_release_tag": "@twilio-paste/ai-chat-log@2.2.0",
     "latest_release_at": "2025-08-25T15:14:42Z",
     "npm_weekly_downloads": 26348,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:25.381Z"
+    "npm_package_size_kb": 363,
+    "fetched_at": "2026-08-15T06:25:21.203Z"
   },
   "uber-s-base-web": {
     "stars": 8999,
@@ -1437,22 +1437,22 @@
     "latest_release_tag": "v13.0.0",
     "latest_release_at": "2023-06-13T17:51:55Z",
     "npm_weekly_downloads": 64489,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:26.832Z"
+    "npm_package_size_kb": 27,
+    "fetched_at": "2026-08-15T06:25:22.925Z"
   },
   "ubuntu-vanilla-framework": {
     "stars": 980,
     "open_issues": 242,
-    "last_commit_at": "2026-08-12T03:36:39Z",
+    "last_commit_at": "2026-08-14T16:40:38Z",
     "contributors_count": 110,
     "latest_release_tag": "v4.56.0",
     "latest_release_at": "2026-08-03T12:08:21Z",
     "npm_weekly_downloads": 12535,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:28.167Z"
+    "fetched_at": "2026-08-15T06:25:24.427Z"
   },
   "uiverse": {
-    "stars": 12066,
+    "stars": 12071,
     "open_issues": 14,
     "last_commit_at": "2024-09-02T14:32:05Z",
     "contributors_count": 900,
@@ -1460,10 +1460,10 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:29.632Z"
+    "fetched_at": "2026-08-15T06:25:26.104Z"
   },
   "untitled-ui": {
-    "stars": 1863,
+    "stars": 1865,
     "open_issues": 10,
     "last_commit_at": "2026-08-04T11:10:57Z",
     "contributors_count": 14,
@@ -1471,29 +1471,29 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:31.126Z"
+    "fetched_at": "2026-08-15T06:25:27.564Z"
   },
   "u-s-web-design-standards": {
     "stars": 7150,
     "open_issues": 346,
-    "last_commit_at": "2026-08-13T21:05:24Z",
+    "last_commit_at": "2026-08-14T22:21:45Z",
     "contributors_count": 261,
     "latest_release_tag": "v3.13.0",
     "latest_release_at": "2025-05-23T15:11:33Z",
     "npm_weekly_downloads": 69310,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:32.540Z"
+    "npm_package_size_kb": 24,
+    "fetched_at": "2026-08-15T06:25:28.814Z"
   },
   "u-s-cms-gov-design-system": {
     "stars": 363,
-    "open_issues": 17,
-    "last_commit_at": "2026-08-13T20:50:39Z",
+    "open_issues": 15,
+    "last_commit_at": "2026-08-14T20:43:25Z",
     "contributors_count": 57,
     "latest_release_tag": "@cmsgov/design-system@18.1.0",
     "latest_release_at": "2026-07-29T19:57:28Z",
     "npm_weekly_downloads": 5646,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:34.227Z"
+    "npm_package_size_kb": 125,
+    "fetched_at": "2026-08-15T06:25:30.856Z"
   },
   "visa-product-design-system": {
     "stars": null,
@@ -1504,7 +1504,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:35.839Z"
+    "fetched_at": "2026-08-15T06:25:32.287Z"
   },
   "vibe": {
     "stars": 668,
@@ -1515,18 +1515,18 @@
     "latest_release_at": "2026-08-13T11:57:53Z",
     "npm_weekly_downloads": 194409,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:36.339Z"
+    "fetched_at": "2026-08-15T06:25:32.788Z"
   },
   "vmware-clarity-design-system": {
-    "stars": 184,
+    "stars": 185,
     "open_issues": 54,
     "last_commit_at": "2026-02-02T11:56:52Z",
     "contributors_count": 126,
     "latest_release_tag": "v6.17.0",
     "latest_release_at": "2026-02-02T11:56:53Z",
     "npm_weekly_downloads": 30095,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:37.610Z"
+    "npm_package_size_kb": 3,
+    "fetched_at": "2026-08-15T06:25:34.362Z"
   },
   "vtex-styleguide": {
     "stars": 173,
@@ -1537,7 +1537,7 @@
     "latest_release_at": "2023-04-25T14:12:22Z",
     "npm_weekly_downloads": 3140,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:39.284Z"
+    "fetched_at": "2026-08-15T06:25:35.875Z"
   },
   "vue-design-system": {
     "stars": 2195,
@@ -1548,7 +1548,7 @@
     "latest_release_at": "2018-11-28T09:51:28Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:40.938Z"
+    "fetched_at": "2026-08-15T06:25:37.550Z"
   },
   "ray-by-wework": {
     "stars": 55,
@@ -1559,18 +1559,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 283,
     "npm_package_size_kb": 94,
-    "fetched_at": "2026-08-14T07:16:43.079Z"
+    "fetched_at": "2026-08-15T06:25:39.233Z"
   },
   "welcome-ui": {
     "stars": 673,
-    "open_issues": 26,
-    "last_commit_at": "2026-08-14T03:33:12Z",
+    "open_issues": 27,
+    "last_commit_at": "2026-08-14T07:28:42Z",
     "contributors_count": 48,
     "latest_release_tag": "v10.6.2",
     "latest_release_at": "2026-08-10T08:54:14Z",
     "npm_weekly_downloads": 580,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:49.490Z"
+    "npm_package_size_kb": 11,
+    "fetched_at": "2026-08-15T06:25:41.092Z"
   },
   "wikimedia-codex": {
     "stars": 110,
@@ -1580,8 +1580,8 @@
     "latest_release_tag": null,
     "latest_release_at": null,
     "npm_weekly_downloads": 5486,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:51.113Z"
+    "npm_package_size_kb": 49,
+    "fetched_at": "2026-08-15T06:25:42.701Z"
   },
   "w3c-design-system": {
     "stars": 263,
@@ -1592,7 +1592,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:52.592Z"
+    "fetched_at": "2026-08-15T06:25:44.318Z"
   },
   "agriculture-design-system": {
     "stars": 60,
@@ -1603,7 +1603,7 @@
     "latest_release_at": "2026-02-16T01:12:32Z",
     "npm_weekly_downloads": 412,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:53.964Z"
+    "fetched_at": "2026-08-15T06:25:45.504Z"
   },
   "datadog-druids": {
     "stars": null,
@@ -1614,7 +1614,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:55.693Z"
+    "fetched_at": "2026-08-15T06:25:47.592Z"
   },
   "lemon-squeezy-wedges": {
     "stars": 1528,
@@ -1624,8 +1624,8 @@
     "latest_release_tag": "@lemonsqueezy/wedges@1.4.0",
     "latest_release_at": "2024-08-23T17:14:33Z",
     "npm_weekly_downloads": 632,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:56.193Z"
+    "npm_package_size_kb": 97,
+    "fetched_at": "2026-08-15T06:25:48.093Z"
   },
   "michelin-motion": {
     "stars": null,
@@ -1636,7 +1636,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:57.754Z"
+    "fetched_at": "2026-08-15T06:25:49.664Z"
   },
   "nice-design-system": {
     "stars": 17,
@@ -1647,7 +1647,7 @@
     "latest_release_at": "2023-08-21T14:59:08Z",
     "npm_weekly_downloads": 644,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:58.255Z"
+    "fetched_at": "2026-08-15T06:25:50.165Z"
   },
   "wmca-design-system": {
     "stars": 0,
@@ -1658,7 +1658,7 @@
     "latest_release_at": "2021-07-08T14:38:54Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:16:59.874Z"
+    "fetched_at": "2026-08-15T06:25:51.633Z"
   },
   "vercel": {
     "stars": null,
@@ -1669,18 +1669,18 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:17:01.313Z"
+    "fetched_at": "2026-08-15T06:25:52.997Z"
   },
   "workday-canvas": {
     "stars": 357,
-    "open_issues": 168,
+    "open_issues": 169,
     "last_commit_at": "2026-08-13T18:44:31Z",
     "contributors_count": 131,
     "latest_release_tag": "v15.1.7",
     "latest_release_at": "2026-08-13T18:44:32Z",
     "npm_weekly_downloads": 12480,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:17:01.814Z"
+    "fetched_at": "2026-08-15T06:25:53.498Z"
   },
   "yelp-styleguide": {
     "stars": null,
@@ -1691,17 +1691,17 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:17:03.286Z"
+    "fetched_at": "2026-08-15T06:25:55.214Z"
   },
   "zendesk-garden": {
     "stars": 1110,
     "open_issues": 20,
-    "last_commit_at": "2026-08-13T16:14:20Z",
+    "last_commit_at": "2026-08-14T17:04:08Z",
     "contributors_count": 51,
     "latest_release_tag": "v9.15.7",
     "latest_release_at": "2026-07-24T02:00:18Z",
     "npm_weekly_downloads": 49654,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-08-14T07:17:03.786Z"
+    "npm_package_size_kb": 18,
+    "fetched_at": "2026-08-15T06:25:55.715Z"
   }
 }
