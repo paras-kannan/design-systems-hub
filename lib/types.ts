@@ -52,8 +52,9 @@ export interface CuratedSystem {
 }
 
 export interface CommitWeek {
-  week: string; // ISO date (YYYY-MM-DD, UTC) of the week's start (Sunday)
+  week: string;
   commits: number;
+  days: number[];
 }
 
 export interface TopIssue {

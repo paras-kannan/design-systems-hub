@@ -1,11 +1,11 @@
-.wrap { min-width: 0; }
+.wrap { --trend-cell: 12px; --trend-gap: 3px; min-width: 0; }
 .caption { margin: 0 0 .8rem; color: var(--gray-muted); font-size: .72rem; font-weight: 650; letter-spacing: .07em; text-transform: uppercase; }
-.calendar { overflow-x: auto; padding-bottom: 2px; }
-.months { display: inline-grid; min-width: 100%; column-gap: 4px; margin-bottom: 8px; }
+.calendar { max-width: 100%; overflow-x: auto; padding-bottom: 2px; }
+.months { display: inline-grid; width: max-content; column-gap: var(--trend-gap); margin-bottom: 8px; }
 .monthLabel { font-size: .8rem; color: var(--gray-muted); white-space: nowrap; text-align: left; justify-self: start; }
-.grid { display: inline-grid; min-width: 100%; column-gap: 4px; row-gap: 4px; }
-.weekColumn { display: grid; grid-template-rows: repeat(7, 18px); gap: 4px; }
-.cell { position: relative; width: 18px; height: 18px; border-radius: 6px; background: var(--gray-subtle); }
+.grid { display: inline-grid; width: max-content; column-gap: var(--trend-gap); row-gap: var(--trend-gap); }
+.weekColumn { display: grid; grid-template-rows: repeat(7, var(--trend-cell)); gap: var(--trend-gap); width: var(--trend-cell); }
+.cell { position: relative; width: var(--trend-cell); height: var(--trend-cell); border-radius: 4px; background: var(--gray-subtle); }
 .cell[data-level="1"] { background: color-mix(in srgb, var(--atlas) 30%, var(--gray-subtle)); }
 .cell[data-level="2"] { background: color-mix(in srgb, var(--atlas) 55%, var(--gray-subtle)); }
 .cell[data-level="3"] { background: color-mix(in srgb, var(--atlas) 78%, var(--gray-subtle)); }
@@ -33,7 +33,7 @@
   z-index: 1;
   box-shadow: 0 4px 12px rgb(0 0 0 / .18);
 }
-.footer { display: flex; align-items: center; justify-content: space-between; margin-top: 1.1rem; }
+.footer { display: flex; align-items: center; justify-content: space-between; width: max-content; min-width: 100%; margin-top: 1.1rem; }
 .total { margin: 0; color: var(--gray-muted); font-size: .78rem; }
 .legend { display: flex; align-items: center; gap: 6px; color: var(--gray-muted); font-size: .8rem; }
 .legendCell { width: 16px; height: 16px; border-radius: 5px; background: var(--gray-subtle); }
@@ -42,3 +42,12 @@
 .legendCell[data-level="3"] { background: color-mix(in srgb, var(--atlas) 78%, var(--gray-subtle)); }
 .legendCell[data-level="4"] { background: var(--atlas); }
 .unavailable { margin: 0; color: var(--gray-muted); font-size: .84rem; }
+
+@media (max-width: 1500px) {
+  .wrap { --trend-cell: 10px; --trend-gap: 2px; }
+  .monthLabel { font-size: .72rem; }
+}
+
+@media (max-width: 800px) {
+  .wrap { --trend-cell: 11px; --trend-gap: 3px; }
+}
