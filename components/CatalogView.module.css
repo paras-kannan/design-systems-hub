@@ -51,6 +51,11 @@
 .suggestions button:hover, .suggestions button[aria-selected="true"] { background: color-mix(in srgb, var(--atlas) 8%, var(--background)); }
 .suggestions button span { font-size: .84rem; font-weight: 650; }
 .suggestions button small { color: var(--gray-muted); font-size: .72rem; text-align: right; }
+.statusLegend { margin-top: var(--space-3); display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-4); font-size: .74rem; }
+.statusLegend > span:first-child { color: var(--gray-muted); font-weight: 650; letter-spacing: .06em; text-transform: uppercase; font-size: .64rem; }
+.statusItem { display: inline-flex; align-items: center; gap: .35rem; color: var(--foreground); font-weight: 600; }
+.statusItem small { color: var(--gray-muted); font-weight: 400; }
+
 .results { min-height: 560px; padding-top: var(--space-2); }
 .emptyState { min-height: 420px; padding: var(--space-8); display: grid; place-content: center; justify-items: center; border: 1px dashed var(--border); border-radius: var(--radius); background: var(--surface); text-align: center; }
 .emptyState > svg { margin-bottom: var(--space-3); color: var(--gray-muted); }

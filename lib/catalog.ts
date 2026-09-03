@@ -4,7 +4,7 @@ import enrichmentJson from "@/data/catalog-enrichment.json";
 import liveJson from "@/data/live.json";
 import { computeHealthLabel } from "./health";
 import { computeRecommendationScore } from "./recommendation";
-import type { CuratedSystem, DesignSystem, LiveData, LiveDataMap } from "./types";
+import type { CuratedSystem, DesignSystem, LiveData } from "./types";
 
 const EMPTY_LIVE: LiveData = {
   stars: null,
@@ -16,10 +16,14 @@ const EMPTY_LIVE: LiveData = {
   npm_weekly_downloads: null,
   npm_package_size_kb: null,
   fetched_at: null,
+  commit_activity: null,
+  top_issues: null,
 };
 
 const curatedSystems = systemsJson as CuratedSystem[];
-const liveData = liveJson as LiveDataMap;
+// live.json entries predate the commit_activity/top_issues fields until the next
+// scheduled fetch runs, so merge onto EMPTY_LIVE rather than trust the file's shape.
+const liveData = liveJson as unknown as Record<string, Partial<LiveData>>;
 
 type ImportedListing = {
   name: string;
@@ -131,7 +135,7 @@ export function getCatalog(): DesignSystem[] {
       return { ...system, name: displayName(system.name, system.company) };
     });
   return systems.map((system) => {
-    const live = liveData[system.id] ?? EMPTY_LIVE;
+    const live = { ...EMPTY_LIVE, ...liveData[system.id] };
     const health = computeHealthLabel(live);
     return {
       ...system,

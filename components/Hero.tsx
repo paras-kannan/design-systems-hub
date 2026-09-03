@@ -62,7 +62,7 @@ export function Hero({
             <h1>See how great products are designed</h1>
             <p>
               Explore the foundations, components, patterns, and code behind
-              leading design systems—all in one practical reference.
+              leading design systems, all in one practical reference.
             </p>
             <ul className={styles.outcomes}>
               <li>Compare systems</li>

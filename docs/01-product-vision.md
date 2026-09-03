@@ -1,10 +1,10 @@
 # Product Vision — North Star
 
-> Design Atlas exists to become the most trusted learning resource for
+> Design Codex exists to become the most trusted learning resource for
 > design systems—not the largest collection of them.
 
 > Internal name: **The Operating System for Design Systems.**
-> "Design Atlas" above is the mission tagline — do not use it as the
+> "Design Codex" above is the mission tagline — do not use it as the
 > internal product name in docs, code, or specs. Everything in this doc
 > and every spec that follows from it stems from the name above.
 

@@ -2,14 +2,17 @@
 
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { LayoutGrid, List, Search } from "lucide-react";
-import type { DesignSystem } from "@/lib/types";
+import type { DesignSystem, HealthLabel } from "@/lib/types";
 import { SystemCard } from "./SystemCard";
 import { FilterBar, type Filters } from "./FilterBar";
+import { HEALTH_FLAG } from "./HealthFlag";
 import { Hero } from "./Hero";
 import { SearchInput } from "./SearchInput";
 import { Button } from "./Button";
 import { matchesFilters, searchSystems, sortSystems, suggestSystems } from "@/lib/catalog-filters";
 import styles from "./CatalogView.module.css";
+
+const STATUS_LEGEND = (Object.keys(HEALTH_FLAG) as HealthLabel[]).map((health) => ({ health, ...HEALTH_FLAG[health] }));
 
 const EMPTY_FILTERS: Filters = {
   query: "",
@@ -164,6 +167,16 @@ export function CatalogView({
         <div className={styles.stickyControls} data-stuck={isControlsStuck}>
           <CatalogSearch systems={systems} query={filters.query} onChange={(query) => setFilters({ ...filters, query })} />
           <FilterBar systems={systems} filters={filters} onChange={setFilters} />
+        </div>
+        <div className={styles.statusLegend}>
+          <span>Maintenance</span>
+          {STATUS_LEGEND.map(({ health, icon: Icon, text, title }) => (
+            <span key={health} className={styles.statusItem}>
+              <Icon size={13} strokeWidth={2} aria-hidden="true" />
+              {text}
+              <small>{title}</small>
+            </span>
+          ))}
         </div>
         <div className={styles.results}>
           {filtered.length === 0 ? (

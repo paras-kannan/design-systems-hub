@@ -1,6 +1,6 @@
-# Design Atlas
+# Design Codex
 
-A catalog of publicly available design systems — built to be actually *useful* for
+A catalog of publicly available design systems, built to be actually *useful* for
 designers and developers, not just a list of logos that link out.
 
 ## Why this exists
