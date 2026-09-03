@@ -27,27 +27,23 @@ export function MaintenanceTrend({ commits: rawCommits }: { commits: CommitWeek[
     );
   }
 
-  const max = Math.max(...commits.map((week) => week.commits), 1);
+  const max = Math.max(...commits.flatMap((week) => week.days ?? []), 1);
   const totalCommits = commits.reduce((sum, week) => sum + week.commits, 0);
 
   // Trailing 12-month window, oldest to newest, ending at the current month.
-  // A blank spacer column at each month boundary separates the clusters.
   const monthLabels: { label: string; column: number }[] = [];
-  const columns: { week: CommitWeek; column: number }[] = [];
   let lastMonth = "";
-  let column = 1;
-  commits.forEach((week) => {
+
+  commits.forEach((week, index) => {
     const month = MONTH_FORMAT.format(new Date(`${week.week}T00:00:00Z`));
+
     if (month !== lastMonth) {
-      if (lastMonth) column += 1;
       lastMonth = month;
-      monthLabels.push({ label: month, column });
+      monthLabels.push({ label: month, column: index + 1 });
     }
-    columns.push({ week, column });
-    column += 1;
   });
-  const totalColumns = column - 1;
-  const columnTemplate = `repeat(${totalColumns}, minmax(18px, 1fr))`;
+
+  const columnTemplate = `repeat(${commits.length}, var(--trend-cell))`;
 
   return (
     <div className={styles.wrap}>
@@ -61,18 +57,19 @@ export function MaintenanceTrend({ commits: rawCommits }: { commits: CommitWeek[
           ))}
         </div>
         <div className={styles.grid} style={{ gridTemplateColumns: columnTemplate }}>
-          {columns.map(({ week, column: col }) => {
+          {commits.map((week) => {
             const start = new Date(`${week.week}T00:00:00Z`);
             return (
-              <div key={week.week} className={styles.weekColumn} style={{ gridColumnStart: col }}>
+              <div key={week.week} className={styles.weekColumn}>
                 {Array.from({ length: DAYS_PER_WEEK }, (_, day) => {
+                  const commits = week.days[day] ?? 0;
                   const date = new Date(start.getTime() + day * DAY_MS);
-                  const label = `Week of ${DATE_FORMAT.format(date)}: ${week.commits} commits`;
+                  const label = `Week of ${DATE_FORMAT.format(date)}: ${commits} commits`;
                   return (
                     <div
                       key={day}
                       className={styles.cell}
-                      data-level={levelFor(week.commits, max)}
+                      data-level={levelFor(commits, max)}
                       tabIndex={0}
                       aria-label={label}
                     >

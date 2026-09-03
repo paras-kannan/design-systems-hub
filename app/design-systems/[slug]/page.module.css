@@ -28,9 +28,15 @@
 .snapshotFacts div:nth-child(3) .factIcon { background: color-mix(in srgb, var(--ds-warning) 10%, white); color: var(--ds-warning); }
 .snapshotFacts dt { color: var(--ds-text-subtle); font-size: .68rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
 .snapshotFacts dd { max-width: 280px; margin: var(--space-3) 0 0; color: var(--foreground); font-size: 1rem; font-weight: 550; line-height: 1.5; }
-.maintenanceGrid { display: grid; overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); }
-.maintenancePane { min-height: 220px; padding: var(--space-5); border-bottom: 1px solid var(--border); }
-.maintenancePane:last-child { border-bottom: 0; }
+.maintenanceGrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); }
+.maintenancePane { min-width: 0; min-height: 220px; overflow-x: auto; padding: var(--space-5); border-right: 1px solid var(--border); }
+.maintenancePane:last-child { border-right: 0; }
+
+@media (max-width: 1100px) {
+  .maintenanceGrid { grid-template-columns: 1fr; }
+  .maintenancePane { border-right: 0; border-bottom: 1px solid var(--border); }
+  .maintenancePane:last-child { border-bottom: 0; }
+}
 
 .content { padding-bottom: var(--space-9); }
 .section { position: relative; padding: var(--space-9) 0; }

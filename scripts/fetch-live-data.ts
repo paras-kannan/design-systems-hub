@@ -30,14 +30,18 @@ async function fetchCommitActivity(repo: string): Promise<CommitWeek[] | null> {
     headers: GITHUB_HEADERS,
   });
   if (res.status === 202 || !res.ok) return null; // stats still computing or failed; next run retries
-  const weeks: { week: number; total: number }[] = await res.json();
+  const weeks: {
+  week: number;
+  total: number;
+  days: number[];
+}[] = await res.json();
   if (!Array.isArray(weeks) || weeks.length === 0) return null;
 
   const cutoff = Date.now() - 365 * 24 * 60 * 60 * 1000;
   return weeks
     .filter((week) => week.week * 1000 >= cutoff)
     .sort((a, b) => a.week - b.week)
-    .map((week) => ({ week: new Date(week.week * 1000).toISOString().slice(0, 10), commits: week.total }));
+   .map((week) => ({ week: new Date(week.week * 1000).toISOString().slice(0, 10), commits: week.total, days: week.days }));
 }
 
 async function fetchTopIssues(repo: string): Promise<TopIssue[] | null> {
@@ -46,6 +50,7 @@ async function fetchTopIssues(repo: string): Promise<TopIssue[] | null> {
     { headers: GITHUB_HEADERS },
   );
   if (!res.ok) return null;
+
   const items: Array<{
     number: number;
     title: string;
@@ -54,7 +59,9 @@ async function fetchTopIssues(repo: string): Promise<TopIssue[] | null> {
     pull_request?: unknown;
     labels: Array<{ name: string } | string>;
   }> = await res.json();
+
   if (!Array.isArray(items)) return null;
+
   return items
     .filter((item) => !("pull_request" in item))
     .slice(0, 3)
@@ -63,7 +70,9 @@ async function fetchTopIssues(repo: string): Promise<TopIssue[] | null> {
       title: item.title,
       comments: item.comments,
       html_url: item.html_url,
-      labels: item.labels.map((label) => (typeof label === "string" ? label : label.name)),
+      labels: Array.isArray(item.labels)
+        ? item.labels.map((label) => (typeof label === "string" ? label : label.name))
+        : [],
     }));
 }
 
