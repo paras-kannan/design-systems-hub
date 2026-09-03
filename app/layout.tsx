@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Design Atlas",
+  title: "Design Codex",
   description: "A visual field guide to public design systems.",
 };
 

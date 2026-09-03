@@ -3,10 +3,12 @@ import { ArrowLeft, ArrowUpRight, BookOpen, Boxes, Braces, Briefcase, Code2, Dia
 import { notFound } from "next/navigation";
 import { CarbonAudienceTabs } from "@/components/CarbonAudienceTabs";
 import { ButtonLink } from "@/components/Button";
-import { HealthBadge } from "@/components/HealthBadge";
+import { HealthFlag } from "@/components/HealthFlag";
+import { MaintenanceTrend } from "@/components/MaintenanceTrend";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SystemAudienceTabs } from "@/components/SystemAudienceTabs";
 import { coverImages } from "@/components/SystemCard";
+import { WatchOutList } from "@/components/WatchOutList";
 import { getCatalog } from "@/lib/catalog";
 import { BEST_FOR_OPTIONS, GUIDANCE_OPTIONS } from "@/lib/catalog-filters";
 import { EDITORIAL_PROFILES } from "@/lib/editorial-profiles";
@@ -160,13 +162,13 @@ export default async function DesignSystemPage({
         </header>
 
         {hasEditorialProfile && <section className={styles.snapshot} aria-labelledby="snapshot-title">
-          <p className={styles.eyebrow}>Design Atlas perspective</p>
+          <p className={styles.eyebrow}>Design Codex perspective</p>
           <div className={styles.snapshotIntro}>
             <h2 id="snapshot-title">The useful parts, before the documentation rabbit hole.</h2>
             <div className={styles.perspectives}>
               <div>
                 <span>Designer lens</span>
-                <p>Carbon is strongest when it explains behavior across states, not only appearance. Study its tables, forms, and accessibility guidance—but avoid copying its visual language unchanged.</p>
+                <p>Carbon is strongest when it explains behavior across states, not only appearance. Study its tables, forms, and accessibility guidance, but avoid copying its visual language unchanged.</p>
               </div>
               <div>
                 <span>Developer lens</span>
@@ -354,6 +356,23 @@ export default async function DesignSystemPage({
             </div>
           </section>
 
+          {system.github_repo && (
+            <section className={styles.section} aria-labelledby="maintenance-title">
+              <p className={styles.eyebrow}>Live from GitHub</p>
+              <div className={styles.sectionHeading}>
+                <h2 id="maintenance-title">Maintenance trend and open issues</h2>
+              </div>
+              <div className={styles.maintenanceGrid}>
+                <div className={styles.maintenancePane}>
+                  <MaintenanceTrend commits={system.live.commit_activity} />
+                </div>
+                <div className={styles.maintenancePane}>
+                  <WatchOutList issues={system.live.top_issues} repoUrl={`https://github.com/${system.github_repo}`} />
+                </div>
+              </div>
+            </section>
+          )}
+
           <section className={`${styles.section} ${styles.decisionSection}`} aria-labelledby="decision-title">
             <p className={styles.eyebrow}>Practical decision</p>
             <div className={styles.sectionHeading}>
@@ -371,7 +390,7 @@ export default async function DesignSystemPage({
             <div className={styles.technical}>
               <h3>Technical health and system facts</h3>
               <dl>
-                <div><dt>Maintenance</dt><dd>{system.health === "Unknown" ? "Not monitored" : <HealthBadge health={system.health} />}</dd></div>
+                <div><dt>Maintenance</dt><dd><HealthFlag health={system.health} /></dd></div>
                 <div><dt>Frameworks</dt><dd>{readableList(system.frameworks)}</dd></div>
                 <div><dt>License</dt><dd>{system.license}</dd></div>
                 <div><dt>Token format</dt><dd>{system.token_format ?? "Not listed"}</dd></div>

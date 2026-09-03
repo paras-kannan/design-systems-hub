@@ -1,7 +1,7 @@
 import { writeFile } from "node:fs/promises";
 import path from "node:path";
 import { getCatalog } from "../lib/catalog";
-import type { CuratedSystem, LiveData, LiveDataMap } from "../lib/types";
+import type { CommitWeek, CuratedSystem, LiveData, LiveDataMap, TopIssue } from "../lib/types";
 
 const LIVE_PATH = path.join(process.cwd(), "data", "live.json");
 
@@ -21,7 +21,51 @@ const EMPTY_LIVE: LiveData = {
   npm_weekly_downloads: null,
   npm_package_size_kb: null,
   fetched_at: null,
+  commit_activity: null,
+  top_issues: null,
 };
+
+async function fetchCommitActivity(repo: string): Promise<CommitWeek[] | null> {
+  const res = await fetch(`https://api.github.com/repos/${repo}/stats/commit_activity`, {
+    headers: GITHUB_HEADERS,
+  });
+  if (res.status === 202 || !res.ok) return null; // stats still computing or failed; next run retries
+  const weeks: { week: number; total: number }[] = await res.json();
+  if (!Array.isArray(weeks) || weeks.length === 0) return null;
+
+  const cutoff = Date.now() - 365 * 24 * 60 * 60 * 1000;
+  return weeks
+    .filter((week) => week.week * 1000 >= cutoff)
+    .sort((a, b) => a.week - b.week)
+    .map((week) => ({ week: new Date(week.week * 1000).toISOString().slice(0, 10), commits: week.total }));
+}
+
+async function fetchTopIssues(repo: string): Promise<TopIssue[] | null> {
+  const res = await fetch(
+    `https://api.github.com/repos/${repo}/issues?state=open&sort=comments&direction=desc&per_page=10`,
+    { headers: GITHUB_HEADERS },
+  );
+  if (!res.ok) return null;
+  const items: Array<{
+    number: number;
+    title: string;
+    comments: number;
+    html_url: string;
+    pull_request?: unknown;
+    labels: Array<{ name: string } | string>;
+  }> = await res.json();
+  if (!Array.isArray(items)) return null;
+  return items
+    .filter((item) => !("pull_request" in item))
+    .slice(0, 3)
+    .map((item) => ({
+      number: item.number,
+      title: item.title,
+      comments: item.comments,
+      html_url: item.html_url,
+      labels: item.labels.map((label) => (typeof label === "string" ? label : label.name)),
+    }));
+}
 
 async function fetchGithubData(repo: string): Promise<Partial<LiveData>> {
   const repoRes = await fetch(`https://api.github.com/repos/${repo}`, {
@@ -60,6 +104,11 @@ async function fetchGithubData(repo: string): Promise<Partial<LiveData>> {
     latest_release_at = releaseData.published_at ?? null;
   }
 
+  const [commit_activity, top_issues] = await Promise.all([
+    fetchCommitActivity(repo),
+    fetchTopIssues(repo),
+  ]);
+
   return {
     stars: repoData.stargazers_count ?? null,
     open_issues: repoData.open_issues_count ?? null,
@@ -67,6 +116,8 @@ async function fetchGithubData(repo: string): Promise<Partial<LiveData>> {
     contributors_count,
     latest_release_tag,
     latest_release_at,
+    commit_activity,
+    top_issues,
   };
 }
 

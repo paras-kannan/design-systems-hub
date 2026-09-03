@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Plus } from "lucide-react";
 import type { DesignSystem } from "@/lib/types";
-import { HealthBadge } from "./HealthBadge";
+import { HealthFlag } from "./HealthFlag";
 import { TechnologyIcon } from "./TechnologyIcon";
 import styles from "./SystemCard.module.css";
 
@@ -195,7 +195,6 @@ export function SystemCard({ system, view = "grid" }: { system: DesignSystem; vi
               <p className={styles.company}>{system.company}</p>
               <h2 className={styles.name}>{system.name}</h2>
             </div>
-            {system.health !== "Unknown" && <HealthBadge health={system.health} />}
           </div>
           <p className={styles.description}>{system.description}</p>
           <div className={styles.footer}>
@@ -219,6 +218,10 @@ export function SystemCard({ system, view = "grid" }: { system: DesignSystem; vi
                 </span>)}
               </div>
             </div>}
+            <div className={styles.metaGroup}>
+              <small>Maintenance</small>
+              <HealthFlag health={system.health} />
+            </div>
           </div>
         </div>
       </Link>

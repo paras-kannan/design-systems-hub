@@ -1,0 +1,13 @@
+.healthFlag {
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.healthFlag[data-level="Active"] { color: #0a7d3a; }
+.healthFlag[data-level="Stale"] { color: #d92d20; }
+.healthFlag[data-level="Slowing"] { color: #b54708; }
+.healthFlag[data-level="Unknown"] { color: var(--gray-muted); }

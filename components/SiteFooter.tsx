@@ -23,13 +23,13 @@ export default function SiteFooter() {
           </div>
           <div>
             <Link className={styles.brand} href="/">
-              Design Atlas
+              Design Codex
             </Link>
             <p className={styles.statement}>
               Map the system. Understand the choices. Use what works.
             </p>
             <p className={styles.description}>
-              A practical reference—not another directory of links.
+              A practical reference, not another directory of links.
             </p>
           </div>
         </div>

@@ -51,6 +51,19 @@ export interface CuratedSystem {
   logo_path?: string;
 }
 
+export interface CommitWeek {
+  week: string; // ISO date (YYYY-MM-DD, UTC) of the week's start (Sunday)
+  commits: number;
+}
+
+export interface TopIssue {
+  number: number;
+  title: string;
+  comments: number;
+  html_url: string;
+  labels: string[];
+}
+
 // Fetched on a schedule from GitHub/npm. Null when the source doesn't apply
 // (e.g. no github_repo) or the fetch failed.
 export interface LiveData {
@@ -63,6 +76,8 @@ export interface LiveData {
   npm_weekly_downloads: number | null;
   npm_package_size_kb: number | null;
   fetched_at: string | null; // ISO date, when this entry was last refreshed
+  commit_activity: CommitWeek[] | null; // last 52 weeks; null = not fetched/not ready
+  top_issues: TopIssue[] | null; // top 3 open issues by comment count, PRs excluded; [] = fetched, none open
 }
 
 export type LiveDataMap = Record<string, LiveData>;
