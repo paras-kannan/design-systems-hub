@@ -184,7 +184,7 @@ export default async function DesignSystemPage({
         </section>}
 
         {!hasEditorialProfile && <section className={styles.snapshot} aria-labelledby="snapshot-title">
-          <p className={styles.eyebrow}>Atlas summary</p>
+          <p className={styles.eyebrow}>System summary</p>
           <div className={styles.snapshotIntro}>
             <h2 id="snapshot-title">A quick read before opening the documentation.</h2>
             <p>{system.description}</p>

@@ -2,17 +2,14 @@
 
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
 import { LayoutGrid, List, Search } from "lucide-react";
-import type { DesignSystem, HealthLabel } from "@/lib/types";
+import type { DesignSystem } from "@/lib/types";
 import { SystemCard } from "./SystemCard";
 import { FilterBar, type Filters } from "./FilterBar";
-import { HEALTH_FLAG } from "./HealthFlag";
 import { Hero } from "./Hero";
 import { SearchInput } from "./SearchInput";
 import { Button } from "./Button";
 import { matchesFilters, searchSystems, sortSystems, suggestSystems } from "@/lib/catalog-filters";
 import styles from "./CatalogView.module.css";
-
-const STATUS_LEGEND = (Object.keys(HEALTH_FLAG) as HealthLabel[]).map((health) => ({ health, ...HEALTH_FLAG[health] }));
 
 const EMPTY_FILTERS: Filters = {
   query: "",
@@ -155,7 +152,7 @@ export function CatalogView({
       <section id="catalog" className={styles.catalog}>
         <div className={styles.heading}>
           <div>
-            <p className={styles.eyebrow}>Explore the Atlas</p>
+            <p className={styles.eyebrow}>Explore design systems</p>
             <h2>Systems worth studying</h2>
           </div>
           <div className={styles.headingActions}><span>{filtered.length} systems</span><div className={styles.viewToggle} aria-label="Catalog view">
@@ -167,16 +164,6 @@ export function CatalogView({
         <div className={styles.stickyControls} data-stuck={isControlsStuck}>
           <CatalogSearch systems={systems} query={filters.query} onChange={(query) => setFilters({ ...filters, query })} />
           <FilterBar systems={systems} filters={filters} onChange={setFilters} />
-        </div>
-        <div className={styles.statusLegend}>
-          <span>Maintenance</span>
-          {STATUS_LEGEND.map(({ health, icon: Icon, text, title }) => (
-            <span key={health} className={styles.statusItem}>
-              <Icon size={13} strokeWidth={2} aria-hidden="true" />
-              {text}
-              <small>{title}</small>
-            </span>
-          ))}
         </div>
         <div className={styles.results}>
           {filtered.length === 0 ? (
