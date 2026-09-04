@@ -1,5 +1,5 @@
-import { Check, ChevronDown } from "lucide-react";
-import { useEffect, useRef } from "react";
+import { Check, ChevronDown, Search } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/Button";
 import type { DesignSystem } from "@/lib/types";
 import {
@@ -20,12 +20,31 @@ function FilterMenu({ label, group, options, systems, filters, onChange }: {
   systems: DesignSystem[]; filters: CatalogFilters; onChange: (filters: CatalogFilters) => void;
 }) {
   const selected = filters[group];
+  const [query, setQuery] = useState("");
+  const visibleOptions = options.filter(([value, optionLabel]) =>
+    `${optionLabel} ${value}`.toLowerCase().includes(query.trim().toLowerCase()),
+  );
+
   return (
     <details name="catalog-filter" className={styles.filter}>
       <summary>{label}{selected.length > 0 && <span className={styles.count}>{selected.length}</span>}<ChevronDown size={15} aria-hidden="true" /></summary>
       <fieldset className={styles.menu}>
         <legend className={styles.srOnly}>{label}</legend>
-        {options.map(([value, optionLabel]) => {
+        <input
+          className={styles.menuSearch}
+          type="search"
+          aria-label={`Search ${label.toLowerCase()} filters`}
+          placeholder={`Search ${label.toLowerCase()}`}
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+        />
+        {visibleOptions.length === 0 && (
+          <div className={styles.noResults}>
+            <Search size={18} aria-hidden="true" />
+            <span>No results</span>
+          </div>
+        )}
+        {visibleOptions.map(([value, optionLabel]) => {
           const checked = selected.includes(value);
           const count = systems.filter((system) => systemValues(system, group).includes(value)).length;
           return (
