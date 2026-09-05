@@ -35,7 +35,7 @@ export default function SiteFooter() {
         </div>
 
         <nav aria-label="Footer navigation" className={styles.links}>
-          <Link href="/#catalog">Catalog</Link>
+          <Link href="/design-systems">Design systems</Link>
           <a
             href="https://github.com/parasulike/design-systems-hub"
             rel="noreferrer"
