@@ -4,93 +4,411 @@
 
 .hero {
   width: min(calc(100% - 2 * var(--gutter)), var(--container));
+  min-height: 60svh;
   margin: 0 auto;
-  padding: var(--space-9) 0;
+  padding: 56px 0 64px;
+  position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(360px, .95fr);
-  align-items: center;
-  gap: var(--space-8);
+  place-items: center;
+  overflow: hidden;
+}
+
+.eyebrow {
+  margin: 0 0 var(--space-4);
+  color: var(--atlas);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.copy {
+  width: min(100%, 680px);
+  position: relative;
+  z-index: 3;
+  display: grid;
+  justify-items: center;
+  text-align: center;
 }
 
 .copy h1 {
-  max-width: 760px;
-  font-size: clamp(2.65rem, 5vw, 4.5rem);
-  font-weight: 600;
-  letter-spacing: -0.055em;
-  line-height: 0.98;
-  margin: 0 0 1.5rem;
+  max-width: 520px;
+  margin: 0 0 var(--space-4);
+  font-size: 40px;
+  font-weight: 650;
+  letter-spacing: 0;
+  line-height: 46px;
 }
 
-.kicker { margin-bottom: 1.2rem !important; color: var(--atlas) !important; font-size: .72rem !important; font-weight: 650; letter-spacing: .1em; text-transform: uppercase; }
-
-.copy p {
-  font-size: 1.1rem;
+.copy > p:not(.eyebrow) {
+  max-width: 640px;
+  margin: 0 0 var(--space-5);
   color: var(--gray-muted);
-  max-width: 600px;
-  line-height: 1.6;
-  margin: 0 0 2rem;
+  font-size: 20px;
+  line-height: 32px;
 }
 
-.outcomes { display: flex; flex-wrap: wrap; gap: 1.4rem; margin: 0; padding: 0; list-style: none; }
-.outcomes li { display: flex; align-items: center; gap: .4rem; color: var(--foreground); font-size: .78rem; font-weight: 600; }
-.outcomes li::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--atlas); }
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
-.atlas { --tilt-x: 0deg; --tilt-y: 0deg; min-height: 440px; position: relative; overflow: hidden; perspective: 800px; background: radial-gradient(circle at 58% 50%, color-mix(in srgb, var(--atlas) 10%, transparent), transparent 58%); }
-.logoGrid { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; padding: 12px 0 12px 32px; -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.28) 18%, #000 42%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.28) 18%, #000 42%); }
-.logoTile { min-width: 0; display: grid; place-items: center; border: 1px solid color-mix(in srgb, var(--border) 70%, transparent); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 35%, transparent); transition: border-color var(--motion-base) ease, background var(--motion-base) ease; }
-.logoTile img { width: 38px; height: 38px; object-fit: contain; opacity: .06; filter: grayscale(1); transition: opacity var(--motion-base) ease, filter var(--motion-base) ease, transform var(--motion-base) var(--ease-out); }
-.logoTile:first-child img { border-radius: 8px; }
-.logoTile:hover { border-color: color-mix(in srgb, var(--atlas) 38%, var(--border)); background: var(--background); }
-.logoTile:hover img { opacity: .88; filter: grayscale(0); transform: scale(1.12); }
-.atlasMark { z-index: 3; width: 92px; height: 92px; padding: 17px; position: absolute; top: 50%; left: 50%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; transform: translate(-50%, -50%) rotate(45deg) rotateX(var(--tilt-x)) rotateY(var(--tilt-y)); border: 6px solid var(--background); border-radius: 24px; background: var(--foreground); transition: background var(--motion-base) ease, transform var(--motion-base) var(--ease-out); transform-style: preserve-3d; }
-.atlasMark i { opacity: .12; border-radius: 50%; background: #ffffff; transition: opacity var(--motion-base) ease, background var(--motion-base) ease, transform var(--motion-base) var(--ease-out); }
-.atlasMark[data-face="1"] i:nth-child(5),
-.atlasMark[data-face="2"] i:nth-child(1), .atlasMark[data-face="2"] i:nth-child(9),
-.atlasMark[data-face="3"] i:nth-child(1), .atlasMark[data-face="3"] i:nth-child(5), .atlasMark[data-face="3"] i:nth-child(9),
-.atlasMark[data-face="4"] i:nth-child(1), .atlasMark[data-face="4"] i:nth-child(3), .atlasMark[data-face="4"] i:nth-child(7), .atlasMark[data-face="4"] i:nth-child(9),
-.atlasMark[data-face="5"] i:nth-child(1), .atlasMark[data-face="5"] i:nth-child(3), .atlasMark[data-face="5"] i:nth-child(5), .atlasMark[data-face="5"] i:nth-child(7), .atlasMark[data-face="5"] i:nth-child(9),
-.atlasMark[data-face="6"] i:nth-child(1), .atlasMark[data-face="6"] i:nth-child(3), .atlasMark[data-face="6"] i:nth-child(4), .atlasMark[data-face="6"] i:nth-child(6), .atlasMark[data-face="6"] i:nth-child(7), .atlasMark[data-face="6"] i:nth-child(9) { opacity: 1; background: var(--atlas); transform: translateZ(8px); }
-.atomOrbit { z-index: 1; width: 360px; height: 160px; position: absolute; top: 50%; left: 50%; border: 1px solid color-mix(in srgb, var(--atlas) 30%, transparent); border-radius: 50%; pointer-events: none; }
-.atomOrbitOne { transform: translate(-50%, -50%) rotate(58deg); }
-.atomOrbitTwo { transform: translate(-50%, -50%) rotate(-58deg); }
-.atomOrbit i { width: 14px; height: 14px; position: absolute; top: calc(50% - 7px); right: -7px; border: 3px solid var(--background); border-radius: 50%; background: var(--atlas); }
-.orbit { z-index: 2; width: 280px; height: 280px; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); border: 1px solid color-mix(in srgb, var(--atlas) 38%, transparent); border-radius: 50%; pointer-events: none; }
-.orbit span { --start: 0deg; --counter-start: 0deg; width: 18px; height: 18px; position: absolute; top: calc(50% - 9px); left: calc(50% - 9px); border: 4px solid var(--background); border-radius: 50%; background: var(--atlas); pointer-events: auto; animation: dotTravel 14s linear infinite; }
-.orbit b { position: absolute; left: 50%; bottom: 26px; padding: .45rem .7rem; opacity: 0; border: 1px solid color-mix(in srgb, var(--atlas) 28%, var(--border)); border-radius: 999px; background: var(--background); color: var(--foreground); font-size: .68rem; font-weight: 600; white-space: nowrap; animation: pillCounterTravel 14s linear infinite; transition: opacity var(--motion-fast) ease; }
-.orbit span:hover b { opacity: 1; }
-.orbit .nodeOne { --start: 0deg; --counter-start: 0deg; }
-.orbit .nodeTwo { --start: 90deg; --counter-start: -90deg; }
-.orbit .nodeThree { --start: 180deg; --counter-start: -180deg; }
-.orbit .nodeFour { --start: 270deg; --counter-start: -270deg; }
-.atlas:has(.orbit span:hover) .orbit span,
-.atlas:has(.orbit span:hover) .orbit b { animation-play-state: paused; }
+.primaryAction {
+  min-height: 46px;
+  padding: 0 var(--space-4);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--foreground);
+  border-radius: 8px;
+  background: var(--foreground);
+  color: var(--background);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform var(--motion-fast) var(--ease-out), opacity var(--motion-fast) ease;
+}
+
+.primaryAction:hover,
+.primaryAction:focus-visible {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.ecosystem {
+  --grid-width: min(100%, 1520px);
+  --grid-height: 456px;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  isolation: isolate;
+}
+
+.ecosystem::before {
+  content: "";
+  position: absolute;
+  width: var(--grid-width);
+  height: var(--grid-height);
+  left: 50%;
+  top: 50%;
+  z-index: 0;
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--border) 22%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--border) 22%, transparent) 1px, transparent 1px);
+  background-size: 5% 16.6667%;
+  mask-image: radial-gradient(ellipse at 50% 50%, #000 0 52%, transparent 78%);
+  transform: translate(-50%, -50%);
+}
+
+.ecosystem::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    radial-gradient(ellipse 30% 58% at 50% 50%, var(--background) 0 54%, transparent 82%),
+    linear-gradient(90deg, transparent 0 30%, color-mix(in srgb, var(--background) 76%, transparent) 43% 57%, transparent 70%),
+    linear-gradient(180deg, color-mix(in srgb, var(--background) 58%, transparent) 0%, transparent 22% 78%, color-mix(in srgb, var(--background) 58%, transparent) 100%);
+  pointer-events: none;
+}
+
+.traces {
+  position: absolute;
+  width: var(--grid-width);
+  height: var(--grid-height);
+  left: 50%;
+  top: 50%;
+  z-index: 1;
+  overflow: hidden;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse at 50% 50%, #000 0 58%, transparent 82%);
+  transform: translate(-50%, -50%);
+}
+
+.traces i {
+  position: absolute;
+  display: block;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent 0%, var(--atlas) 50%, transparent 100%);
+}
+
+.traces i:nth-child(1),
+.traces i:nth-child(3) {
+  width: 6.75%;
+  height: 2px;
+  left: 0;
+  top: 50%;
+  animation: traceHorizontal 8s 0.8s linear infinite;
+}
+
+.traces i:nth-child(2),
+.traces i:nth-child(4) {
+  width: 2px;
+  height: 22.5%;
+  left: 80%;
+  top: 0;
+  background: linear-gradient(180deg, transparent 0%, var(--atlas) 50%, transparent 100%);
+  animation: traceVertical 9s 3.4s linear infinite;
+}
+
+.traces i:nth-child(3) {
+  top: 16.6667%;
+  animation-duration: 6.8s;
+  animation-delay: 2.2s;
+}
+
+.traces i:nth-child(4) {
+  left: 20%;
+  animation-duration: 7.2s;
+  animation-delay: 1.1s;
+}
+
+.systemIndex {
+  width: var(--grid-width);
+  height: var(--grid-height);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(20, minmax(0, 1fr));
+  grid-template-rows: repeat(6, minmax(0, 1fr));
+  gap: 0;
+  transform: translate(-50%, -50%);
+}
+
+.systemLogo {
+  --accent: var(--atlas);
+  --scale: 1;
+  grid-column: var(--column);
+  grid-row: var(--row);
+  min-width: 0;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: var(--foreground);
+  transform: scale(var(--scale));
+  transition: opacity var(--motion-base) ease, transform var(--motion-base) var(--ease-out);
+}
+
+.systemIndex:has(.systemLogo:hover) .systemLogo,
+.systemIndex:has(.systemLogo:focus-visible) .systemLogo {
+  opacity: 0.42;
+}
+
+.systemLogo:hover,
+.systemLogo:focus-visible {
+  z-index: 4;
+  opacity: 1 !important;
+  transform: scale(calc(var(--scale) + 0.04));
+}
+
+.systemLogo img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  filter: grayscale(1) saturate(0) contrast(0.92);
+  opacity: 0.58;
+  transition: opacity var(--motion-base) ease, filter var(--motion-base) ease, transform var(--motion-base) var(--ease-out);
+}
+
+.systemLogo:hover img,
+.systemLogo:focus-visible img {
+  opacity: 1 !important;
+  filter: none !important;
+  transform: translateY(-6px);
+}
+
+.systemIndex:has(.systemLogo:hover) .systemLogo img,
+.systemIndex:has(.systemLogo:focus-visible) .systemLogo img {
+  animation-play-state: paused;
+}
+
+.systemLogo:nth-child(3n + 1) img { animation-delay: 0.2s; }
+.systemLogo:nth-child(3n + 2) img { animation-delay: 2.1s; }
+.systemLogo:nth-child(3n + 3) img { animation-delay: 4s; }
+.systemLogo:nth-child(4n + 1) img { animation-duration: 9s; }
+.systemLogo:nth-child(4n + 2) img { animation-duration: 11s; }
+.systemLogo:nth-child(4n + 3) img { animation-duration: 10s; }
+.systemLogo:nth-child(4n + 4) img { animation-duration: 12s; }
+
+.systemMeta {
+  width: 148px;
+  position: absolute;
+  top: calc(100% - 8px);
+  left: 50%;
+  padding: 8px 10px;
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  border: 0;
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--background) 82%, transparent);
+  backdrop-filter: blur(12px);
+  box-shadow: none;
+  opacity: 0;
+  text-align: center;
+  transform: translateX(-50%) translateY(4px);
+  transition: opacity var(--motion-fast) ease, transform var(--motion-fast) ease;
+  pointer-events: none;
+}
+
+.systemLogo:hover .systemMeta,
+.systemLogo:focus-visible .systemMeta {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.systemLogo:nth-last-child(-n + 3) .systemMeta {
+  top: auto;
+  bottom: calc(100% - 8px);
+}
+
+.systemMeta strong {
+  color: var(--foreground);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.systemMeta small,
+.systemMeta em {
+  color: var(--gray-muted);
+  font-size: 0.74rem;
+  font-style: normal;
+  line-height: 1.3;
+  text-transform: capitalize;
+}
+
+.systemMeta small {
+  margin-bottom: 4px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .copy,
+  .ecosystem {
+    animation: fadeInUp 320ms var(--ease-out) both;
+  }
+
+  .ecosystem {
+    animation-delay: 60ms;
+  }
+
+  .systemLogo img {
+    animation-name: logoReveal;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+  }
+}
+
+@media (max-width: 1100px) {
+  .hero {
+    min-height: 58svh;
+  }
+
+  .ecosystem {
+    opacity: 0.74;
+  }
+}
 
 @media (max-width: 700px) {
   .hero {
-    padding-block: var(--space-8);
-    grid-template-columns: 1fr;
-    gap: var(--space-6);
+    min-height: auto;
+    padding-block: var(--space-7);
   }
-  .atlas { min-height: 340px; }
+
+  .copy h1 {
+    max-width: 420px;
+    font-size: 34px;
+    line-height: 39px;
+  }
+
+  .copy > p:not(.eyebrow) {
+    font-size: 17px;
+    line-height: 28px;
+  }
+
+  .actions {
+    max-width: 420px;
+  }
+
+  .ecosystem {
+    display: none;
+  }
+
 }
-@media (prefers-reduced-motion: no-preference) {
-  .copy { animation: fadeInUp 360ms var(--ease-out) both; }
-  .atlas { animation: fadeInUp 420ms 80ms var(--ease-out) both; }
-  .atomOrbitOne { animation: atomOrbitOne 16s linear infinite; }
-  .atomOrbitTwo { animation: atomOrbitTwo 20s linear infinite reverse; }
-  .atlas:has(.orbit span:hover) .atomOrbit { animation-play-state: paused; }
+
+@media (max-width: 460px) {
+  .copy h1 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+
+  .systemIndex {
+    display: none;
+  }
 }
-@keyframes atomOrbitOne { to { transform: translate(-50%, -50%) rotate(418deg); } }
-@keyframes atomOrbitTwo { to { transform: translate(-50%, -50%) rotate(302deg); } }
-@keyframes dotTravel {
-  from { transform: rotate(var(--start)) translateY(-140px); }
-  to { transform: rotate(calc(var(--start) + 360deg)) translateY(-140px); }
+
+@keyframes traceHorizontal {
+  0%,
+  50%,
+  100% {
+    opacity: 0;
+    transform: translateX(-104px);
+  }
+  56%,
+  84% {
+    opacity: 0.78;
+  }
+  94% {
+    opacity: 0;
+    transform: translateX(var(--grid-width));
+  }
 }
-@keyframes pillCounterTravel {
-  from { transform: translateX(-50%) rotate(var(--counter-start)); }
-  to { transform: translateX(-50%) rotate(calc(var(--counter-start) - 360deg)); }
+
+@keyframes traceVertical {
+  0%,
+  52%,
+  100% {
+    opacity: 0;
+    transform: translateY(-104px);
+  }
+  58%,
+  84% {
+    opacity: 0.72;
+  }
+  94% {
+    opacity: 0;
+    transform: translateY(var(--grid-height));
+  }
 }
+
+@keyframes logoReveal {
+  0%,
+  64%,
+  100% {
+    opacity: 0.58;
+    filter: grayscale(1) saturate(0) contrast(0.92);
+  }
+  70%,
+  84% {
+    opacity: 1;
+    filter: none;
+  }
+  88% {
+    opacity: 0.58;
+    filter: grayscale(1) saturate(0) contrast(0.92);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .atlasMark { transform: translate(-50%, -50%) rotate(45deg); }
-  .orbit span, .orbit b { animation: none; }
+  .copy,
+  .ecosystem,
+  .traces i,
+  .systemLogo img {
+    animation: none;
+  }
 }

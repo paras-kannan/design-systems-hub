@@ -1,92 +1,95 @@
 "use client";
 
 import Image from "next/image";
-import { useRef, useState } from "react";
+import Link from "next/link";
+import type { CSSProperties } from "react";
+import type { DesignSystem } from "@/lib/types";
 import { SiteHeader } from "./SiteHeader";
 import styles from "./Hero.module.css";
 
-const systemLogos = [
-  { name: "Carbon", src: "/carbon-logo.png" },
-  { name: "Polaris", src: "/system-logos/shopify.svg" },
-  { name: "Primer", src: "/system-logos/github.svg" },
-  { name: "Atlassian", src: "/system-logos/atlassian.svg" },
-  { name: "Material", src: "/system-logos/mui.svg" },
-  { name: "Spectrum", src: "/system-logos/adobe.svg" },
-  { name: "Lightning", src: "/system-logos/salesforce.svg" },
-  { name: "Fluent", src: "/system-logos/microsoft.svg" },
-  { name: "Ant Design", src: "/system-logos/antdesign.svg" },
-  { name: "Chakra", src: "/system-logos/chakraui.svg" },
-  { name: "Radix", src: "/system-logos/radixui.svg" },
-  { name: "shadcn/ui", src: "/system-logos/shadcnui.svg" },
-  { name: "PatternFly", src: "/system-logos/redhat.svg" },
-  { name: "GOV.UK", src: "/system-logos/govuk.svg" },
-];
+type HeroSystem = Pick<
+  DesignSystem,
+  "id" | "name" | "company" | "logo_path"
+>;
+
+const systemPresentation: Record<string, { logo: string; accent: string; column: string; row: string; scale: number }> = {
+  carbon: { logo: "/carbon-logo.png", accent: "#0f62fe", column: "16", row: "2", scale: 1.12 },
+  "github-primer": { logo: "/system-logos/github.svg?v=3", accent: "#0969da", column: "1", row: "1", scale: 0.92 },
+  "aws-cloudscape-design-system": { logo: "/system-logos/aws.svg?v=3", accent: "#ff9900", column: "19", row: "1", scale: 1 },
+  "adobe-spectrum": { logo: "/system-logos/adobe.svg?v=3", accent: "#fa0f00", column: "4", row: "1", scale: 0.88 },
+  "fluent-ui": { logo: "/system-logos/microsoft.svg?v=3", accent: "#0078d4", column: "18", row: "3", scale: 0.9 },
+  "atlassian-design-system": { logo: "/system-logos/atlassian.svg?v=3", accent: "#0052cc", column: "1", row: "4", scale: 0.88 },
+  "shopify-polaris": { logo: "/system-logos/shopify.svg?v=3", accent: "#008060", column: "15", row: "5", scale: 0.94 },
+  patternfly: { logo: "/system-logos/redhat.svg?v=3", accent: "#ee0000", column: "19", row: "6", scale: 0.9 },
+  "google-material-design": { logo: "/system-logos/mui.svg?v=3", accent: "#1a73e8", column: "5", row: "6", scale: 0.92 },
+  "alibaba-ant-design": { logo: "/system-logos/antdesign.svg?v=3", accent: "#1677ff", column: "3", row: "5", scale: 0.84 },
+  "amplify-ui": { logo: "/system-logos/aws.svg?v=3", accent: "#ff9900", column: "1", row: "6", scale: 0.82 },
+  "apple-developer-design-guidelines": { logo: "/system-logos/apple.svg", accent: "#1d1d1f", column: "15", row: "1", scale: 0.82 },
+  "chakra-ui": { logo: "/system-logos/chakraui.svg?v=3", accent: "#319795", column: "18", row: "5", scale: 0.82 },
+  "gov-uk-design-system": { logo: "/system-logos/govuk.svg?v=3", accent: "#005ea5", column: "3", row: "3", scale: 0.82 },
+  radix: { logo: "/system-logos/radixui.svg", accent: "#111111", column: "19", row: "4", scale: 0.82 },
+  "salesforce-lightning-design-system": { logo: "/system-logos/salesforce.svg?v=3", accent: "#0176d3", column: "16", row: "4", scale: 0.86 },
+  "shadcn-ui": { logo: "/system-logos/shadcnui.svg", accent: "#111111", column: "5", row: "4", scale: 0.82 },
+};
 
 export function Hero({
   query,
   onQueryChange,
+  systems,
 }: {
-  query: string;
-  onQueryChange: (query: string) => void;
+  query?: string;
+  onQueryChange?: (query: string) => void;
+  systems: HeroSystem[];
 }) {
-  const atlasRef = useRef<HTMLDivElement>(null);
-  const [face, setFace] = useState(1);
-
-  function moveAtlas(event: React.PointerEvent<HTMLDivElement>) {
-    const atlas = atlasRef.current;
-    if (!atlas) return;
-    const bounds = atlas.getBoundingClientRect();
-    const x = ((event.clientX - bounds.left) / bounds.width - .5) * 2;
-    const y = ((event.clientY - bounds.top) / bounds.height - .5) * 2;
-    atlas.style.setProperty("--tilt-x", `${-y * 7}deg`);
-    atlas.style.setProperty("--tilt-y", `${x * 7}deg`);
-    const angle = Math.atan2(y, x) + Math.PI;
-    setFace(Math.floor(angle / (Math.PI / 3)) + 1);
-  }
-
-  function resetAtlas() {
-    const atlas = atlasRef.current;
-    if (!atlas) return;
-    atlas.style.setProperty("--tilt-x", "0deg");
-    atlas.style.setProperty("--tilt-y", "0deg");
-    setFace(1);
-  }
-
   return (
     <>
       <SiteHeader query={query} onQueryChange={onQueryChange} />
       <header className={styles.wrapper}>
         <div className={styles.hero}>
-          <div className={styles.copy}>
-            <p className={styles.kicker}>Design systems, decoded</p>
-            <h1>See how great products are designed</h1>
-            <p>
-              Explore the foundations, components, patterns, and code behind
-              leading design systems, all in one practical reference.
-            </p>
-            <ul className={styles.outcomes}>
-              <li>Compare systems</li>
-              <li>Study proven patterns</li>
-              <li>Start building</li>
-            </ul>
+          <div className={styles.ecosystem} aria-label="Featured design systems">
+            <div className={styles.traces} aria-hidden="true">
+              <i />
+              <i />
+              <i />
+              <i />
+            </div>
+            <div className={styles.systemIndex}>
+              {systems.map((system) => {
+                const presentation = systemPresentation[system.id];
+                const href = `/design-systems/${system.id}`;
+                const logo = presentation?.logo ?? system.logo_path ?? "/system-logos/github.svg";
+
+                return (
+                  <Link
+                    key={system.id}
+                    className={styles.systemLogo}
+                    href={href}
+                    style={{
+                      "--accent": presentation?.accent ?? "#1868db",
+                      "--column": presentation?.column ?? "auto",
+                      "--row": presentation?.row ?? "auto",
+                      "--scale": presentation?.scale ?? 1,
+                    } as CSSProperties}
+                  >
+                    <Image src={logo} alt="" width={52} height={52} />
+                    <span className={styles.systemMeta}>
+                      <strong>{system.name}</strong>
+                      <small>{system.company}</small>
+                    </span>
+                  </Link>
+                );
+              })}
+            </div>
           </div>
-          <div ref={atlasRef} className={styles.atlas} onPointerMove={moveAtlas} onPointerLeave={resetAtlas} aria-hidden="true">
-            <div className={styles.logoGrid}>
-              {systemLogos.map((logo) => (
-                <span className={styles.logoTile} key={logo.name} title={logo.name}>
-                  <Image src={logo.src} alt="" width={54} height={54} />
-                </span>
-              ))}
+          <div className={styles.copy}>
+            <p className={styles.eyebrow}>Design systems, decoded</p>
+            <h1>Explore the systems behind great products.</h1>
+            <p>Research 150+ design systems across foundations, components, patterns, guidance, and code.</p>
+            <div className={styles.actions}>
+              <Link className={styles.primaryAction} href="/design-systems">
+                Browse systems
+              </Link>
             </div>
-            <div className={`${styles.atomOrbit} ${styles.atomOrbitOne}`}><i /></div>
-            <div className={`${styles.atomOrbit} ${styles.atomOrbitTwo}`}><i /></div>
-            <div className={styles.orbit}>
-              <span className={styles.nodeOne}><b>Foundations</b></span>
-              <span className={styles.nodeTwo}><b>Components</b></span>
-              <span className={styles.nodeThree}><b>Patterns</b></span>
-              <span className={styles.nodeFour}><b>Tokens</b></span>
-            </div>
-            <div className={styles.atlasMark} data-face={face}><i /><i /><i /><i /><i /><i /><i /><i /><i /></div>
           </div>
         </div>
       </header>

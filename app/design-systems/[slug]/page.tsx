@@ -110,7 +110,7 @@ export default async function DesignSystemPage({
       <nav className={styles.backBar} aria-label="Back navigation">
         <div className={styles.backBarInner}>
           <ButtonLink
-            href="/#catalog"
+            href="/design-systems"
             hierarchy="tertiaryGray"
             leadingIcon={<ArrowLeft aria-hidden="true" />}
           >
