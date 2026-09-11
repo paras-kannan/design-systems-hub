@@ -8,20 +8,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:17:53.654Z",
+    "fetched_at": "2026-09-11T10:16:54.759Z",
     "commit_activity": null,
     "top_issues": null
   },
   "adobe-spectrum": {
-    "stars": 15862,
-    "open_issues": 594,
-    "last_commit_at": "2026-09-10T04:05:38Z",
+    "stars": 15864,
+    "open_issues": 601,
+    "last_commit_at": "2026-09-11T03:26:51Z",
     "contributors_count": 530,
     "latest_release_tag": "react-aria-components@1.21.0",
     "latest_release_at": "2026-09-04T19:44:19Z",
-    "npm_weekly_downloads": 1027291,
+    "npm_weekly_downloads": 680342,
     "npm_package_size_kb": 105,
-    "fetched_at": "2026-09-10T10:17:54.155Z",
+    "fetched_at": "2026-09-11T10:16:55.262Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -732,7 +732,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:17:56.212Z",
+    "fetched_at": "2026-09-11T10:16:57.559Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -745,7 +745,7 @@
     "latest_release_at": "2026-09-09T17:30:30Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:17:56.887Z",
+    "fetched_at": "2026-09-11T10:16:58.274Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -772,15 +772,15 @@
     ]
   },
   "alibaba-ant-design": {
-    "stars": 99463,
-    "open_issues": 1087,
-    "last_commit_at": "2026-09-10T09:55:28Z",
+    "stars": 99479,
+    "open_issues": 1075,
+    "last_commit_at": "2026-09-11T10:16:07Z",
     "contributors_count": 2761,
     "latest_release_tag": "6.6.3",
     "latest_release_at": "2026-09-07T08:37:14Z",
-    "npm_weekly_downloads": 3199837,
+    "npm_weekly_downloads": 1924589,
     "npm_package_size_kb": 445,
-    "fetched_at": "2026-09-10T10:17:58.615Z",
+    "fetched_at": "2026-09-11T10:16:59.811Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -1447,14 +1447,14 @@
       },
       {
         "week": "2026-09-06",
-        "commits": 33,
+        "commits": 42,
         "days": [
           9,
           11,
           2,
           4,
           7,
-          0,
+          9,
           0
         ]
       }
@@ -1494,692 +1494,15 @@
   },
   "amplify-ui": {
     "stars": 1141,
-    "open_issues": 227,
-    "last_commit_at": "2026-09-10T00:45:41Z",
+    "open_issues": 233,
+    "last_commit_at": "2026-09-11T08:47:04Z",
     "contributors_count": 166,
     "latest_release_tag": "@aws-amplify/ui-react-storage@3.18.2",
     "latest_release_at": "2026-09-01T12:59:23Z",
-    "npm_weekly_downloads": 253459,
+    "npm_weekly_downloads": 193527,
     "npm_package_size_kb": 154,
-    "fetched_at": "2026-09-10T10:18:00.436Z",
-    "commit_activity": [
-      {
-        "week": "2025-09-14",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-21",
-        "commits": 13,
-        "days": [
-          0,
-          0,
-          6,
-          1,
-          3,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-28",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-05",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-12",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-19",
-        "commits": 12,
-        "days": [
-          0,
-          0,
-          5,
-          2,
-          2,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-26",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-02",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-09",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-16",
-        "commits": 8,
-        "days": [
-          0,
-          2,
-          0,
-          3,
-          2,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-23",
-        "commits": 2,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "week": "2025-11-30",
-        "commits": 7,
-        "days": [
-          0,
-          1,
-          0,
-          1,
-          0,
-          5,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-07",
-        "commits": 6,
-        "days": [
-          0,
-          1,
-          1,
-          0,
-          3,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-14",
-        "commits": 3,
-        "days": [
-          1,
-          1,
-          0,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-21",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-28",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-04",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          0,
-          2,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-11",
-        "commits": 8,
-        "days": [
-          0,
-          2,
-          3,
-          3,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-18",
-        "commits": 8,
-        "days": [
-          0,
-          0,
-          1,
-          5,
-          2,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-25",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-01",
-        "commits": 13,
-        "days": [
-          0,
-          3,
-          3,
-          2,
-          1,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-08",
-        "commits": 7,
-        "days": [
-          0,
-          2,
-          0,
-          4,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-15",
-        "commits": 7,
-        "days": [
-          0,
-          2,
-          0,
-          1,
-          2,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-22",
-        "commits": 13,
-        "days": [
-          0,
-          1,
-          0,
-          1,
-          6,
-          5,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-01",
-        "commits": 12,
-        "days": [
-          0,
-          2,
-          3,
-          1,
-          5,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-08",
-        "commits": 12,
-        "days": [
-          0,
-          0,
-          3,
-          4,
-          3,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-15",
-        "commits": 13,
-        "days": [
-          0,
-          7,
-          1,
-          1,
-          2,
-          1,
-          1
-        ]
-      },
-      {
-        "week": "2026-03-22",
-        "commits": 3,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-29",
-        "commits": 5,
-        "days": [
-          0,
-          0,
-          3,
-          0,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-05",
-        "commits": 6,
-        "days": [
-          0,
-          0,
-          1,
-          3,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-12",
-        "commits": 6,
-        "days": [
-          0,
-          3,
-          0,
-          0,
-          0,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-19",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          2,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-26",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-03",
-        "commits": 5,
-        "days": [
-          0,
-          1,
-          1,
-          0,
-          0,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-10",
-        "commits": 3,
-        "days": [
-          0,
-          0,
-          2,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-17",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-24",
-        "commits": 4,
-        "days": [
-          0,
-          0,
-          0,
-          4,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-31",
-        "commits": 7,
-        "days": [
-          0,
-          0,
-          2,
-          0,
-          1,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-07",
-        "commits": 5,
-        "days": [
-          1,
-          1,
-          1,
-          0,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-14",
-        "commits": 8,
-        "days": [
-          0,
-          3,
-          5,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-21",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-28",
-        "commits": 2,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "week": "2026-07-05",
-        "commits": 7,
-        "days": [
-          3,
-          2,
-          0,
-          0,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-12",
-        "commits": 8,
-        "days": [
-          0,
-          0,
-          1,
-          2,
-          5,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-19",
-        "commits": 13,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          7,
-          5
-        ]
-      },
-      {
-        "week": "2026-07-26",
-        "commits": 13,
-        "days": [
-          0,
-          8,
-          3,
-          0,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-02",
-        "commits": 12,
-        "days": [
-          0,
-          7,
-          4,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-09",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-16",
-        "commits": 2,
-        "days": [
-          0,
-          1,
-          1,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-23",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-30",
-        "commits": 7,
-        "days": [
-          0,
-          1,
-          2,
-          2,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-09-06",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      }
-    ],
+    "fetched_at": "2026-09-11T10:17:01.558Z",
+    "commit_activity": null,
     "top_issues": [
       {
         "number": 5048,
@@ -2224,7 +1547,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:02.312Z",
+    "fetched_at": "2026-09-11T10:17:03.600Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -2237,7 +1560,7 @@
     "latest_release_at": "2021-08-17T14:24:08Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:02.813Z",
+    "fetched_at": "2026-09-11T10:17:04.101Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -2276,9 +1599,9 @@
     "contributors_count": 83,
     "latest_release_tag": "@artsy/palette@46.9.3",
     "latest_release_at": "2026-06-24T14:09:44Z",
-    "npm_weekly_downloads": 3690,
+    "npm_weekly_downloads": 2687,
     "npm_package_size_kb": 68,
-    "fetched_at": "2026-09-10T10:18:04.650Z",
+    "fetched_at": "2026-09-11T10:17:05.685Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -2311,9 +1634,9 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 8811,
+    "npm_weekly_downloads": 3971,
     "npm_package_size_kb": 0,
-    "fetched_at": "2026-09-10T10:18:06.419Z",
+    "fetched_at": "2026-09-11T10:17:07.806Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -2324,9 +1647,9 @@
     "contributors_count": 14,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 194,
+    "npm_weekly_downloads": 153,
     "npm_package_size_kb": 62,
-    "fetched_at": "2026-09-10T10:18:07.329Z",
+    "fetched_at": "2026-09-11T10:17:09.024Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -2361,9 +1684,9 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 454330,
+    "npm_weekly_downloads": 300022,
     "npm_package_size_kb": 1,
-    "fetched_at": "2026-09-10T10:18:09.695Z",
+    "fetched_at": "2026-09-11T10:17:10.654Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -2376,7 +1699,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:10.395Z",
+    "fetched_at": "2026-09-11T10:17:11.730Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -2415,14 +1738,14 @@
   },
   "autoguru-overdrive": {
     "stars": 49,
-    "open_issues": 9,
-    "last_commit_at": "2026-09-10T05:31:33Z",
+    "open_issues": 6,
+    "last_commit_at": "2026-09-11T06:19:35Z",
     "contributors_count": 14,
     "latest_release_tag": "v5.0.0",
     "latest_release_at": "2026-09-10T04:39:15Z",
-    "npm_weekly_downloads": 308,
-    "npm_package_size_kb": 111,
-    "fetched_at": "2026-09-10T10:18:13.015Z",
+    "npm_weekly_downloads": 90,
+    "npm_package_size_kb": 112,
+    "fetched_at": "2026-09-11T10:17:13.769Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -2447,15 +1770,15 @@
     ]
   },
   "aws-cloudscape-design-system": {
-    "stars": 2642,
-    "open_issues": 217,
-    "last_commit_at": "2026-09-10T09:54:53Z",
+    "stars": 2644,
+    "open_issues": 214,
+    "last_commit_at": "2026-09-11T10:08:39Z",
     "contributors_count": 87,
-    "latest_release_tag": "3.0.1368",
-    "latest_release_at": "2026-09-09T14:18:51Z",
-    "npm_weekly_downloads": 92036,
+    "latest_release_tag": "3.0.1371",
+    "latest_release_at": "2026-09-10T14:17:20Z",
+    "npm_weekly_downloads": 82738,
     "npm_package_size_kb": 223,
-    "fetched_at": "2026-09-10T10:18:14.986Z",
+    "fetched_at": "2026-09-11T10:17:21.242Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -2494,687 +1817,10 @@
     "contributors_count": 253,
     "latest_release_tag": "43.19.0",
     "latest_release_at": "2026-08-04T08:08:02Z",
-    "npm_weekly_downloads": 1390,
+    "npm_weekly_downloads": 768,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:23.528Z",
-    "commit_activity": [
-      {
-        "week": "2025-09-14",
-        "commits": 6,
-        "days": [
-          0,
-          1,
-          0,
-          2,
-          2,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-21",
-        "commits": 19,
-        "days": [
-          0,
-          2,
-          10,
-          3,
-          1,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-28",
-        "commits": 12,
-        "days": [
-          2,
-          2,
-          8,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-05",
-        "commits": 6,
-        "days": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          3
-        ]
-      },
-      {
-        "week": "2025-10-12",
-        "commits": 6,
-        "days": [
-          0,
-          2,
-          1,
-          1,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-19",
-        "commits": 4,
-        "days": [
-          0,
-          0,
-          3,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-26",
-        "commits": 12,
-        "days": [
-          0,
-          1,
-          2,
-          6,
-          2,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-02",
-        "commits": 3,
-        "days": [
-          0,
-          1,
-          1,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-09",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-16",
-        "commits": 5,
-        "days": [
-          0,
-          1,
-          0,
-          1,
-          1,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-23",
-        "commits": 4,
-        "days": [
-          0,
-          1,
-          1,
-          2,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-30",
-        "commits": 9,
-        "days": [
-          0,
-          3,
-          4,
-          0,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-07",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-14",
-        "commits": 7,
-        "days": [
-          0,
-          0,
-          3,
-          2,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-21",
-        "commits": 4,
-        "days": [
-          0,
-          1,
-          0,
-          3,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-28",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-04",
-        "commits": 10,
-        "days": [
-          1,
-          1,
-          2,
-          4,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-11",
-        "commits": 3,
-        "days": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-18",
-        "commits": 6,
-        "days": [
-          0,
-          1,
-          0,
-          2,
-          2,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-25",
-        "commits": 7,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          7,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-01",
-        "commits": 14,
-        "days": [
-          0,
-          4,
-          7,
-          0,
-          3,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-08",
-        "commits": 10,
-        "days": [
-          0,
-          0,
-          2,
-          6,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-15",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-22",
-        "commits": 9,
-        "days": [
-          0,
-          0,
-          2,
-          2,
-          4,
-          0,
-          1
-        ]
-      },
-      {
-        "week": "2026-03-01",
-        "commits": 4,
-        "days": [
-          1,
-          0,
-          1,
-          1,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-08",
-        "commits": 7,
-        "days": [
-          0,
-          1,
-          0,
-          1,
-          1,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-15",
-        "commits": 16,
-        "days": [
-          0,
-          5,
-          0,
-          4,
-          4,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-22",
-        "commits": 33,
-        "days": [
-          0,
-          4,
-          4,
-          0,
-          25,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-29",
-        "commits": 12,
-        "days": [
-          0,
-          0,
-          2,
-          3,
-          4,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-05",
-        "commits": 31,
-        "days": [
-          0,
-          2,
-          7,
-          7,
-          8,
-          7,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-12",
-        "commits": 15,
-        "days": [
-          0,
-          0,
-          3,
-          6,
-          0,
-          6,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-19",
-        "commits": 15,
-        "days": [
-          0,
-          0,
-          1,
-          5,
-          7,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-26",
-        "commits": 6,
-        "days": [
-          0,
-          3,
-          0,
-          1,
-          2,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-03",
-        "commits": 13,
-        "days": [
-          0,
-          0,
-          0,
-          2,
-          2,
-          7,
-          2
-        ]
-      },
-      {
-        "week": "2026-05-10",
-        "commits": 13,
-        "days": [
-          0,
-          3,
-          3,
-          3,
-          2,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-17",
-        "commits": 20,
-        "days": [
-          0,
-          1,
-          4,
-          3,
-          7,
-          5,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-24",
-        "commits": 12,
-        "days": [
-          0,
-          5,
-          0,
-          2,
-          1,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-31",
-        "commits": 4,
-        "days": [
-          0,
-          1,
-          1,
-          0,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-07",
-        "commits": 9,
-        "days": [
-          0,
-          4,
-          1,
-          2,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-14",
-        "commits": 7,
-        "days": [
-          0,
-          2,
-          2,
-          3,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-21",
-        "commits": 14,
-        "days": [
-          0,
-          1,
-          9,
-          2,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-28",
-        "commits": 17,
-        "days": [
-          0,
-          1,
-          1,
-          3,
-          8,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-05",
-        "commits": 26,
-        "days": [
-          0,
-          15,
-          7,
-          3,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-12",
-        "commits": 24,
-        "days": [
-          0,
-          3,
-          6,
-          7,
-          3,
-          5,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-19",
-        "commits": 40,
-        "days": [
-          0,
-          1,
-          0,
-          5,
-          22,
-          12,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-26",
-        "commits": 18,
-        "days": [
-          1,
-          9,
-          1,
-          4,
-          1,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-02",
-        "commits": 2,
-        "days": [
-          0,
-          1,
-          0,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-09",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-16",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-23",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-30",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-09-06",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      }
-    ],
+    "fetched_at": "2026-09-11T10:17:23.380Z",
+    "commit_activity": null,
     "top_issues": []
   },
   "bbc-gel-global-experience-language": {
@@ -3186,7 +1832,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:28.147Z",
+    "fetched_at": "2026-09-11T10:17:28.219Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -3227,9 +1873,9 @@
     "contributors_count": 16,
     "latest_release_tag": "v0.23.6",
     "latest_release_at": "2026-07-29T10:15:37Z",
-    "npm_weekly_downloads": 195,
+    "npm_weekly_downloads": 189,
     "npm_package_size_kb": 340,
-    "fetched_at": "2026-09-10T10:18:29.944Z",
+    "fetched_at": "2026-09-11T10:17:29.811Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -3261,15 +1907,15 @@
     ]
   },
   "blueprint": {
-    "stars": 22043,
+    "stars": 22045,
     "open_issues": 946,
-    "last_commit_at": "2026-09-09T15:07:33Z",
+    "last_commit_at": "2026-09-11T06:57:59Z",
     "contributors_count": 465,
     "latest_release_tag": "@blueprintjs/labs@6.4.4",
     "latest_release_at": "2026-07-28T17:56:34Z",
-    "npm_weekly_downloads": 342934,
+    "npm_weekly_downloads": 192728,
     "npm_package_size_kb": 89,
-    "fetched_at": "2026-09-10T10:18:31.688Z",
+    "fetched_at": "2026-09-11T10:17:31.810Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -3989,14 +2635,14 @@
   },
   "bold-bridge-design-system": {
     "stars": 82,
-    "open_issues": 53,
-    "last_commit_at": "2026-09-10T05:38:46Z",
+    "open_issues": 54,
+    "last_commit_at": "2026-09-10T19:15:49Z",
     "contributors_count": 56,
     "latest_release_tag": "v1.3.0",
     "latest_release_at": "2026-08-20T21:51:25Z",
-    "npm_weekly_downloads": 290,
+    "npm_weekly_downloads": 163,
     "npm_package_size_kb": 247,
-    "fetched_at": "2026-09-10T10:18:33.453Z",
+    "fetched_at": "2026-09-11T10:17:33.734Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -4035,20 +2681,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:35.630Z",
+    "fetched_at": "2026-09-11T10:17:35.872Z",
     "commit_activity": null,
     "top_issues": null
   },
   "braid-design-system": {
     "stars": 1571,
-    "open_issues": 4,
-    "last_commit_at": "2026-09-10T05:59:39Z",
+    "open_issues": 3,
+    "last_commit_at": "2026-09-11T06:24:44Z",
     "contributors_count": 41,
-    "latest_release_tag": "braid-design-system@34.8.1",
-    "latest_release_at": "2026-09-03T05:07:10Z",
-    "npm_weekly_downloads": 6775,
+    "latest_release_tag": "braid-design-system@34.8.2",
+    "latest_release_at": "2026-09-11T03:25:41Z",
+    "npm_weekly_downloads": 4199,
     "npm_package_size_kb": 141,
-    "fetched_at": "2026-09-10T10:18:36.345Z",
+    "fetched_at": "2026-09-11T10:17:36.465Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -4069,7 +2715,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:37.998Z",
+    "fetched_at": "2026-09-11T10:17:39.523Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -4113,33 +2759,33 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:39.928Z",
+    "fetched_at": "2026-09-11T10:17:41.156Z",
     "commit_activity": null,
     "top_issues": null
   },
   "cedar": {
-    "stars": 51,
+    "stars": 52,
     "open_issues": 5,
-    "last_commit_at": "2026-09-08T18:03:19Z",
+    "last_commit_at": "2026-09-11T05:07:47Z",
     "contributors_count": 57,
     "latest_release_tag": "v17.0.0",
     "latest_release_at": "2026-06-08T23:49:08Z",
-    "npm_weekly_downloads": 72,
+    "npm_weekly_downloads": 90,
     "npm_package_size_kb": 96,
-    "fetched_at": "2026-09-10T10:18:40.429Z",
+    "fetched_at": "2026-09-11T10:17:41.658Z",
     "commit_activity": null,
     "top_issues": []
   },
   "chakra-ui": {
     "stars": 40641,
-    "open_issues": 15,
-    "last_commit_at": "2026-09-09T21:07:43Z",
+    "open_issues": 28,
+    "last_commit_at": "2026-09-11T02:21:24Z",
     "contributors_count": 820,
     "latest_release_tag": "@chakra-ui/codemod@3.37.0",
     "latest_release_at": "2026-08-28T09:56:51Z",
-    "npm_weekly_downloads": 1537398,
+    "npm_weekly_downloads": 909324,
     "npm_package_size_kb": 306,
-    "fetched_at": "2026-09-10T10:18:42.285Z",
+    "fetched_at": "2026-09-11T10:17:43.819Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -4824,7 +3470,9 @@
         "title": "@chakra-ui/cli typegen custom outPath results in missing relative paths",
         "comments": 8,
         "html_url": "https://github.com/chakra-ui/chakra-ui/issues/10472",
-        "labels": []
+        "labels": [
+          "stale"
+        ]
       }
     ]
   },
@@ -4837,7 +3485,7 @@
     "latest_release_at": "2026-08-31T19:58:09Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:44.096Z",
+    "fetched_at": "2026-09-11T10:17:45.663Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -4865,7 +3513,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:45.928Z",
+    "fetched_at": "2026-09-11T10:17:47.162Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -4884,22 +3532,22 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 256,
+    "npm_weekly_downloads": 132,
     "npm_package_size_kb": 7,
-    "fetched_at": "2026-09-10T10:18:47.616Z",
+    "fetched_at": "2026-09-11T10:17:48.589Z",
     "commit_activity": null,
     "top_issues": null
   },
   "contentful-forma-36": {
     "stars": 361,
-    "open_issues": 28,
-    "last_commit_at": "2026-09-10T06:46:53Z",
+    "open_issues": 25,
+    "last_commit_at": "2026-09-11T09:24:51Z",
     "contributors_count": 163,
-    "latest_release_tag": "@contentful/f36-components@6.20.2",
-    "latest_release_at": "2026-09-09T08:33:50Z",
-    "npm_weekly_downloads": 33939,
+    "latest_release_tag": "@contentful/f36-components@6.22.0",
+    "latest_release_at": "2026-09-10T15:01:18Z",
+    "npm_weekly_downloads": 28266,
     "npm_package_size_kb": 170,
-    "fetched_at": "2026-09-10T10:18:48.546Z",
+    "fetched_at": "2026-09-11T10:17:49.484Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -4945,7 +3593,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": 110,
     "npm_package_size_kb": 8,
-    "fetched_at": "2026-09-10T10:18:50.415Z",
+    "fetched_at": "2026-09-11T10:17:54.446Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -4990,9 +3638,9 @@
     "contributors_count": 33,
     "latest_release_tag": "v7.2.1",
     "latest_release_at": "2026-08-24T14:02:33Z",
-    "npm_weekly_downloads": 2534,
+    "npm_weekly_downloads": 1517,
     "npm_package_size_kb": 162,
-    "fetched_at": "2026-09-10T10:18:52.225Z",
+    "fetched_at": "2026-09-11T10:17:56.659Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -5707,20 +4355,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:54.072Z",
+    "fetched_at": "2026-09-11T10:17:58.614Z",
     "commit_activity": null,
     "top_issues": null
   },
   "denmark-common-design-system": {
     "stars": 53,
-    "open_issues": 49,
+    "open_issues": 48,
     "last_commit_at": "2026-08-31T10:13:47Z",
     "contributors_count": 18,
     "latest_release_tag": "11.3.0",
     "latest_release_at": "2026-08-31T10:13:47Z",
-    "npm_weekly_downloads": 4857,
+    "npm_weekly_downloads": 1770,
     "npm_package_size_kb": 20,
-    "fetched_at": "2026-09-10T10:18:54.573Z",
+    "fetched_at": "2026-09-11T10:17:59.115Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -5753,9 +4401,9 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 3417,
+    "npm_weekly_downloads": 2551,
     "npm_package_size_kb": 23,
-    "fetched_at": "2026-09-10T10:18:56.433Z",
+    "fetched_at": "2026-09-11T10:18:01.110Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -5768,7 +4416,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:57.085Z",
+    "fetched_at": "2026-09-11T10:18:03.496Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -5781,21 +4429,698 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:18:57.585Z",
+    "fetched_at": "2026-09-11T10:18:03.997Z",
     "commit_activity": null,
     "top_issues": null
   },
   "elastic-ui-framework": {
     "stars": 6366,
-    "open_issues": 201,
-    "last_commit_at": "2026-09-10T10:18:19Z",
+    "open_issues": 202,
+    "last_commit_at": "2026-09-11T06:17:27Z",
     "contributors_count": 319,
     "latest_release_tag": "v121.0.0",
     "latest_release_at": "2026-09-08T10:36:29Z",
-    "npm_weekly_downloads": 317355,
+    "npm_weekly_downloads": 196302,
     "npm_package_size_kb": 926,
-    "fetched_at": "2026-09-10T10:18:58.085Z",
-    "commit_activity": null,
+    "fetched_at": "2026-09-11T10:18:04.498Z",
+    "commit_activity": [
+      {
+        "week": "2025-09-14",
+        "commits": 13,
+        "days": [
+          0,
+          7,
+          1,
+          4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-09-21",
+        "commits": 11,
+        "days": [
+          0,
+          2,
+          3,
+          0,
+          1,
+          5,
+          0
+        ]
+      },
+      {
+        "week": "2025-09-28",
+        "commits": 6,
+        "days": [
+          0,
+          0,
+          0,
+          4,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-05",
+        "commits": 3,
+        "days": [
+          0,
+          2,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-12",
+        "commits": 14,
+        "days": [
+          0,
+          3,
+          4,
+          4,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-19",
+        "commits": 8,
+        "days": [
+          0,
+          3,
+          1,
+          0,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-26",
+        "commits": 9,
+        "days": [
+          0,
+          4,
+          1,
+          0,
+          1,
+          3,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-02",
+        "commits": 14,
+        "days": [
+          0,
+          0,
+          4,
+          7,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-09",
+        "commits": 9,
+        "days": [
+          0,
+          0,
+          2,
+          0,
+          1,
+          6,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-16",
+        "commits": 13,
+        "days": [
+          0,
+          4,
+          1,
+          2,
+          2,
+          4,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-23",
+        "commits": 12,
+        "days": [
+          0,
+          6,
+          1,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-30",
+        "commits": 5,
+        "days": [
+          0,
+          3,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-07",
+        "commits": 7,
+        "days": [
+          0,
+          2,
+          1,
+          2,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-14",
+        "commits": 10,
+        "days": [
+          0,
+          0,
+          5,
+          2,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-21",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-28",
+        "commits": 2,
+        "days": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-04",
+        "commits": 10,
+        "days": [
+          0,
+          3,
+          0,
+          1,
+          3,
+          3,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-11",
+        "commits": 9,
+        "days": [
+          0,
+          0,
+          7,
+          0,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-18",
+        "commits": 10,
+        "days": [
+          0,
+          3,
+          0,
+          2,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-25",
+        "commits": 7,
+        "days": [
+          0,
+          5,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-01",
+        "commits": 11,
+        "days": [
+          0,
+          3,
+          1,
+          3,
+          0,
+          4,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-08",
+        "commits": 9,
+        "days": [
+          0,
+          4,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-15",
+        "commits": 7,
+        "days": [
+          0,
+          4,
+          0,
+          1,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-22",
+        "commits": 5,
+        "days": [
+          0,
+          3,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-01",
+        "commits": 8,
+        "days": [
+          0,
+          1,
+          2,
+          0,
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-08",
+        "commits": 14,
+        "days": [
+          0,
+          6,
+          3,
+          0,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-15",
+        "commits": 15,
+        "days": [
+          1,
+          5,
+          4,
+          0,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-22",
+        "commits": 7,
+        "days": [
+          0,
+          3,
+          1,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-29",
+        "commits": 5,
+        "days": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-05",
+        "commits": 9,
+        "days": [
+          0,
+          0,
+          7,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-12",
+        "commits": 6,
+        "days": [
+          0,
+          4,
+          1,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-19",
+        "commits": 9,
+        "days": [
+          0,
+          2,
+          1,
+          1,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-26",
+        "commits": 9,
+        "days": [
+          0,
+          4,
+          4,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-03",
+        "commits": 10,
+        "days": [
+          0,
+          4,
+          3,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-10",
+        "commits": 13,
+        "days": [
+          0,
+          3,
+          5,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-17",
+        "commits": 4,
+        "days": [
+          0,
+          2,
+          0,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-24",
+        "commits": 8,
+        "days": [
+          0,
+          0,
+          5,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-31",
+        "commits": 18,
+        "days": [
+          0,
+          7,
+          2,
+          1,
+          3,
+          5,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-07",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-14",
+        "commits": 14,
+        "days": [
+          0,
+          2,
+          0,
+          2,
+          6,
+          3,
+          1
+        ]
+      },
+      {
+        "week": "2026-06-21",
+        "commits": 13,
+        "days": [
+          0,
+          3,
+          5,
+          1,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-28",
+        "commits": 15,
+        "days": [
+          0,
+          7,
+          2,
+          1,
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-05",
+        "commits": 13,
+        "days": [
+          0,
+          0,
+          2,
+          1,
+          6,
+          4,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-12",
+        "commits": 15,
+        "days": [
+          0,
+          6,
+          3,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-19",
+        "commits": 18,
+        "days": [
+          0,
+          2,
+          10,
+          3,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-26",
+        "commits": 7,
+        "days": [
+          0,
+          5,
+          0,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-02",
+        "commits": 11,
+        "days": [
+          0,
+          1,
+          2,
+          1,
+          3,
+          3,
+          1
+        ]
+      },
+      {
+        "week": "2026-08-09",
+        "commits": 13,
+        "days": [
+          0,
+          2,
+          4,
+          2,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-16",
+        "commits": 8,
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          0,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-23",
+        "commits": 21,
+        "days": [
+          0,
+          7,
+          6,
+          0,
+          6,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-30",
+        "commits": 23,
+        "days": [
+          0,
+          5,
+          4,
+          6,
+          6,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-09-06",
+        "commits": 14,
+        "days": [
+          0,
+          3,
+          5,
+          2,
+          4,
+          0,
+          0
+        ]
+      }
+    ],
     "top_issues": [
       {
         "number": 2839,
@@ -5835,9 +5160,9 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 2806,
+    "npm_weekly_downloads": 1460,
     "npm_package_size_kb": 54,
-    "fetched_at": "2026-09-10T10:18:59.995Z",
+    "fetched_at": "2026-09-11T10:18:06.761Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -5850,7 +5175,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:00.772Z",
+    "fetched_at": "2026-09-11T10:18:07.833Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -5861,9 +5186,9 @@
     "contributors_count": 13,
     "latest_release_tag": "1.1.0",
     "latest_release_at": "2017-06-06T04:49:06Z",
-    "npm_weekly_downloads": 33,
+    "npm_weekly_downloads": 389,
     "npm_package_size_kb": 18,
-    "fetched_at": "2026-09-10T10:19:01.273Z",
+    "fetched_at": "2026-09-11T10:18:08.334Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -5891,14 +5216,14 @@
   },
   "esri-calcite": {
     "stars": 373,
-    "open_issues": 986,
-    "last_commit_at": "2026-09-10T00:22:20Z",
+    "open_issues": 983,
+    "last_commit_at": "2026-09-11T02:12:35Z",
     "contributors_count": 78,
     "latest_release_tag": "@esri/calcite-components-react@5.1.2",
     "latest_release_at": "2026-07-03T00:19:48Z",
-    "npm_weekly_downloads": 163404,
+    "npm_weekly_downloads": 124694,
     "npm_package_size_kb": 4,
-    "fetched_at": "2026-09-10T10:19:03.154Z",
+    "fetched_at": "2026-09-11T10:18:10.432Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -6565,14 +5890,14 @@
       },
       {
         "week": "2026-09-06",
-        "commits": 7,
+        "commits": 18,
         "days": [
           0,
           0,
           4,
           3,
-          0,
-          0,
+          9,
+          2,
           0
         ]
       }
@@ -6646,20 +5971,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:05.580Z",
+    "fetched_at": "2026-09-11T10:18:12.515Z",
     "commit_activity": null,
     "top_issues": null
   },
   "evergreen": {
-    "stars": 12421,
+    "stars": 12423,
     "open_issues": 80,
     "last_commit_at": "2026-06-25T23:25:22Z",
     "contributors_count": 163,
     "latest_release_tag": "v7.1.9",
     "latest_release_at": "2023-06-21T19:59:06Z",
-    "npm_weekly_downloads": 11821,
+    "npm_weekly_downloads": 7489,
     "npm_package_size_kb": 245,
-    "fetched_at": "2026-09-10T10:19:06.081Z",
+    "fetched_at": "2026-09-11T10:18:13.016Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -6696,20 +6021,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:08.174Z",
+    "fetched_at": "2026-09-11T10:18:14.813Z",
     "commit_activity": null,
     "top_issues": null
   },
   "flowbite-design-system": {
-    "stars": 9336,
+    "stars": 9337,
     "open_issues": 257,
     "last_commit_at": "2026-06-27T08:36:12Z",
     "contributors_count": 100,
     "latest_release_tag": "v4.0.2",
     "latest_release_at": "2026-05-13T17:27:25Z",
-    "npm_weekly_downloads": 548431,
+    "npm_weekly_downloads": 327716,
     "npm_package_size_kb": 29,
-    "fetched_at": "2026-09-10T10:19:08.675Z",
+    "fetched_at": "2026-09-11T10:18:15.314Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -6740,15 +6065,15 @@
     ]
   },
   "fluent-ui": {
-    "stars": 20262,
-    "open_issues": 801,
-    "last_commit_at": "2026-09-09T14:43:21Z",
+    "stars": 20266,
+    "open_issues": 803,
+    "last_commit_at": "2026-09-11T08:21:35Z",
     "contributors_count": 968,
     "latest_release_tag": "@fluentui/react-virtualizer_v9.0.0-alpha.113",
     "latest_release_at": "2026-05-26T12:09:24Z",
-    "npm_weekly_downloads": 329189,
+    "npm_weekly_downloads": 197658,
     "npm_package_size_kb": 311,
-    "fetched_at": "2026-09-10T10:19:10.199Z",
+    "fetched_at": "2026-09-11T10:18:16.846Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -7460,9 +6785,9 @@
     "contributors_count": 1335,
     "latest_release_tag": "v6.9.0",
     "latest_release_at": "2024-09-27T20:00:30Z",
-    "npm_weekly_downloads": 77048,
+    "npm_weekly_downloads": 59219,
     "npm_package_size_kb": 35,
-    "fetched_at": "2026-09-10T10:19:12.662Z",
+    "fetched_at": "2026-09-11T10:18:19.030Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -8177,9 +7502,9 @@
     "contributors_count": 31,
     "latest_release_tag": "v1.15.3",
     "latest_release_at": "2026-09-09T15:57:12Z",
-    "npm_weekly_downloads": 26715,
+    "npm_weekly_downloads": 16135,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:14.501Z",
+    "fetched_at": "2026-09-11T10:18:21.512Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -8218,20 +7543,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:17.947Z",
+    "fetched_at": "2026-09-11T10:18:24.878Z",
     "commit_activity": null,
     "top_issues": null
   },
   "github-primer": {
     "stars": 3898,
-    "open_issues": 67,
-    "last_commit_at": "2026-09-10T00:36:42Z",
+    "open_issues": 68,
+    "last_commit_at": "2026-09-10T21:31:47Z",
     "contributors_count": 247,
     "latest_release_tag": "@primer/mcp@1.1.0",
     "latest_release_at": "2026-09-03T16:32:00Z",
-    "npm_weekly_downloads": 37155,
+    "npm_weekly_downloads": 28194,
     "npm_package_size_kb": 39,
-    "fetched_at": "2026-09-10T10:19:18.448Z",
+    "fetched_at": "2026-09-11T10:18:25.379Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -8921,6 +8246,15 @@
           "react",
           "next major"
         ]
+      },
+      {
+        "number": 8384,
+        "title": "Primer API Review",
+        "comments": 10,
+        "html_url": "https://github.com/primer/react/issues/8384",
+        "labels": [
+          "api-review"
+        ]
       }
     ]
   },
@@ -8931,9 +8265,9 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 49827,
+    "npm_weekly_downloads": 31563,
     "npm_package_size_kb": 169,
-    "fetched_at": "2026-09-10T10:19:20.632Z",
+    "fetched_at": "2026-09-11T10:18:27.408Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -8946,698 +8280,21 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:24.681Z",
+    "fetched_at": "2026-09-11T10:18:30.116Z",
     "commit_activity": null,
     "top_issues": null
   },
   "google-material-design": {
     "stars": 11233,
     "open_issues": 187,
-    "last_commit_at": "2026-09-10T03:35:10Z",
+    "last_commit_at": "2026-09-11T04:43:19Z",
     "contributors_count": 142,
     "latest_release_tag": "v2.5.0",
     "latest_release_at": "2026-07-15T14:38:06Z",
-    "npm_weekly_downloads": 107236,
+    "npm_weekly_downloads": 68059,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:25.182Z",
-    "commit_activity": [
-      {
-        "week": "2025-09-14",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-21",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-28",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-05",
-        "commits": 5,
-        "days": [
-          0,
-          3,
-          1,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-12",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-19",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-26",
-        "commits": 5,
-        "days": [
-          2,
-          0,
-          1,
-          0,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-02",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-09",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-16",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-23",
-        "commits": 6,
-        "days": [
-          0,
-          3,
-          1,
-          0,
-          0,
-          0,
-          2
-        ]
-      },
-      {
-        "week": "2025-11-30",
-        "commits": 2,
-        "days": [
-          0,
-          2,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-07",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-14",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-21",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-28",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-04",
-        "commits": 2,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-11",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-18",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-25",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-01",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-08",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-15",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-22",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-01",
-        "commits": 11,
-        "days": [
-          2,
-          2,
-          1,
-          2,
-          1,
-          1,
-          2
-        ]
-      },
-      {
-        "week": "2026-03-08",
-        "commits": 5,
-        "days": [
-          0,
-          0,
-          1,
-          2,
-          1,
-          0,
-          1
-        ]
-      },
-      {
-        "week": "2026-03-15",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-22",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-29",
-        "commits": 4,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          4,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-05",
-        "commits": 18,
-        "days": [
-          0,
-          5,
-          2,
-          1,
-          4,
-          6,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-12",
-        "commits": 12,
-        "days": [
-          0,
-          0,
-          0,
-          1,
-          8,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-19",
-        "commits": 4,
-        "days": [
-          0,
-          1,
-          2,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-26",
-        "commits": 9,
-        "days": [
-          0,
-          8,
-          1,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-03",
-        "commits": 4,
-        "days": [
-          0,
-          1,
-          1,
-          1,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-10",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-17",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-24",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-31",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-07",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          0,
-          2,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-14",
-        "commits": 5,
-        "days": [
-          0,
-          4,
-          0,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-21",
-        "commits": 5,
-        "days": [
-          0,
-          2,
-          1,
-          1,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-28",
-        "commits": 13,
-        "days": [
-          0,
-          13,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-05",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-12",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          2,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-19",
-        "commits": 3,
-        "days": [
-          0,
-          0,
-          2,
-          0,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-26",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-02",
-        "commits": 5,
-        "days": [
-          0,
-          2,
-          3,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-09",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-16",
-        "commits": 4,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-23",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-30",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-09-06",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      }
-    ],
+    "fetched_at": "2026-09-11T10:18:30.616Z",
+    "commit_activity": null,
     "top_issues": [
       {
         "number": 4182,
@@ -9668,15 +8325,15 @@
     ]
   },
   "gov-uk-design-system": {
-    "stars": 1451,
-    "open_issues": 445,
-    "last_commit_at": "2026-09-09T08:11:43Z",
+    "stars": 1452,
+    "open_issues": 443,
+    "last_commit_at": "2026-09-11T09:14:25Z",
     "contributors_count": 111,
     "latest_release_tag": "v6.5.0",
     "latest_release_at": "2026-08-27T14:21:43Z",
-    "npm_weekly_downloads": 169447,
+    "npm_weekly_downloads": 108578,
     "npm_package_size_kb": 11,
-    "fetched_at": "2026-09-10T10:19:28.073Z",
+    "fetched_at": "2026-09-11T10:18:33.393Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -10343,14 +9000,14 @@
       },
       {
         "week": "2026-09-06",
-        "commits": 22,
+        "commits": 28,
         "days": [
           0,
-          20,
+          22,
           0,
-          2,
+          3,
           0,
-          0,
+          3,
           0
         ]
       }
@@ -10396,9 +9053,9 @@
     "contributors_count": 134,
     "latest_release_tag": "@gympass/yoga-icons@1.53.0",
     "latest_release_at": "2026-09-01T20:41:39Z",
-    "npm_weekly_downloads": 286,
+    "npm_weekly_downloads": 67,
     "npm_package_size_kb": 157,
-    "fetched_at": "2026-09-10T10:19:29.821Z",
+    "fetched_at": "2026-09-11T10:18:35.762Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -10422,15 +9079,15 @@
     ]
   },
   "hashicorp-helios": {
-    "stars": 512,
-    "open_issues": 43,
-    "last_commit_at": "2026-09-10T09:43:50Z",
+    "stars": 513,
+    "open_issues": 48,
+    "last_commit_at": "2026-09-11T02:30:48Z",
     "contributors_count": 52,
     "latest_release_tag": "@hashicorp/flight-icons@5.1.0",
     "latest_release_at": "2026-08-14T17:53:48Z",
-    "npm_weekly_downloads": 20678,
+    "npm_weekly_downloads": 11145,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:31.901Z",
+    "fetched_at": "2026-09-11T10:18:37.636Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -11120,7 +9777,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:37.073Z",
+    "fetched_at": "2026-09-11T10:18:42.008Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -11133,7 +9790,7 @@
     "latest_release_at": "2026-07-17T11:00:26Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:37.573Z",
+    "fetched_at": "2026-09-11T10:18:42.509Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -11167,14 +9824,14 @@
   },
   "hpe-design-system": {
     "stars": 60,
-    "open_issues": 981,
-    "last_commit_at": "2026-09-09T23:07:50Z",
+    "open_issues": 982,
+    "last_commit_at": "2026-09-11T09:02:59Z",
     "contributors_count": 46,
-    "latest_release_tag": "hpe-design-tokens@2.2.3",
-    "latest_release_at": "2026-03-18T17:20:54Z",
-    "npm_weekly_downloads": 22210,
+    "latest_release_tag": "hpe-design-tokens@2.3.0",
+    "latest_release_at": "2026-09-10T23:22:24Z",
+    "npm_weekly_downloads": 15591,
     "npm_package_size_kb": 186,
-    "fetched_at": "2026-09-10T10:19:39.428Z",
+    "fetched_at": "2026-09-11T10:18:44.047Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -11210,7 +9867,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:41.508Z",
+    "fetched_at": "2026-09-11T10:18:45.942Z",
     "commit_activity": null,
     "top_issues": []
   },
@@ -11223,20 +9880,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:43.062Z",
+    "fetched_at": "2026-09-11T10:18:47.383Z",
     "commit_activity": null,
     "top_issues": null
   },
   "carbon": {
-    "stars": 9442,
-    "open_issues": 1038,
-    "last_commit_at": "2026-09-09T15:15:49Z",
+    "stars": 9444,
+    "open_issues": 1046,
+    "last_commit_at": "2026-09-11T09:54:45Z",
     "contributors_count": 686,
     "latest_release_tag": "v11.116.0",
     "latest_release_at": "2026-09-09T08:38:55Z",
-    "npm_weekly_downloads": 129359,
+    "npm_weekly_downloads": 72212,
     "npm_package_size_kb": 224,
-    "fetched_at": "2026-09-10T10:19:43.563Z",
+    "fetched_at": "2026-09-11T10:18:47.884Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -11903,14 +10560,14 @@
       },
       {
         "week": "2026-09-06",
-        "commits": 32,
+        "commits": 40,
         "days": [
           0,
           5,
           7,
           20,
-          0,
-          0,
+          6,
+          2,
           0
         ]
       }
@@ -11970,21 +10627,698 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:51.436Z",
+    "fetched_at": "2026-09-11T10:18:49.873Z",
     "commit_activity": null,
     "top_issues": null
   },
   "italia-design-system": {
     "stars": 355,
-    "open_issues": 137,
-    "last_commit_at": "2026-09-10T02:55:43Z",
+    "open_issues": 138,
+    "last_commit_at": "2026-09-11T09:50:20Z",
     "contributors_count": 41,
     "latest_release_tag": "v2.18.3",
     "latest_release_at": "2026-08-04T08:16:26Z",
-    "npm_weekly_downloads": 9842,
+    "npm_weekly_downloads": 4642,
     "npm_package_size_kb": 293,
-    "fetched_at": "2026-09-10T10:19:51.937Z",
-    "commit_activity": null,
+    "fetched_at": "2026-09-11T10:18:50.374Z",
+    "commit_activity": [
+      {
+        "week": "2025-09-14",
+        "commits": 5,
+        "days": [
+          0,
+          1,
+          3,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-09-21",
+        "commits": 5,
+        "days": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          3,
+          0
+        ]
+      },
+      {
+        "week": "2025-09-28",
+        "commits": 6,
+        "days": [
+          0,
+          3,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-05",
+        "commits": 3,
+        "days": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "week": "2025-10-12",
+        "commits": 2,
+        "days": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-19",
+        "commits": 4,
+        "days": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-26",
+        "commits": 1,
+        "days": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-02",
+        "commits": 1,
+        "days": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-09",
+        "commits": 1,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "week": "2025-11-16",
+        "commits": 1,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-23",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-30",
+        "commits": 3,
+        "days": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-07",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-14",
+        "commits": 3,
+        "days": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-21",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-28",
+        "commits": 2,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-04",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-11",
+        "commits": 2,
+        "days": [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-18",
+        "commits": 2,
+        "days": [
+          0,
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-25",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-01",
+        "commits": 6,
+        "days": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-08",
+        "commits": 3,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-15",
+        "commits": 5,
+        "days": [
+          0,
+          0,
+          2,
+          2,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-22",
+        "commits": 6,
+        "days": [
+          0,
+          1,
+          3,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "week": "2026-03-01",
+        "commits": 13,
+        "days": [
+          0,
+          2,
+          2,
+          1,
+          8,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-08",
+        "commits": 2,
+        "days": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "week": "2026-03-15",
+        "commits": 5,
+        "days": [
+          0,
+          3,
+          0,
+          0,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-22",
+        "commits": 2,
+        "days": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-29",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-05",
+        "commits": 7,
+        "days": [
+          0,
+          0,
+          3,
+          3,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-12",
+        "commits": 3,
+        "days": [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-19",
+        "commits": 7,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          5,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-26",
+        "commits": 1,
+        "days": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-03",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-10",
+        "commits": 11,
+        "days": [
+          0,
+          9,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-17",
+        "commits": 1,
+        "days": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-24",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-31",
+        "commits": 1,
+        "days": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-07",
+        "commits": 1,
+        "days": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-14",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-21",
+        "commits": 6,
+        "days": [
+          0,
+          0,
+          6,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-28",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-05",
+        "commits": 3,
+        "days": [
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-12",
+        "commits": 1,
+        "days": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-19",
+        "commits": 3,
+        "days": [
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-26",
+        "commits": 2,
+        "days": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-02",
+        "commits": 8,
+        "days": [
+          0,
+          2,
+          6,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-09",
+        "commits": 1,
+        "days": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-16",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-23",
+        "commits": 1,
+        "days": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-30",
+        "commits": 5,
+        "days": [
+          0,
+          0,
+          1,
+          2,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-09-06",
+        "commits": 3,
+        "days": [
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0
+        ]
+      }
+    ],
     "top_issues": [
       {
         "number": 1723,
@@ -12025,33 +11359,33 @@
     "latest_release_at": "2026-07-03T12:56:09Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:53.878Z",
+    "fetched_at": "2026-09-11T10:18:52.312Z",
     "commit_activity": null,
     "top_issues": []
   },
   "jb-design-system": {
     "stars": 9,
     "open_issues": 0,
-    "last_commit_at": "2026-09-09T21:25:14Z",
+    "last_commit_at": "2026-09-10T21:03:13Z",
     "contributors_count": 4,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 780,
+    "npm_weekly_downloads": 465,
     "npm_package_size_kb": 1,
-    "fetched_at": "2026-09-10T10:19:55.503Z",
+    "fetched_at": "2026-09-11T10:18:53.679Z",
     "commit_activity": null,
     "top_issues": []
   },
   "jetbrains-ring-ui": {
-    "stars": 3787,
+    "stars": 3789,
     "open_issues": 13,
     "last_commit_at": "2026-09-06T00:17:36Z",
     "contributors_count": 218,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 59017,
+    "npm_weekly_downloads": 42822,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:19:57.645Z",
+    "fetched_at": "2026-09-11T10:18:56.002Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -12739,23 +12073,700 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 20915,
-    "npm_package_size_kb": 309,
-    "fetched_at": "2026-09-10T10:20:01.849Z",
+    "npm_weekly_downloads": 12651,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-09-11T10:18:58.343Z",
     "commit_activity": null,
     "top_issues": null
   },
   "just-eat-takeaway-com-pie-design-system": {
     "stars": 41,
     "open_issues": 16,
-    "last_commit_at": "2026-09-10T08:38:43Z",
+    "last_commit_at": "2026-09-10T15:31:21Z",
     "contributors_count": 46,
     "latest_release_tag": "@justeattakeaway/pie-storybook@1.89.11",
     "latest_release_at": "2026-09-10T07:32:03Z",
-    "npm_weekly_downloads": 2769,
+    "npm_weekly_downloads": 1555,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:02.716Z",
-    "commit_activity": null,
+    "fetched_at": "2026-09-11T10:18:59.479Z",
+    "commit_activity": [
+      {
+        "week": "2025-09-14",
+        "commits": 4,
+        "days": [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-09-21",
+        "commits": 6,
+        "days": [
+          0,
+          1,
+          2,
+          0,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-09-28",
+        "commits": 4,
+        "days": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-05",
+        "commits": 5,
+        "days": [
+          0,
+          1,
+          2,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-12",
+        "commits": 6,
+        "days": [
+          0,
+          0,
+          2,
+          1,
+          3,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-19",
+        "commits": 4,
+        "days": [
+          0,
+          0,
+          1,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-10-26",
+        "commits": 4,
+        "days": [
+          0,
+          2,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-02",
+        "commits": 6,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      {
+        "week": "2025-11-09",
+        "commits": 5,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-16",
+        "commits": 5,
+        "days": [
+          0,
+          1,
+          1,
+          2,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-23",
+        "commits": 2,
+        "days": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-11-30",
+        "commits": 6,
+        "days": [
+          0,
+          2,
+          2,
+          0,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-07",
+        "commits": 3,
+        "days": [
+          0,
+          0,
+          2,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-14",
+        "commits": 7,
+        "days": [
+          0,
+          3,
+          2,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-21",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2025-12-28",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-04",
+        "commits": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-11",
+        "commits": 9,
+        "days": [
+          0,
+          0,
+          3,
+          1,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-18",
+        "commits": 9,
+        "days": [
+          0,
+          0,
+          3,
+          3,
+          1,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-01-25",
+        "commits": 8,
+        "days": [
+          0,
+          1,
+          1,
+          2,
+          2,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-01",
+        "commits": 6,
+        "days": [
+          0,
+          2,
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-08",
+        "commits": 6,
+        "days": [
+          0,
+          3,
+          0,
+          1,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-15",
+        "commits": 3,
+        "days": [
+          0,
+          1,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-02-22",
+        "commits": 4,
+        "days": [
+          0,
+          0,
+          0,
+          2,
+          1,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-01",
+        "commits": 11,
+        "days": [
+          0,
+          1,
+          2,
+          2,
+          5,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-08",
+        "commits": 9,
+        "days": [
+          0,
+          3,
+          1,
+          0,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-15",
+        "commits": 13,
+        "days": [
+          0,
+          2,
+          3,
+          2,
+          6,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-22",
+        "commits": 5,
+        "days": [
+          0,
+          1,
+          0,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-03-29",
+        "commits": 13,
+        "days": [
+          0,
+          4,
+          2,
+          3,
+          4,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-05",
+        "commits": 8,
+        "days": [
+          0,
+          0,
+          1,
+          1,
+          2,
+          4,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-12",
+        "commits": 7,
+        "days": [
+          0,
+          2,
+          0,
+          2,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-19",
+        "commits": 2,
+        "days": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-04-26",
+        "commits": 15,
+        "days": [
+          0,
+          3,
+          3,
+          6,
+          2,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-03",
+        "commits": 19,
+        "days": [
+          0,
+          0,
+          4,
+          10,
+          3,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-10",
+        "commits": 24,
+        "days": [
+          0,
+          3,
+          4,
+          7,
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-17",
+        "commits": 13,
+        "days": [
+          0,
+          5,
+          3,
+          3,
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-24",
+        "commits": 10,
+        "days": [
+          0,
+          0,
+          3,
+          1,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-05-31",
+        "commits": 19,
+        "days": [
+          0,
+          5,
+          3,
+          3,
+          5,
+          3,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-07",
+        "commits": 21,
+        "days": [
+          0,
+          3,
+          3,
+          5,
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-14",
+        "commits": 13,
+        "days": [
+          0,
+          2,
+          5,
+          1,
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-21",
+        "commits": 3,
+        "days": [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-06-28",
+        "commits": 17,
+        "days": [
+          0,
+          0,
+          7,
+          5,
+          2,
+          3,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-05",
+        "commits": 18,
+        "days": [
+          0,
+          4,
+          2,
+          5,
+          1,
+          6,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-12",
+        "commits": 13,
+        "days": [
+          0,
+          3,
+          3,
+          2,
+          1,
+          4,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-19",
+        "commits": 19,
+        "days": [
+          0,
+          4,
+          3,
+          2,
+          6,
+          4,
+          0
+        ]
+      },
+      {
+        "week": "2026-07-26",
+        "commits": 17,
+        "days": [
+          0,
+          3,
+          3,
+          5,
+          0,
+          6,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-02",
+        "commits": 19,
+        "days": [
+          0,
+          4,
+          5,
+          5,
+          4,
+          1,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-09",
+        "commits": 17,
+        "days": [
+          0,
+          5,
+          2,
+          2,
+          5,
+          3,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-16",
+        "commits": 18,
+        "days": [
+          0,
+          1,
+          4,
+          5,
+          6,
+          2,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-23",
+        "commits": 10,
+        "days": [
+          0,
+          5,
+          3,
+          1,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-08-30",
+        "commits": 12,
+        "days": [
+          0,
+          5,
+          2,
+          4,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "week": "2026-09-06",
+        "commits": 11,
+        "days": [
+          0,
+          6,
+          2,
+          2,
+          1,
+          0,
+          0
+        ]
+      }
+    ],
     "top_issues": []
   },
   "kaizen": {
@@ -12767,20 +12778,20 @@
     "latest_release_at": "2026-08-14T06:04:02Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:09.625Z",
+    "fetched_at": "2026-09-11T10:19:01.289Z",
     "commit_activity": null,
     "top_issues": []
   },
   "kolibri": {
-    "stars": 280,
-    "open_issues": 243,
-    "last_commit_at": "2026-09-10T10:03:58Z",
+    "stars": 281,
+    "open_issues": 236,
+    "last_commit_at": "2026-09-11T09:49:40Z",
     "contributors_count": 45,
     "latest_release_tag": "4.4.0",
     "latest_release_at": "2026-09-09T07:05:02Z",
-    "npm_weekly_downloads": 6604,
+    "npm_weekly_downloads": 3141,
     "npm_package_size_kb": 18,
-    "fetched_at": "2026-09-10T10:20:11.325Z",
+    "fetched_at": "2026-09-11T10:19:02.684Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -13434,11 +13445,11 @@
       },
       {
         "week": "2026-08-30",
-        "commits": 295,
+        "commits": 341,
         "days": [
           24,
-          64,
-          52,
+          70,
+          92,
           24,
           26,
           105,
@@ -13447,14 +13458,14 @@
       },
       {
         "week": "2026-09-06",
-        "commits": 254,
+        "commits": 448,
         "days": [
           3,
           68,
-          52,
-          95,
-          36,
-          0,
+          55,
+          122,
+          137,
+          63,
           0
         ]
       }
@@ -13503,9 +13514,9 @@
     "contributors_count": 235,
     "latest_release_tag": "@skbkontur/react-ui@5.0.16",
     "latest_release_at": "2025-04-04T05:22:51Z",
-    "npm_weekly_downloads": 3420,
+    "npm_weekly_downloads": 3540,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:26.653Z",
+    "fetched_at": "2026-09-11T10:19:04.417Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -13541,7 +13552,7 @@
     ]
   },
   "korea-design-system": {
-    "stars": 271,
+    "stars": 272,
     "open_issues": 0,
     "last_commit_at": "2026-01-12T04:18:17Z",
     "contributors_count": 3,
@@ -13549,7 +13560,7 @@
     "latest_release_at": "2026-01-12T04:18:17Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:29.140Z",
+    "fetched_at": "2026-09-11T10:19:06.850Z",
     "commit_activity": null,
     "top_issues": []
   },
@@ -13560,9 +13571,9 @@
     "contributors_count": 96,
     "latest_release_tag": "@kiwicom/orbit-components@27.7.0",
     "latest_release_at": "2025-10-31T08:42:39Z",
-    "npm_weekly_downloads": 30406,
+    "npm_weekly_downloads": 28367,
     "npm_package_size_kb": 230,
-    "fetched_at": "2026-09-10T10:20:30.699Z",
+    "fetched_at": "2026-09-11T10:19:08.115Z",
     "commit_activity": null,
     "top_issues": []
   },
@@ -13573,9 +13584,9 @@
     "contributors_count": 94,
     "latest_release_tag": "v3.156.6",
     "latest_release_at": "2026-01-07T14:31:40Z",
-    "npm_weekly_downloads": 4758,
+    "npm_weekly_downloads": 2044,
     "npm_package_size_kb": 70,
-    "fetched_at": "2026-09-10T10:20:32.621Z",
+    "fetched_at": "2026-09-11T10:19:09.903Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -14294,7 +14305,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:34.415Z",
+    "fetched_at": "2026-09-11T10:19:12.082Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -14307,20 +14318,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:34.916Z",
+    "fetched_at": "2026-09-11T10:19:12.583Z",
     "commit_activity": null,
     "top_issues": null
   },
   "mantine": {
-    "stars": 31692,
-    "open_issues": 58,
-    "last_commit_at": "2026-09-09T13:22:40Z",
+    "stars": 31697,
+    "open_issues": 54,
+    "last_commit_at": "2026-09-10T18:30:07Z",
     "contributors_count": 787,
     "latest_release_tag": "9.6.1",
     "latest_release_at": "2026-09-09T13:22:40Z",
-    "npm_weekly_downloads": 2233927,
+    "npm_weekly_downloads": 1298689,
     "npm_package_size_kb": 158,
-    "fetched_at": "2026-09-10T10:20:35.417Z",
+    "fetched_at": "2026-09-11T10:19:13.084Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -14987,28 +14998,19 @@
       },
       {
         "week": "2026-09-06",
-        "commits": 10,
+        "commits": 13,
         "days": [
           0,
           0,
           0,
           10,
-          0,
+          3,
           0,
           0
         ]
       }
     ],
     "top_issues": [
-      {
-        "number": 9078,
-        "title": "useHotkeys (and other useEffectEvent-based hooks) silently stop updating inside forwardRef / memo components",
-        "comments": 3,
-        "html_url": "https://github.com/mantinedev/mantine/issues/9078",
-        "labels": [
-          "?"
-        ]
-      },
       {
         "number": 8895,
         "title": "Subtle and transparent colors do not match version 8",
@@ -15024,6 +15026,15 @@
         "labels": [
           "Deferred"
         ]
+      },
+      {
+        "number": 6796,
+        "title": "Controlled NumberInput is not controlled actually",
+        "comments": 3,
+        "html_url": "https://github.com/mantinedev/mantine/issues/6796",
+        "labels": [
+          "Deferred"
+        ]
       }
     ]
   },
@@ -15036,20 +15047,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:37.390Z",
+    "fetched_at": "2026-09-11T10:19:15.002Z",
     "commit_activity": null,
     "top_issues": null
   },
   "material-minimal": {
-    "stars": 24249,
+    "stars": 24250,
     "open_issues": 26,
     "last_commit_at": "2026-03-24T12:10:47Z",
     "contributors_count": 121,
     "latest_release_tag": "9.3.0",
     "latest_release_at": "2025-12-08T08:16:44Z",
-    "npm_weekly_downloads": 10115,
+    "npm_weekly_downloads": 6412,
     "npm_package_size_kb": 34,
-    "fetched_at": "2026-09-10T10:20:37.890Z",
+    "fetched_at": "2026-09-11T10:19:15.503Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -15076,15 +15087,15 @@
     ]
   },
   "materializecss": {
-    "stars": 990,
+    "stars": 991,
     "open_issues": 53,
     "last_commit_at": "2026-08-17T10:04:59Z",
     "contributors_count": 376,
     "latest_release_tag": "v2.3.3",
     "latest_release_at": "2026-04-12T14:37:57Z",
-    "npm_weekly_downloads": 3373,
+    "npm_weekly_downloads": 2140,
     "npm_package_size_kb": 37,
-    "fetched_at": "2026-09-10T10:20:39.666Z",
+    "fetched_at": "2026-09-11T10:19:17.048Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -15127,7 +15138,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:41.696Z",
+    "fetched_at": "2026-09-11T10:19:18.992Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -15140,7 +15151,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:42.454Z",
+    "fetched_at": "2026-09-11T10:19:19.808Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -15151,687 +15162,10 @@
     "contributors_count": 56,
     "latest_release_tag": "@leafygreen-ui/descendants@3.1.1",
     "latest_release_at": "2026-07-21T20:46:33Z",
-    "npm_weekly_downloads": 52012,
+    "npm_weekly_downloads": 31205,
     "npm_package_size_kb": 42,
-    "fetched_at": "2026-09-10T10:20:42.955Z",
-    "commit_activity": [
-      {
-        "week": "2025-09-14",
-        "commits": 14,
-        "days": [
-          0,
-          1,
-          2,
-          4,
-          3,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-21",
-        "commits": 11,
-        "days": [
-          0,
-          0,
-          0,
-          6,
-          1,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-28",
-        "commits": 19,
-        "days": [
-          0,
-          4,
-          8,
-          5,
-          1,
-          0,
-          1
-        ]
-      },
-      {
-        "week": "2025-10-05",
-        "commits": 15,
-        "days": [
-          0,
-          3,
-          4,
-          3,
-          5,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-12",
-        "commits": 27,
-        "days": [
-          0,
-          7,
-          4,
-          3,
-          6,
-          7,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-19",
-        "commits": 13,
-        "days": [
-          0,
-          6,
-          4,
-          1,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-26",
-        "commits": 14,
-        "days": [
-          0,
-          1,
-          2,
-          2,
-          4,
-          5,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-02",
-        "commits": 12,
-        "days": [
-          0,
-          2,
-          0,
-          1,
-          6,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-09",
-        "commits": 17,
-        "days": [
-          0,
-          3,
-          1,
-          6,
-          6,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-16",
-        "commits": 17,
-        "days": [
-          0,
-          2,
-          0,
-          3,
-          5,
-          7,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-23",
-        "commits": 14,
-        "days": [
-          0,
-          6,
-          3,
-          5,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-30",
-        "commits": 13,
-        "days": [
-          0,
-          2,
-          1,
-          4,
-          1,
-          5,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-07",
-        "commits": 10,
-        "days": [
-          0,
-          2,
-          3,
-          1,
-          4,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-14",
-        "commits": 24,
-        "days": [
-          0,
-          5,
-          4,
-          6,
-          2,
-          7,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-21",
-        "commits": 10,
-        "days": [
-          0,
-          7,
-          3,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-28",
-        "commits": 6,
-        "days": [
-          0,
-          0,
-          3,
-          1,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-04",
-        "commits": 15,
-        "days": [
-          0,
-          0,
-          4,
-          3,
-          2,
-          6,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-11",
-        "commits": 13,
-        "days": [
-          0,
-          1,
-          4,
-          3,
-          2,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-18",
-        "commits": 10,
-        "days": [
-          0,
-          0,
-          2,
-          6,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-25",
-        "commits": 5,
-        "days": [
-          0,
-          1,
-          0,
-          1,
-          2,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-01",
-        "commits": 9,
-        "days": [
-          0,
-          2,
-          4,
-          0,
-          1,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-08",
-        "commits": 5,
-        "days": [
-          0,
-          0,
-          3,
-          2,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-15",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-22",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-01",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-08",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          2,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-15",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-22",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-29",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-05",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-12",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-19",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-26",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-03",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          0,
-          1,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-10",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-17",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          1,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-24",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-31",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-07",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-14",
-        "commits": 2,
-        "days": [
-          0,
-          1,
-          1,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-21",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-28",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-05",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-12",
-        "commits": 4,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          1,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-19",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          2,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-26",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-02",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-09",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-16",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-23",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-30",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-09-06",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      }
-    ],
+    "fetched_at": "2026-09-11T10:19:20.309Z",
+    "commit_activity": null,
     "top_issues": []
   },
   "monzo-tone-of-voice": {
@@ -15843,7 +15177,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:44.789Z",
+    "fetched_at": "2026-09-11T10:19:22.327Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -15856,20 +15190,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:45.289Z",
+    "fetched_at": "2026-09-11T10:19:22.828Z",
     "commit_activity": null,
     "top_issues": null
   },
   "mozilla-protocol": {
     "stars": 295,
-    "open_issues": 85,
-    "last_commit_at": "2026-09-09T22:40:01Z",
+    "open_issues": 90,
+    "last_commit_at": "2026-09-10T22:13:17Z",
     "contributors_count": 33,
     "latest_release_tag": "v21.0.0",
     "latest_release_at": "2025-05-02T20:19:11Z",
-    "npm_weekly_downloads": 936,
+    "npm_weekly_downloads": 735,
     "npm_package_size_kb": 10,
-    "fetched_at": "2026-09-10T10:20:45.790Z",
+    "fetched_at": "2026-09-11T10:19:23.328Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -15915,20 +15249,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:47.445Z",
+    "fetched_at": "2026-09-11T10:19:25.417Z",
     "commit_activity": null,
     "top_issues": null
   },
   "nhs-uk-service-manual": {
     "stars": 683,
-    "open_issues": 55,
-    "last_commit_at": "2026-09-09T09:31:56Z",
+    "open_issues": 56,
+    "last_commit_at": "2026-09-11T07:00:05Z",
     "contributors_count": 75,
     "latest_release_tag": "v10.6.1",
     "latest_release_at": "2026-08-25T15:24:03Z",
-    "npm_weekly_downloads": 12325,
+    "npm_weekly_downloads": 12046,
     "npm_package_size_kb": 13,
-    "fetched_at": "2026-09-10T10:20:47.945Z",
+    "fetched_at": "2026-09-11T10:19:25.918Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -15966,22 +15300,22 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 5892,
+    "npm_weekly_downloads": 6037,
     "npm_package_size_kb": 174,
-    "fetched_at": "2026-09-10T10:20:50.312Z",
+    "fetched_at": "2026-09-11T10:19:27.876Z",
     "commit_activity": null,
     "top_issues": null
   },
   "nsw-design-system": {
     "stars": 90,
-    "open_issues": 6,
-    "last_commit_at": "2026-09-10T04:46:20Z",
+    "open_issues": 5,
+    "last_commit_at": "2026-09-11T06:36:25Z",
     "contributors_count": 56,
-    "latest_release_tag": "v3.26.3",
-    "latest_release_at": "2026-09-07T23:29:50Z",
-    "npm_weekly_downloads": 1733,
-    "npm_package_size_kb": 48,
-    "fetched_at": "2026-09-10T10:20:50.864Z",
+    "latest_release_tag": "v3.27.0",
+    "latest_release_at": "2026-09-11T06:26:41Z",
+    "npm_weekly_downloads": 873,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-09-11T10:19:28.780Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -16002,14 +15336,14 @@
   },
   "new-york-state-design-system": {
     "stars": 55,
-    "open_issues": 121,
-    "last_commit_at": "2026-09-09T19:26:03Z",
+    "open_issues": 120,
+    "last_commit_at": "2026-09-10T19:27:26Z",
     "contributors_count": 9,
     "latest_release_tag": "v1.21.0",
     "latest_release_at": "2026-09-03T12:55:50Z",
-    "npm_weekly_downloads": 877,
+    "npm_weekly_downloads": 292,
     "npm_package_size_kb": 160,
-    "fetched_at": "2026-09-10T10:20:52.662Z",
+    "fetched_at": "2026-09-11T10:19:30.833Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -16045,13 +15379,13 @@
   "ontario-design-system": {
     "stars": 11,
     "open_issues": 34,
-    "last_commit_at": "2026-09-09T20:52:08Z",
+    "last_commit_at": "2026-09-10T19:29:00Z",
     "contributors_count": 38,
     "latest_release_tag": "v9.1.0",
     "latest_release_at": "2026-08-20T18:37:11Z",
-    "npm_weekly_downloads": 577,
+    "npm_weekly_downloads": 430,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:54.466Z",
+    "fetched_at": "2026-09-11T10:19:32.606Z",
     "commit_activity": null,
     "top_issues": []
   },
@@ -16062,9 +15396,9 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 295,
-    "npm_package_size_kb": 67,
-    "fetched_at": "2026-09-10T10:20:56.614Z",
+    "npm_weekly_downloads": 337,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-09-11T10:19:34.461Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -16077,20 +15411,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:57.415Z",
+    "fetched_at": "2026-09-11T10:19:35.673Z",
     "commit_activity": null,
     "top_issues": null
   },
   "privy-persona-design-system": {
     "stars": 67,
     "open_issues": 28,
-    "last_commit_at": "2026-09-10T03:56:29Z",
+    "last_commit_at": "2026-09-10T18:33:49Z",
     "contributors_count": 23,
     "latest_release_tag": "1.2.0",
     "latest_release_at": "2025-04-29T04:56:01Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:57.916Z",
+    "fetched_at": "2026-09-11T10:19:36.173Z",
     "commit_activity": null,
     "top_issues": []
   },
@@ -16103,20 +15437,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:20:59.797Z",
+    "fetched_at": "2026-09-11T10:19:37.636Z",
     "commit_activity": null,
     "top_issues": null
   },
   "patternfly": {
     "stars": 861,
-    "open_issues": 238,
-    "last_commit_at": "2026-09-09T14:29:16Z",
+    "open_issues": 237,
+    "last_commit_at": "2026-09-11T00:07:24Z",
     "contributors_count": 196,
     "latest_release_tag": "v6.6.0",
     "latest_release_at": "2026-07-28T20:07:53Z",
-    "npm_weekly_downloads": 93588,
+    "npm_weekly_downloads": 64625,
     "npm_package_size_kb": 142,
-    "fetched_at": "2026-09-10T10:21:00.297Z",
+    "fetched_at": "2026-09-11T10:19:38.137Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -16152,14 +15486,14 @@
   },
   "pharos-jstor-s-design-system": {
     "stars": 131,
-    "open_issues": 78,
-    "last_commit_at": "2026-09-08T23:04:36Z",
+    "open_issues": 76,
+    "last_commit_at": "2026-09-10T21:10:36Z",
     "contributors_count": 41,
-    "latest_release_tag": "@ithaka/pharos@14.25.0",
-    "latest_release_at": "2026-07-08T20:51:07Z",
-    "npm_weekly_downloads": 177,
-    "npm_package_size_kb": 74,
-    "fetched_at": "2026-09-10T10:21:01.828Z",
+    "latest_release_tag": "@ithaka/pharos@14.26.0",
+    "latest_release_at": "2026-09-10T20:44:01Z",
+    "npm_weekly_downloads": 182,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-09-11T10:19:40.027Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -16202,9 +15536,9 @@
     "contributors_count": 152,
     "latest_release_tag": "v177.0.13",
     "latest_release_at": "2026-01-07T17:32:36Z",
-    "npm_weekly_downloads": 13075,
+    "npm_weekly_downloads": 21593,
     "npm_package_size_kb": 181,
-    "fetched_at": "2026-09-10T10:21:03.596Z",
+    "fetched_at": "2026-09-11T10:19:42.062Z",
     "commit_activity": null,
     "top_issues": []
   },
@@ -16217,7 +15551,7 @@
     "latest_release_at": "2017-08-22T16:15:15Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:05.367Z",
+    "fetched_at": "2026-09-11T10:19:43.979Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -16251,14 +15585,14 @@
   },
   "porsche-design-system": {
     "stars": 650,
-    "open_issues": 198,
-    "last_commit_at": "2026-09-10T08:41:14Z",
+    "open_issues": 189,
+    "last_commit_at": "2026-09-11T09:04:30Z",
     "contributors_count": 44,
     "latest_release_tag": "v4.7.0",
     "latest_release_at": "2026-09-09T14:52:50Z",
-    "npm_weekly_downloads": 10152,
-    "npm_package_size_kb": 8,
-    "fetched_at": "2026-09-10T10:21:07.968Z",
+    "npm_weekly_downloads": 7406,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-09-11T10:19:46.287Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -16925,14 +16259,14 @@
       },
       {
         "week": "2026-09-06",
-        "commits": 8,
+        "commits": 110,
         "days": [
           0,
-          4,
-          0,
-          4,
-          0,
-          0,
+          34,
+          7,
+          10,
+          56,
+          3,
           0
         ]
       }
@@ -16947,6 +16281,16 @@
           "Kickoff",
           "component: modal"
         ]
+      },
+      {
+        "number": 3367,
+        "title": "Make carousel arrows optional",
+        "comments": 5,
+        "html_url": "https://github.com/porsche-design-system/porsche-design-system/issues/3367",
+        "labels": [
+          "Kickoff",
+          "component: carousel"
+        ]
       }
     ]
   },
@@ -16957,9 +16301,9 @@
     "contributors_count": 139,
     "latest_release_tag": "pcln-icons_v7.0.1",
     "latest_release_at": "2025-12-08T15:38:48Z",
-    "npm_weekly_downloads": 12684,
+    "npm_weekly_downloads": 6377,
     "npm_package_size_kb": 114,
-    "fetched_at": "2026-09-10T10:21:10.477Z",
+    "fetched_at": "2026-09-11T10:19:48.512Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -16997,15 +16341,15 @@
     ]
   },
   "radix": {
-    "stars": 19254,
-    "open_issues": 347,
+    "stars": 19260,
+    "open_issues": 348,
     "last_commit_at": "2026-08-08T16:39:51Z",
     "contributors_count": 107,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 878113,
+    "npm_weekly_downloads": 519707,
     "npm_package_size_kb": 62,
-    "fetched_at": "2026-09-10T10:21:12.773Z",
+    "fetched_at": "2026-09-11T10:19:50.474Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -17725,692 +17069,15 @@
   },
   "razorpay-blade": {
     "stars": 651,
-    "open_issues": 284,
-    "last_commit_at": "2026-09-10T09:57:32Z",
+    "open_issues": 286,
+    "last_commit_at": "2026-09-11T10:11:06Z",
     "contributors_count": 122,
-    "latest_release_tag": "@razorpay/blade@12.123.0",
-    "latest_release_at": "2026-09-10T03:15:50Z",
-    "npm_weekly_downloads": 3171,
+    "latest_release_tag": "@razorpay/blade-svelte@0.15.3",
+    "latest_release_at": "2026-09-10T13:04:17Z",
+    "npm_weekly_downloads": 3532,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:14.663Z",
-    "commit_activity": [
-      {
-        "week": "2025-09-14",
-        "commits": 14,
-        "days": [
-          0,
-          1,
-          3,
-          3,
-          4,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-21",
-        "commits": 11,
-        "days": [
-          0,
-          3,
-          0,
-          6,
-          2,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-28",
-        "commits": 10,
-        "days": [
-          0,
-          6,
-          1,
-          2,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-05",
-        "commits": 9,
-        "days": [
-          0,
-          2,
-          2,
-          2,
-          0,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-12",
-        "commits": 4,
-        "days": [
-          0,
-          2,
-          0,
-          0,
-          2,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-19",
-        "commits": 3,
-        "days": [
-          0,
-          0,
-          0,
-          3,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-26",
-        "commits": 6,
-        "days": [
-          0,
-          0,
-          4,
-          0,
-          2,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-02",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-09",
-        "commits": 10,
-        "days": [
-          0,
-          4,
-          3,
-          0,
-          2,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-16",
-        "commits": 5,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          3,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-23",
-        "commits": 5,
-        "days": [
-          0,
-          3,
-          1,
-          1,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-30",
-        "commits": 5,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          5,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-07",
-        "commits": 3,
-        "days": [
-          0,
-          2,
-          0,
-          0,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-14",
-        "commits": 5,
-        "days": [
-          0,
-          1,
-          3,
-          0,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-21",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-28",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-04",
-        "commits": 4,
-        "days": [
-          0,
-          2,
-          0,
-          1,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-11",
-        "commits": 21,
-        "days": [
-          0,
-          6,
-          4,
-          0,
-          1,
-          10,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-18",
-        "commits": 16,
-        "days": [
-          0,
-          4,
-          3,
-          3,
-          2,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-25",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-01",
-        "commits": 14,
-        "days": [
-          0,
-          3,
-          2,
-          7,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-08",
-        "commits": 6,
-        "days": [
-          0,
-          2,
-          2,
-          1,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-15",
-        "commits": 7,
-        "days": [
-          0,
-          2,
-          2,
-          0,
-          1,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-22",
-        "commits": 32,
-        "days": [
-          0,
-          1,
-          4,
-          4,
-          5,
-          18,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-01",
-        "commits": 17,
-        "days": [
-          0,
-          0,
-          8,
-          0,
-          4,
-          5,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-08",
-        "commits": 24,
-        "days": [
-          0,
-          8,
-          7,
-          7,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-15",
-        "commits": 7,
-        "days": [
-          0,
-          0,
-          2,
-          3,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-22",
-        "commits": 7,
-        "days": [
-          0,
-          3,
-          0,
-          0,
-          4,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-29",
-        "commits": 4,
-        "days": [
-          0,
-          1,
-          0,
-          3,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-05",
-        "commits": 6,
-        "days": [
-          0,
-          3,
-          0,
-          2,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-12",
-        "commits": 8,
-        "days": [
-          0,
-          1,
-          0,
-          3,
-          2,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-19",
-        "commits": 3,
-        "days": [
-          0,
-          0,
-          2,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-26",
-        "commits": 7,
-        "days": [
-          0,
-          6,
-          0,
-          0,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-03",
-        "commits": 10,
-        "days": [
-          0,
-          3,
-          0,
-          0,
-          0,
-          7,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-10",
-        "commits": 7,
-        "days": [
-          0,
-          0,
-          5,
-          0,
-          0,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-17",
-        "commits": 14,
-        "days": [
-          0,
-          2,
-          1,
-          2,
-          4,
-          5,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-24",
-        "commits": 10,
-        "days": [
-          0,
-          6,
-          1,
-          1,
-          0,
-          0,
-          2
-        ]
-      },
-      {
-        "week": "2026-05-31",
-        "commits": 9,
-        "days": [
-          0,
-          2,
-          0,
-          2,
-          1,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-07",
-        "commits": 37,
-        "days": [
-          0,
-          4,
-          9,
-          2,
-          5,
-          15,
-          2
-        ]
-      },
-      {
-        "week": "2026-06-14",
-        "commits": 25,
-        "days": [
-          0,
-          6,
-          8,
-          4,
-          1,
-          6,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-21",
-        "commits": 42,
-        "days": [
-          0,
-          7,
-          10,
-          18,
-          3,
-          3,
-          1
-        ]
-      },
-      {
-        "week": "2026-06-28",
-        "commits": 21,
-        "days": [
-          0,
-          3,
-          10,
-          2,
-          4,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-05",
-        "commits": 32,
-        "days": [
-          0,
-          12,
-          5,
-          7,
-          5,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-12",
-        "commits": 41,
-        "days": [
-          0,
-          3,
-          14,
-          12,
-          2,
-          10,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-19",
-        "commits": 14,
-        "days": [
-          0,
-          2,
-          4,
-          4,
-          2,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-26",
-        "commits": 12,
-        "days": [
-          0,
-          0,
-          6,
-          0,
-          1,
-          5,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-02",
-        "commits": 15,
-        "days": [
-          0,
-          1,
-          2,
-          2,
-          6,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-09",
-        "commits": 20,
-        "days": [
-          0,
-          1,
-          3,
-          2,
-          7,
-          7,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-16",
-        "commits": 9,
-        "days": [
-          0,
-          3,
-          1,
-          5,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-23",
-        "commits": 24,
-        "days": [
-          0,
-          6,
-          1,
-          10,
-          6,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-30",
-        "commits": 10,
-        "days": [
-          0,
-          0,
-          1,
-          3,
-          3,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-09-06",
-        "commits": 17,
-        "days": [
-          0,
-          4,
-          4,
-          7,
-          2,
-          0,
-          0
-        ]
-      }
-    ],
+    "fetched_at": "2026-09-11T10:19:52.618Z",
+    "commit_activity": null,
     "top_issues": []
   },
   "ratio": {
@@ -18420,9 +17087,9 @@
     "contributors_count": 45,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 438,
+    "npm_weekly_downloads": 151,
     "npm_package_size_kb": 133,
-    "fetched_at": "2026-09-10T10:21:16.908Z",
+    "fetched_at": "2026-09-11T10:19:54.594Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -18448,9 +17115,9 @@
     "contributors_count": null,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 21152,
+    "npm_weekly_downloads": 12607,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:19.303Z",
+    "fetched_at": "2026-09-11T10:19:56.615Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -18461,9 +17128,9 @@
     "contributors_count": 122,
     "latest_release_tag": "v2.27.2",
     "latest_release_at": "2025-07-10T04:15:33Z",
-    "npm_weekly_downloads": 44118,
+    "npm_weekly_downloads": 34826,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:20.328Z",
+    "fetched_at": "2026-09-11T10:19:57.676Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -19175,7 +17842,7 @@
     "latest_release_at": "2026-08-07T16:28:43Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:22.406Z",
+    "fetched_at": "2026-09-11T10:19:59.600Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -19219,7 +17886,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:24.364Z",
+    "fetched_at": "2026-09-11T10:20:01.269Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -19232,20 +17899,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:24.864Z",
+    "fetched_at": "2026-09-11T10:20:01.769Z",
     "commit_activity": null,
     "top_issues": null
   },
   "sap-openui": {
-    "stars": 3314,
-    "open_issues": 115,
-    "last_commit_at": "2026-09-10T10:17:27Z",
+    "stars": 3316,
+    "open_issues": 116,
+    "last_commit_at": "2026-09-11T09:46:30Z",
     "contributors_count": 593,
-    "latest_release_tag": "1.38.70",
-    "latest_release_at": "2026-09-09T12:42:30Z",
+    "latest_release_tag": "1.148.8",
+    "latest_release_at": "2026-09-11T05:41:33Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:25.365Z",
+    "fetched_at": "2026-09-11T10:20:02.270Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -19704,12 +18371,12 @@
       },
       {
         "week": "2026-05-17",
-        "commits": 144,
+        "commits": 145,
         "days": [
           0,
           30,
           26,
-          25,
+          26,
           36,
           27,
           0
@@ -19886,11 +18553,11 @@
       },
       {
         "week": "2026-08-23",
-        "commits": 123,
+        "commits": 125,
         "days": [
           1,
           23,
-          24,
+          26,
           35,
           17,
           23,
@@ -19899,27 +18566,27 @@
       },
       {
         "week": "2026-08-30",
-        "commits": 103,
+        "commits": 107,
         "days": [
           0,
           21,
           13,
           30,
-          22,
-          17,
+          24,
+          19,
           0
         ]
       },
       {
         "week": "2026-09-06",
-        "commits": 46,
+        "commits": 67,
         "days": [
           0,
           11,
-          16,
-          11,
-          8,
-          0,
+          17,
+          15,
+          15,
+          9,
           0
         ]
       }
@@ -19959,14 +18626,14 @@
   },
   "scania-digital-design-system": {
     "stars": 38,
-    "open_issues": 12,
-    "last_commit_at": "2026-09-10T08:49:31Z",
+    "open_issues": 11,
+    "last_commit_at": "2026-09-11T08:45:38Z",
     "contributors_count": 40,
     "latest_release_tag": "@scania/tegel@1.63.0",
     "latest_release_at": "2026-09-03T08:35:08Z",
-    "npm_weekly_downloads": 445,
+    "npm_weekly_downloads": 670,
     "npm_package_size_kb": 120,
-    "fetched_at": "2026-09-10T10:21:27.149Z",
+    "fetched_at": "2026-09-11T10:20:04.817Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -20005,9 +18672,9 @@
     "contributors_count": 5,
     "latest_release_tag": "v4.2.0",
     "latest_release_at": "2026-08-24T13:02:39Z",
-    "npm_weekly_downloads": 466,
+    "npm_weekly_downloads": 419,
     "npm_package_size_kb": 17,
-    "fetched_at": "2026-09-10T10:21:29.066Z",
+    "fetched_at": "2026-09-11T10:20:06.991Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -20042,7 +18709,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:30.965Z",
+    "fetched_at": "2026-09-11T10:20:08.781Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -20053,699 +18720,22 @@
     "contributors_count": 162,
     "latest_release_tag": "v2.88.2",
     "latest_release_at": "2025-11-18T09:36:58Z",
-    "npm_weekly_downloads": 26888,
+    "npm_weekly_downloads": 16970,
     "npm_package_size_kb": 75,
-    "fetched_at": "2026-09-10T10:21:31.466Z",
-    "commit_activity": [
-      {
-        "week": "2025-09-14",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-21",
-        "commits": 3,
-        "days": [
-          0,
-          2,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-28",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-05",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "week": "2025-10-12",
-        "commits": 8,
-        "days": [
-          0,
-          0,
-          1,
-          3,
-          4,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-19",
-        "commits": 2,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          1,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-26",
-        "commits": 11,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          10,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-02",
-        "commits": 4,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          4,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-09",
-        "commits": 18,
-        "days": [
-          0,
-          4,
-          1,
-          10,
-          1,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-16",
-        "commits": 22,
-        "days": [
-          0,
-          6,
-          8,
-          1,
-          0,
-          7,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-23",
-        "commits": 4,
-        "days": [
-          0,
-          3,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-30",
-        "commits": 14,
-        "days": [
-          0,
-          4,
-          0,
-          0,
-          0,
-          10,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-07",
-        "commits": 4,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          2,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-14",
-        "commits": 19,
-        "days": [
-          0,
-          13,
-          0,
-          0,
-          5,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-21",
-        "commits": 8,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          8,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-28",
-        "commits": 16,
-        "days": [
-          0,
-          2,
-          10,
-          4,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-04",
-        "commits": 42,
-        "days": [
-          2,
-          8,
-          5,
-          8,
-          7,
-          12,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-11",
-        "commits": 28,
-        "days": [
-          0,
-          3,
-          13,
-          8,
-          1,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-18",
-        "commits": 7,
-        "days": [
-          0,
-          0,
-          0,
-          7,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-25",
-        "commits": 4,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          2,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-01",
-        "commits": 15,
-        "days": [
-          1,
-          7,
-          2,
-          1,
-          1,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-08",
-        "commits": 8,
-        "days": [
-          0,
-          1,
-          0,
-          1,
-          0,
-          6,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-15",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-22",
-        "commits": 3,
-        "days": [
-          0,
-          0,
-          0,
-          2,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-01",
-        "commits": 17,
-        "days": [
-          0,
-          0,
-          6,
-          9,
-          1,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-08",
-        "commits": 6,
-        "days": [
-          0,
-          1,
-          4,
-          0,
-          0,
-          0,
-          1
-        ]
-      },
-      {
-        "week": "2026-03-15",
-        "commits": 24,
-        "days": [
-          0,
-          5,
-          10,
-          1,
-          6,
-          2,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-22",
-        "commits": 4,
-        "days": [
-          0,
-          3,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-29",
-        "commits": 5,
-        "days": [
-          0,
-          1,
-          1,
-          0,
-          0,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-05",
-        "commits": 24,
-        "days": [
-          0,
-          0,
-          11,
-          1,
-          9,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-12",
-        "commits": 16,
-        "days": [
-          0,
-          5,
-          1,
-          0,
-          1,
-          9,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-19",
-        "commits": 14,
-        "days": [
-          0,
-          7,
-          3,
-          1,
-          0,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-26",
-        "commits": 15,
-        "days": [
-          0,
-          5,
-          5,
-          2,
-          3,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-03",
-        "commits": 21,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          7,
-          0,
-          14
-        ]
-      },
-      {
-        "week": "2026-05-10",
-        "commits": 24,
-        "days": [
-          0,
-          15,
-          1,
-          0,
-          2,
-          6,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-17",
-        "commits": 48,
-        "days": [
-          0,
-          14,
-          8,
-          8,
-          11,
-          7,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-24",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-31",
-        "commits": 4,
-        "days": [
-          0,
-          4,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-07",
-        "commits": 6,
-        "days": [
-          0,
-          0,
-          6,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-14",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-21",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-28",
-        "commits": 5,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          4,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-05",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-12",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-19",
-        "commits": 5,
-        "days": [
-          0,
-          4,
-          0,
-          0,
-          0,
-          1,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-26",
-        "commits": 8,
-        "days": [
-          0,
-          0,
-          1,
-          1,
-          3,
-          3,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-02",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-09",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-16",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-23",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-30",
-        "commits": 19,
-        "days": [
-          0,
-          14,
-          5,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-09-06",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      }
-    ],
+    "fetched_at": "2026-09-11T10:20:09.282Z",
+    "commit_activity": null,
     "top_issues": []
   },
   "semrush-intergalactic-design-system": {
     "stars": 183,
-    "open_issues": 23,
-    "last_commit_at": "2026-09-10T10:10:48Z",
+    "open_issues": 21,
+    "last_commit_at": "2026-09-10T21:36:06Z",
     "contributors_count": 44,
-    "latest_release_tag": "v17.5.0",
-    "latest_release_at": "2026-07-30T16:46:21Z",
-    "npm_weekly_downloads": 4320,
+    "latest_release_tag": "v17.6.0",
+    "latest_release_at": "2026-09-10T13:53:47Z",
+    "npm_weekly_downloads": 10168,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:33.209Z",
+    "fetched_at": "2026-09-11T10:20:10.971Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -20775,9 +18765,9 @@
     "contributors_count": 180,
     "latest_release_tag": "v2.20.1",
     "latest_release_at": "2025-03-11T18:37:48Z",
-    "npm_weekly_downloads": 119791,
+    "npm_weekly_downloads": 72332,
     "npm_package_size_kb": 105,
-    "fetched_at": "2026-09-10T10:21:35.240Z",
+    "fetched_at": "2026-09-11T10:20:13.453Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -20819,9 +18809,9 @@
     "contributors_count": 544,
     "latest_release_tag": "@shopify/polaris@13.9.5",
     "latest_release_at": "2025-03-26T17:16:31Z",
-    "npm_weekly_downloads": 236030,
+    "npm_weekly_downloads": 143484,
     "npm_package_size_kb": 113,
-    "fetched_at": "2026-09-10T10:21:37.020Z",
+    "fetched_at": "2026-09-11T10:20:15.101Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -21537,15 +19527,15 @@
     ]
   },
   "shadcn-ui": {
-    "stars": 123482,
-    "open_issues": 1966,
-    "last_commit_at": "2026-09-10T01:40:17Z",
+    "stars": 123560,
+    "open_issues": 1973,
+    "last_commit_at": "2026-09-11T09:00:12Z",
     "contributors_count": 641,
     "latest_release_tag": "shadcn@4.21.0",
     "latest_release_at": "2026-09-04T05:32:33Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:39.687Z",
+    "fetched_at": "2026-09-11T10:20:17.430Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -22257,15 +20247,15 @@
     ]
   },
   "siemens-ix": {
-    "stars": 372,
-    "open_issues": 118,
-    "last_commit_at": "2026-09-10T09:51:48Z",
+    "stars": 373,
+    "open_issues": 111,
+    "last_commit_at": "2026-09-11T09:04:18Z",
     "contributors_count": 68,
     "latest_release_tag": "@siemens/ix@5.2.1",
     "latest_release_at": "2026-08-27T11:27:09Z",
-    "npm_weekly_downloads": 15780,
+    "npm_weekly_downloads": 8257,
     "npm_package_size_kb": 24,
-    "fetched_at": "2026-09-10T10:21:41.276Z",
+    "fetched_at": "2026-09-11T10:20:18.868Z",
     "commit_activity": null,
     "top_issues": []
   },
@@ -22276,9 +20266,9 @@
     "contributors_count": 22,
     "latest_release_tag": "v3.26.1",
     "latest_release_at": "2026-08-21T08:11:34Z",
-    "npm_weekly_downloads": 10981,
+    "npm_weekly_downloads": 7892,
     "npm_package_size_kb": 101,
-    "fetched_at": "2026-09-10T10:21:42.993Z",
+    "fetched_at": "2026-09-11T10:20:20.734Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -22308,14 +20298,14 @@
   },
   "stacks-stack-overflow": {
     "stars": 671,
-    "open_issues": 60,
+    "open_issues": 61,
     "last_commit_at": "2026-09-08T21:45:27Z",
     "contributors_count": 60,
     "latest_release_tag": "@stackoverflow/stacks-svelte@1.0.2",
     "latest_release_at": "2026-09-03T15:57:06Z",
-    "npm_weekly_downloads": 5165,
+    "npm_weekly_downloads": 2844,
     "npm_package_size_kb": 24,
-    "fetched_at": "2026-09-10T10:21:44.972Z",
+    "fetched_at": "2026-09-11T10:20:22.840Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -22351,13 +20341,13 @@
   "strapi-design-system": {
     "stars": 541,
     "open_issues": 30,
-    "last_commit_at": "2026-09-04T11:02:29Z",
-    "contributors_count": 82,
+    "last_commit_at": "2026-09-11T09:09:33Z",
+    "contributors_count": 83,
     "latest_release_tag": "@strapi/icons@2.2.4",
     "latest_release_at": "2026-08-07T07:05:14Z",
-    "npm_weekly_downloads": 262187,
+    "npm_weekly_downloads": 149481,
     "npm_package_size_kb": 264,
-    "fetched_at": "2026-09-10T10:21:46.563Z",
+    "fetched_at": "2026-09-11T10:20:24.879Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -22400,13 +20390,13 @@
   "sumup-circuit": {
     "stars": 976,
     "open_issues": 14,
-    "last_commit_at": "2026-09-09T21:11:47Z",
+    "last_commit_at": "2026-09-10T20:21:36Z",
     "contributors_count": 96,
     "latest_release_tag": "@sumup-oss/circuit-ui@11.20.1",
     "latest_release_at": "2026-09-08T09:16:40Z",
-    "npm_weekly_downloads": 2481,
+    "npm_weekly_downloads": 1544,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:48.709Z",
+    "fetched_at": "2026-09-11T10:20:26.907Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -22431,20 +20421,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:50.632Z",
+    "fetched_at": "2026-09-11T10:20:28.845Z",
     "commit_activity": null,
     "top_issues": null
   },
   "telef-nica-m-stica": {
     "stars": 72,
-    "open_issues": 33,
-    "last_commit_at": "2026-09-10T09:29:08Z",
+    "open_issues": 34,
+    "last_commit_at": "2026-09-10T17:43:53Z",
     "contributors_count": 43,
     "latest_release_tag": "v17.3.0",
     "latest_release_at": "2026-09-04T11:07:29Z",
-    "npm_weekly_downloads": 2393,
+    "npm_weekly_downloads": 2647,
     "npm_package_size_kb": 1548,
-    "fetched_at": "2026-09-10T10:21:51.132Z",
+    "fetched_at": "2026-09-11T10:20:29.345Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -22474,19 +20464,173 @@
     "contributors_count": 50,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 640,
+    "npm_weekly_downloads": 323,
     "npm_package_size_kb": 13,
-    "fetched_at": "2026-09-10T10:21:53.044Z",
+    "fetched_at": "2026-09-11T10:20:31.219Z",
+    "commit_activity": null,
+    "top_issues": [
+      {
+        "number": 30,
+        "title": "Make it possible to pass in margin to Thumbprint React components",
+        "comments": 22,
+        "html_url": "https://github.com/thumbtack/thumbprint/issues/30",
+        "labels": []
+      },
+      {
+        "number": 227,
+        "title": "[@thumbtack/thumbprint-react]: Link uses inline-block",
+        "comments": 9,
+        "html_url": "https://github.com/thumbtack/thumbprint/issues/227",
+        "labels": []
+      },
+      {
+        "number": 26,
+        "title": "Support `step`, `max` and `min` with type `number` in TextInput",
+        "comments": 8,
+        "html_url": "https://github.com/thumbtack/thumbprint/issues/26",
+        "labels": []
+      }
+    ]
+  },
+  "twilio-paste": {
+    "stars": 478,
+    "open_issues": 67,
+    "last_commit_at": "2026-09-05T00:12:46Z",
+    "contributors_count": 70,
+    "latest_release_tag": "@twilio-paste/ai-chat-log@2.2.0",
+    "latest_release_at": "2025-08-25T15:14:42Z",
+    "npm_weekly_downloads": 12110,
+    "npm_package_size_kb": 363,
+    "fetched_at": "2026-09-11T10:20:33.135Z",
+    "commit_activity": null,
+    "top_issues": [
+      {
+        "number": 4169,
+        "title": "Paste Design Website Removed from Search Engines",
+        "comments": 6,
+        "html_url": "https://github.com/twilio-labs/paste/issues/4169",
+        "labels": [
+          "Type: Bug",
+          "Area: Doc Site",
+          "Fix/Change in Progress",
+          "External"
+        ]
+      }
+    ]
+  },
+  "uber-s-base-web": {
+    "stars": 9008,
+    "open_issues": 171,
+    "last_commit_at": "2026-09-04T20:40:46Z",
+    "contributors_count": 261,
+    "latest_release_tag": "v13.0.0",
+    "latest_release_at": "2023-06-13T17:51:55Z",
+    "npm_weekly_downloads": 24733,
+    "npm_package_size_kb": 27,
+    "fetched_at": "2026-09-11T10:20:35.544Z",
+    "commit_activity": null,
+    "top_issues": []
+  },
+  "ubuntu-vanilla-framework": {
+    "stars": 981,
+    "open_issues": 254,
+    "last_commit_at": "2026-09-10T23:14:52Z",
+    "contributors_count": 110,
+    "latest_release_tag": "v4.59.0",
+    "latest_release_at": "2026-08-27T12:13:07Z",
+    "npm_weekly_downloads": 10682,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-09-11T10:20:37.238Z",
+    "commit_activity": null,
+    "top_issues": [
+      {
+        "number": 3758,
+        "title": "Active stepped-list state",
+        "comments": 17,
+        "html_url": "https://github.com/canonical/vanilla-framework/issues/3758",
+        "labels": [
+          "WG: Validated"
+        ]
+      },
+      {
+        "number": 5635,
+        "title": "[Component amendment]: Merge or Deprecate Logo Section component in favor of Logo Section Pattern",
+        "comments": 14,
+        "html_url": "https://github.com/canonical/vanilla-framework/issues/5635",
+        "labels": [
+          "Priority: Low",
+          "WG: Validated",
+          "Tier: Sites"
+        ]
+      },
+      {
+        "number": 4704,
+        "title": "Improvements to pagination",
+        "comments": 14,
+        "html_url": "https://github.com/canonical/vanilla-framework/issues/4704",
+        "labels": [
+          "Review: Design needed",
+          "WG: Validated",
+          "Vanilla WG"
+        ]
+      }
+    ]
+  },
+  "uiverse": {
+    "stars": 12689,
+    "open_issues": 14,
+    "last_commit_at": "2024-09-02T14:32:05Z",
+    "contributors_count": 900,
+    "latest_release_tag": null,
+    "latest_release_at": null,
+    "npm_weekly_downloads": null,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-09-11T10:20:39.375Z",
+    "commit_activity": null,
+    "top_issues": [
+      {
+        "number": 24,
+        "title": "ABDULLAH",
+        "comments": 0,
+        "html_url": "https://github.com/uiverse-io/galaxy/issues/24",
+        "labels": []
+      },
+      {
+        "number": 22,
+        "title": "Ui Problem in the Categaroy button in media query",
+        "comments": 0,
+        "html_url": "https://github.com/uiverse-io/galaxy/issues/22",
+        "labels": []
+      },
+      {
+        "number": 21,
+        "title": "Mutaz",
+        "comments": 0,
+        "html_url": "https://github.com/uiverse-io/galaxy/issues/21",
+        "labels": []
+      }
+    ]
+  },
+  "untitled-ui": {
+    "stars": 1912,
+    "open_issues": 9,
+    "last_commit_at": "2026-09-02T14:57:12Z",
+    "contributors_count": 14,
+    "latest_release_tag": null,
+    "latest_release_at": null,
+    "npm_weekly_downloads": null,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-09-11T10:20:41.118Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
-        "commits": 0,
+        "commits": 3,
         "days": [
           0,
           0,
           0,
-          0,
-          0,
+          2,
+          1,
           0,
           0
         ]
@@ -22506,10 +20650,10 @@
       },
       {
         "week": "2025-09-28",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -22519,10 +20663,10 @@
       },
       {
         "week": "2025-10-05",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -22532,10 +20676,10 @@
       },
       {
         "week": "2025-10-12",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -22558,13 +20702,13 @@
       },
       {
         "week": "2025-10-26",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
           0,
           0,
-          0,
+          1,
           0,
           0
         ]
@@ -22597,14 +20741,14 @@
       },
       {
         "week": "2025-11-16",
-        "commits": 0,
+        "commits": 5,
         "days": [
           0,
           0,
           0,
+          1,
           0,
-          0,
-          0,
+          4,
           0
         ]
       },
@@ -22688,11 +20832,11 @@
       },
       {
         "week": "2026-01-04",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
-          0,
+          1,
           0,
           0,
           0,
@@ -22714,7 +20858,7 @@
       },
       {
         "week": "2026-01-18",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
@@ -22722,41 +20866,41 @@
           0,
           0,
           0,
-          0
+          1
         ]
       },
       {
         "week": "2026-01-25",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
           0,
           0,
           0,
-          0,
+          1,
           0
         ]
       },
       {
         "week": "2026-02-01",
-        "commits": 0,
+        "commits": 4,
         "days": [
           0,
           0,
+          1,
           0,
           0,
-          0,
-          0,
+          3,
           0
         ]
       },
       {
         "week": "2026-02-08",
-        "commits": 0,
+        "commits": 2,
         "days": [
           0,
-          0,
+          2,
           0,
           0,
           0,
@@ -22779,9 +20923,9 @@
       },
       {
         "week": "2026-02-22",
-        "commits": 0,
+        "commits": 2,
         "days": [
-          0,
+          2,
           0,
           0,
           0,
@@ -22831,14 +20975,14 @@
       },
       {
         "week": "2026-03-22",
-        "commits": 0,
+        "commits": 8,
         "days": [
           0,
           0,
+          3,
+          3,
           0,
-          0,
-          0,
-          0,
+          2,
           0
         ]
       },
@@ -22857,25 +21001,25 @@
       },
       {
         "week": "2026-04-05",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
           0,
           0,
-          0,
+          1,
           0,
           0
         ]
       },
       {
         "week": "2026-04-12",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
           0,
-          0,
+          1,
           0,
           0,
           0
@@ -22896,15 +21040,15 @@
       },
       {
         "week": "2026-04-26",
-        "commits": 0,
+        "commits": 2,
         "days": [
           0,
           0,
           0,
           0,
           0,
-          0,
-          0
+          1,
+          1
         ]
       },
       {
@@ -22922,7 +21066,7 @@
       },
       {
         "week": "2026-05-10",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
@@ -22930,7 +21074,7 @@
           0,
           0,
           0,
-          0
+          1
         ]
       },
       {
@@ -22961,10 +21105,10 @@
       },
       {
         "week": "2026-05-31",
-        "commits": 0,
+        "commits": 2,
         "days": [
-          0,
-          0,
+          1,
+          1,
           0,
           0,
           0,
@@ -22987,7 +21131,7 @@
       },
       {
         "week": "2026-06-14",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
@@ -22995,27 +21139,27 @@
           0,
           0,
           0,
-          0
+          1
         ]
       },
       {
         "week": "2026-06-21",
-        "commits": 0,
+        "commits": 2,
         "days": [
+          1,
           0,
           0,
           0,
           0,
           0,
-          0,
-          0
+          1
         ]
       },
       {
         "week": "2026-06-28",
-        "commits": 0,
+        "commits": 2,
         "days": [
-          0,
+          2,
           0,
           0,
           0,
@@ -23026,22 +21170,22 @@
       },
       {
         "week": "2026-07-05",
-        "commits": 0,
+        "commits": 4,
         "days": [
           0,
           0,
           0,
           0,
-          0,
-          0,
+          1,
+          3,
           0
         ]
       },
       {
         "week": "2026-07-12",
-        "commits": 0,
+        "commits": 1,
         "days": [
-          0,
+          1,
           0,
           0,
           0,
@@ -23052,12 +21196,12 @@
       },
       {
         "week": "2026-07-19",
-        "commits": 0,
+        "commits": 1,
         "days": [
           0,
           0,
           0,
-          0,
+          1,
           0,
           0,
           0
@@ -23078,11 +21222,11 @@
       },
       {
         "week": "2026-08-02",
-        "commits": 0,
+        "commits": 3,
         "days": [
           0,
-          0,
-          0,
+          2,
+          1,
           0,
           0,
           0,
@@ -23117,12 +21261,12 @@
       },
       {
         "week": "2026-08-23",
-        "commits": 0,
+        "commits": 3,
         "days": [
           0,
+          1,
           0,
-          0,
-          0,
+          2,
           0,
           0,
           0
@@ -23157,160 +21301,6 @@
     ],
     "top_issues": [
       {
-        "number": 30,
-        "title": "Make it possible to pass in margin to Thumbprint React components",
-        "comments": 22,
-        "html_url": "https://github.com/thumbtack/thumbprint/issues/30",
-        "labels": []
-      },
-      {
-        "number": 227,
-        "title": "[@thumbtack/thumbprint-react]: Link uses inline-block",
-        "comments": 9,
-        "html_url": "https://github.com/thumbtack/thumbprint/issues/227",
-        "labels": []
-      },
-      {
-        "number": 26,
-        "title": "Support `step`, `max` and `min` with type `number` in TextInput",
-        "comments": 8,
-        "html_url": "https://github.com/thumbtack/thumbprint/issues/26",
-        "labels": []
-      }
-    ]
-  },
-  "twilio-paste": {
-    "stars": 478,
-    "open_issues": 67,
-    "last_commit_at": "2026-09-05T00:12:46Z",
-    "contributors_count": 70,
-    "latest_release_tag": "@twilio-paste/ai-chat-log@2.2.0",
-    "latest_release_at": "2025-08-25T15:14:42Z",
-    "npm_weekly_downloads": 19192,
-    "npm_package_size_kb": 363,
-    "fetched_at": "2026-09-10T10:21:54.797Z",
-    "commit_activity": null,
-    "top_issues": [
-      {
-        "number": 4169,
-        "title": "Paste Design Website Removed from Search Engines",
-        "comments": 6,
-        "html_url": "https://github.com/twilio-labs/paste/issues/4169",
-        "labels": [
-          "Type: Bug",
-          "Area: Doc Site",
-          "Fix/Change in Progress",
-          "External"
-        ]
-      }
-    ]
-  },
-  "uber-s-base-web": {
-    "stars": 9007,
-    "open_issues": 171,
-    "last_commit_at": "2026-09-04T20:40:46Z",
-    "contributors_count": 261,
-    "latest_release_tag": "v13.0.0",
-    "latest_release_at": "2023-06-13T17:51:55Z",
-    "npm_weekly_downloads": 41489,
-    "npm_package_size_kb": 27,
-    "fetched_at": "2026-09-10T10:21:56.464Z",
-    "commit_activity": null,
-    "top_issues": []
-  },
-  "ubuntu-vanilla-framework": {
-    "stars": 981,
-    "open_issues": 254,
-    "last_commit_at": "2026-09-09T16:55:58Z",
-    "contributors_count": 110,
-    "latest_release_tag": "v4.59.0",
-    "latest_release_at": "2026-08-27T12:13:07Z",
-    "npm_weekly_downloads": 18779,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:57.969Z",
-    "commit_activity": null,
-    "top_issues": [
-      {
-        "number": 3758,
-        "title": "Active stepped-list state",
-        "comments": 17,
-        "html_url": "https://github.com/canonical/vanilla-framework/issues/3758",
-        "labels": [
-          "WG: Validated"
-        ]
-      },
-      {
-        "number": 5635,
-        "title": "[Component amendment]: Merge or Deprecate Logo Section component in favor of Logo Section Pattern",
-        "comments": 14,
-        "html_url": "https://github.com/canonical/vanilla-framework/issues/5635",
-        "labels": [
-          "Priority: Low",
-          "WG: Validated",
-          "Tier: Sites"
-        ]
-      },
-      {
-        "number": 4704,
-        "title": "Improvements to pagination",
-        "comments": 14,
-        "html_url": "https://github.com/canonical/vanilla-framework/issues/4704",
-        "labels": [
-          "Review: Design needed",
-          "WG: Validated",
-          "Vanilla WG"
-        ]
-      }
-    ]
-  },
-  "uiverse": {
-    "stars": 12646,
-    "open_issues": 14,
-    "last_commit_at": "2024-09-02T14:32:05Z",
-    "contributors_count": 900,
-    "latest_release_tag": null,
-    "latest_release_at": null,
-    "npm_weekly_downloads": null,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:21:59.822Z",
-    "commit_activity": null,
-    "top_issues": [
-      {
-        "number": 24,
-        "title": "ABDULLAH",
-        "comments": 0,
-        "html_url": "https://github.com/uiverse-io/galaxy/issues/24",
-        "labels": []
-      },
-      {
-        "number": 22,
-        "title": "Ui Problem in the Categaroy button in media query",
-        "comments": 0,
-        "html_url": "https://github.com/uiverse-io/galaxy/issues/22",
-        "labels": []
-      },
-      {
-        "number": 21,
-        "title": "Mutaz",
-        "comments": 0,
-        "html_url": "https://github.com/uiverse-io/galaxy/issues/21",
-        "labels": []
-      }
-    ]
-  },
-  "untitled-ui": {
-    "stars": 1911,
-    "open_issues": 9,
-    "last_commit_at": "2026-09-02T14:57:12Z",
-    "contributors_count": 14,
-    "latest_release_tag": null,
-    "latest_release_at": null,
-    "npm_weekly_downloads": null,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:02.111Z",
-    "commit_activity": null,
-    "top_issues": [
-      {
         "number": 150,
         "title": "[Bug]: Select.ComboBox doesn't open on click after item is selected",
         "comments": 5,
@@ -23325,24 +21315,24 @@
         "labels": []
       },
       {
-        "number": 200,
-        "title": "[Bug]: Cannot view tree-view code examples",
+        "number": 192,
+        "title": "[Bug]: Horizontal tab height does not match with other components' height",
         "comments": 0,
-        "html_url": "https://github.com/untitleduico/react/issues/200",
+        "html_url": "https://github.com/untitleduico/react/issues/192",
         "labels": []
       }
     ]
   },
   "u-s-web-design-standards": {
-    "stars": 7180,
-    "open_issues": 352,
-    "last_commit_at": "2026-09-09T22:02:30Z",
+    "stars": 7181,
+    "open_issues": 345,
+    "last_commit_at": "2026-09-10T22:02:31Z",
     "contributors_count": 264,
     "latest_release_tag": "v3.14.0",
     "latest_release_at": "2026-08-18T20:08:42Z",
-    "npm_weekly_downloads": 48858,
+    "npm_weekly_downloads": 42719,
     "npm_package_size_kb": 22,
-    "fetched_at": "2026-09-10T10:22:03.792Z",
+    "fetched_at": "2026-09-11T10:20:42.490Z",
     "commit_activity": [
       {
         "week": "2025-09-14",
@@ -24009,13 +21999,13 @@
       },
       {
         "week": "2026-09-06",
-        "commits": 11,
+        "commits": 15,
         "days": [
           0,
           0,
           0,
           11,
-          0,
+          4,
           0,
           0
         ]
@@ -24062,13 +22052,13 @@
   "u-s-cms-gov-design-system": {
     "stars": 364,
     "open_issues": 16,
-    "last_commit_at": "2026-09-09T21:01:57Z",
+    "last_commit_at": "2026-09-10T17:27:37Z",
     "contributors_count": 57,
     "latest_release_tag": "@cmsgov/design-system@18.1.0",
     "latest_release_at": "2026-07-29T19:57:28Z",
-    "npm_weekly_downloads": 6458,
+    "npm_weekly_downloads": 2663,
     "npm_package_size_kb": 125,
-    "fetched_at": "2026-09-10T10:22:05.433Z",
+    "fetched_at": "2026-09-11T10:20:44.721Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -24130,7 +22120,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:07.243Z",
+    "fetched_at": "2026-09-11T10:20:46.569Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -24141,9 +22131,9 @@
     "contributors_count": 200,
     "latest_release_tag": "@vibe/date-picker@4.0.5",
     "latest_release_at": "2026-09-08T13:11:20Z",
-    "npm_weekly_downloads": 185122,
-    "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:07.744Z",
+    "npm_weekly_downloads": 109692,
+    "npm_package_size_kb": 223,
+    "fetched_at": "2026-09-11T10:20:47.070Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -24165,687 +22155,10 @@
     "contributors_count": 126,
     "latest_release_tag": "v6.17.0",
     "latest_release_at": "2026-02-02T11:56:53Z",
-    "npm_weekly_downloads": 33165,
+    "npm_weekly_downloads": 18390,
     "npm_package_size_kb": 3,
-    "fetched_at": "2026-09-10T10:22:10.050Z",
-    "commit_activity": [
-      {
-        "week": "2025-09-14",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-21",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-09-28",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-05",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-12",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-19",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-10-26",
-        "commits": 1,
-        "days": [
-          0,
-          0,
-          1,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-02",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-09",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-16",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-23",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-11-30",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-07",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-14",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-21",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2025-12-28",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-04",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-11",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-18",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-01-25",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-01",
-        "commits": 1,
-        "days": [
-          0,
-          1,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-08",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-15",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-02-22",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-01",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-08",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-15",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-22",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-03-29",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-05",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-12",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-19",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-04-26",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-03",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-10",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-17",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-24",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-05-31",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-07",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-14",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-21",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-06-28",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-05",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-12",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-19",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-07-26",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-02",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-09",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-16",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-23",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-08-30",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      },
-      {
-        "week": "2026-09-06",
-        "commits": 0,
-        "days": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ]
-      }
-    ],
+    "fetched_at": "2026-09-11T10:20:48.846Z",
+    "commit_activity": null,
     "top_issues": [
       {
         "number": 204,
@@ -24885,9 +22198,9 @@
     "contributors_count": 158,
     "latest_release_tag": "v9.146.4",
     "latest_release_at": "2023-04-25T14:12:22Z",
-    "npm_weekly_downloads": 2728,
+    "npm_weekly_downloads": 1455,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:11.983Z",
+    "fetched_at": "2026-09-11T10:20:50.635Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -24926,7 +22239,7 @@
     "latest_release_at": "2018-11-28T09:51:28Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:14.291Z",
+    "fetched_at": "2026-09-11T10:20:52.663Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -24965,9 +22278,9 @@
     "contributors_count": 31,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 81,
+    "npm_weekly_downloads": 46,
     "npm_package_size_kb": 94,
-    "fetched_at": "2026-09-10T10:22:16.647Z",
+    "fetched_at": "2026-09-11T10:20:54.622Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -25002,13 +22315,13 @@
   "welcome-ui": {
     "stars": 674,
     "open_issues": 11,
-    "last_commit_at": "2026-09-10T09:49:26Z",
+    "last_commit_at": "2026-09-10T15:32:41Z",
     "contributors_count": 48,
     "latest_release_tag": "v10.6.6",
     "latest_release_at": "2026-09-02T07:27:25Z",
-    "npm_weekly_downloads": 158,
+    "npm_weekly_downloads": 155,
     "npm_package_size_kb": 11,
-    "fetched_at": "2026-09-10T10:22:18.920Z",
+    "fetched_at": "2026-09-11T10:20:56.748Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -25045,9 +22358,9 @@
     "contributors_count": 80,
     "latest_release_tag": null,
     "latest_release_at": null,
-    "npm_weekly_downloads": 7831,
-    "npm_package_size_kb": 49,
-    "fetched_at": "2026-09-10T10:22:20.680Z",
+    "npm_weekly_downloads": 7484,
+    "npm_package_size_kb": null,
+    "fetched_at": "2026-09-11T10:20:58.697Z",
     "commit_activity": null,
     "top_issues": []
   },
@@ -25060,7 +22373,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:22.935Z",
+    "fetched_at": "2026-09-11T10:21:01.443Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -25103,9 +22416,9 @@
     "contributors_count": 21,
     "latest_release_tag": "@ag.ds-next/react@1.32.0",
     "latest_release_at": "2026-02-16T01:12:32Z",
-    "npm_weekly_downloads": 361,
+    "npm_weekly_downloads": 192,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:24.648Z",
+    "fetched_at": "2026-09-11T10:21:02.862Z",
     "commit_activity": null,
     "top_issues": []
   },
@@ -25118,7 +22431,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:27.360Z",
+    "fetched_at": "2026-09-11T10:21:05.260Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -25129,9 +22442,9 @@
     "contributors_count": 11,
     "latest_release_tag": "@lemonsqueezy/wedges@1.4.0",
     "latest_release_at": "2024-08-23T17:14:33Z",
-    "npm_weekly_downloads": 417,
+    "npm_weekly_downloads": 157,
     "npm_package_size_kb": 97,
-    "fetched_at": "2026-09-10T10:22:27.861Z",
+    "fetched_at": "2026-09-11T10:21:05.761Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -25152,7 +22465,7 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:29.731Z",
+    "fetched_at": "2026-09-11T10:21:07.848Z",
     "commit_activity": null,
     "top_issues": null
   },
@@ -25163,9 +22476,9 @@
     "contributors_count": 23,
     "latest_release_tag": "@nice-digital/design-system@5.0.15",
     "latest_release_at": "2023-08-21T14:59:08Z",
-    "npm_weekly_downloads": 111,
+    "npm_weekly_downloads": 101,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:30.232Z",
+    "fetched_at": "2026-09-11T10:21:08.349Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -25200,7 +22513,7 @@
     "latest_release_at": "2021-07-08T14:38:54Z",
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:32.335Z",
+    "fetched_at": "2026-09-11T10:21:10.136Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -25240,20 +22553,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:34.315Z",
+    "fetched_at": "2026-09-11T10:21:11.725Z",
     "commit_activity": null,
     "top_issues": null
   },
   "workday-canvas": {
-    "stars": 359,
-    "open_issues": 161,
-    "last_commit_at": "2026-09-02T19:20:54Z",
+    "stars": 360,
+    "open_issues": 162,
+    "last_commit_at": "2026-09-10T20:02:34Z",
     "contributors_count": 134,
     "latest_release_tag": "v16.0.15",
     "latest_release_at": "2026-09-02T19:06:34Z",
-    "npm_weekly_downloads": 5328,
+    "npm_weekly_downloads": 2544,
     "npm_package_size_kb": 148,
-    "fetched_at": "2026-09-10T10:22:34.816Z",
+    "fetched_at": "2026-09-11T10:21:12.225Z",
     "commit_activity": null,
     "top_issues": [
       {
@@ -25290,20 +22603,20 @@
     "latest_release_at": null,
     "npm_weekly_downloads": null,
     "npm_package_size_kb": null,
-    "fetched_at": "2026-09-10T10:22:36.692Z",
+    "fetched_at": "2026-09-11T10:21:14.417Z",
     "commit_activity": null,
     "top_issues": null
   },
   "zendesk-garden": {
     "stars": 1110,
-    "open_issues": 20,
-    "last_commit_at": "2026-09-09T18:47:22Z",
+    "open_issues": 21,
+    "last_commit_at": "2026-09-11T05:06:19Z",
     "contributors_count": 51,
     "latest_release_tag": "v9.15.8",
     "latest_release_at": "2026-08-20T21:32:29Z",
-    "npm_weekly_downloads": 41096,
+    "npm_weekly_downloads": 26170,
     "npm_package_size_kb": 18,
-    "fetched_at": "2026-09-10T10:22:37.192Z",
+    "fetched_at": "2026-09-11T10:21:14.918Z",
     "commit_activity": null,
     "top_issues": [
       {
