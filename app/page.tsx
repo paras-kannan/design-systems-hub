@@ -1,6 +1,10 @@
 import { getCatalog } from "@/lib/catalog";
 import { Hero } from "@/components/Hero";
-import styles from "./page.module.css";
+import { InsideCodexSection } from "@/components/InsideCodexSection";
+import { InsideDesignSystemSection } from "@/components/InsideDesignSystemSection";
+import { FeaturedSystemsSection } from "@/components/FeaturedSystemsSection";
+
+const editorialFeaturedIds = ["github-primer", "adobe-spectrum", "shopify-polaris", "carbon"];
 
 export default function Home() {
   const featuredIds = [
@@ -32,10 +36,18 @@ export default function Home() {
       company,
       logo_path,
     }));
+  const editorialFeaturedSystems = editorialFeaturedIds
+    .map((id) => catalog.find((system) => system.id === id))
+    .filter((system) => system !== undefined);
 
   return (
-    <main className={styles.main}>
+    <main>
       <Hero systems={featuredSystems} />
+      <InsideCodexSection
+        systems={catalog}
+      />
+      <FeaturedSystemsSection systems={editorialFeaturedSystems} totalCount={catalog.length} />
+      <InsideDesignSystemSection />
     </main>
   );
 }

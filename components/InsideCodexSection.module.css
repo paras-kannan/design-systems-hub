@@ -1,0 +1,327 @@
+.inside {
+  width: min(calc(100% - 2 * var(--gutter)), var(--container));
+  margin: 0 auto;
+  padding: var(--space-7) 0 var(--space-8);
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--ds-text-subtlest);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.statFilters {
+  margin-top: var(--space-5);
+  display: flex;
+  gap: 16px;
+}
+
+.statCard {
+  min-width: 0;
+  flex: 1 0 0;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--foreground);
+}
+
+.statNumber {
+  color: var(--foreground);
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.64px;
+}
+
+.statLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--gray-muted);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: 0;
+}
+
+.statIcon {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
+  color: currentColor;
+}
+
+.field {
+  position: relative;
+  margin-top: var(--space-6);
+  padding: var(--space-7) var(--space-5);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(28px, 1fr));
+  gap: 18px 24px;
+  border-top: 1px solid color-mix(in srgb, var(--border) 62%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 62%, transparent);
+  background:
+    linear-gradient(color-mix(in srgb, var(--border) 24%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--border) 20%, transparent) 1px, transparent 1px);
+  background-size: 112px 92px;
+  overflow: visible;
+}
+
+.marker {
+  position: relative;
+  min-width: 20px;
+  height: 20px;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: 0;
+  background: transparent;
+  color: var(--foreground);
+  cursor: pointer;
+  justify-self: start;
+}
+
+.marker:nth-child(19n + 4),
+.marker:nth-child(23n + 9),
+.marker:nth-child(29n + 13) {
+  margin-left: 14px;
+}
+
+.diamond {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 auto;
+  border: 1px solid currentColor;
+  background: transparent;
+  opacity: 0;
+  transform: rotate(45deg) scale(.7);
+  transition:
+    background var(--motion-base) ease,
+    border-color var(--motion-base) ease,
+    opacity var(--motion-base) ease,
+    transform var(--motion-fast) ease;
+}
+
+.fieldEntered .diamond {
+  animation: markerWave 900ms var(--ease-out) both;
+  animation-delay: var(--wave);
+}
+
+.activeMarker,
+.marker:hover,
+.marker:focus-visible {
+  color: var(--atlas);
+}
+
+.activeMarker .diamond,
+.marker:hover .diamond,
+.marker:focus-visible .diamond {
+  background: var(--atlas);
+  border-color: var(--atlas);
+  opacity: 1;
+  transform: rotate(45deg) scale(1.15);
+}
+
+.marker:focus-visible {
+  outline: 2px solid var(--atlas);
+  outline-offset: 4px;
+}
+
+.markerLabel {
+  position: absolute;
+  z-index: 2;
+  left: 17px;
+  width: max-content;
+  max-width: 180px;
+  padding: 0 3px;
+  background: color-mix(in srgb, var(--background) 94%, transparent);
+  color: currentColor;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 18px;
+  letter-spacing: 0;
+  opacity: 1;
+  transform: translateY(0);
+  animation: labelReveal 260ms var(--ease-out) both;
+  pointer-events: none;
+  white-space: nowrap;
+}
+
+.namedMarker {
+  z-index: 1;
+}
+
+.activeMarker {
+  z-index: 3;
+}
+
+.fieldFooter {
+  padding-top: var(--space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.legend {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--gray-muted);
+  font-size: 13px;
+  line-height: 20px;
+}
+
+.legend span {
+  width: 9px;
+  height: 9px;
+  display: inline-block;
+  border: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.discover {
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: transparent;
+  color: var(--ds-text-subtle);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 22px;
+  cursor: pointer;
+}
+
+.discover::after {
+  content: "↗";
+  margin-left: 6px;
+}
+
+.discover:hover,
+.discover:focus-visible {
+  border-bottom-color: var(--atlas);
+  color: var(--atlas);
+}
+
+.discover:focus-visible {
+  outline: 2px solid var(--atlas);
+  outline-offset: 4px;
+}
+
+@keyframes markerWave {
+  0% {
+    opacity: 0;
+    transform: rotate(45deg) scale(.7);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(45deg) scale(1);
+  }
+}
+
+@keyframes labelReveal {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fieldEntered .diamond,
+  .markerLabel {
+    animation: none;
+  }
+
+  .diamond {
+    opacity: 1;
+    transform: rotate(45deg) scale(1);
+    transition: none;
+  }
+}
+
+@media (max-width: 980px) {
+  .statFilters {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .statCard:nth-child(5) {
+    grid-column: 1 / -1;
+  }
+
+  .field {
+    grid-template-columns: repeat(auto-fit, minmax(24px, 1fr));
+    gap: 16px 20px;
+    background-size: 92px 84px;
+  }
+
+  .markerLabel[data-label-rank="4"],
+  .markerLabel[data-label-rank="5"],
+  .markerLabel[data-label-rank="6"] {
+    display: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .inside {
+    padding: var(--space-6) 0;
+  }
+
+  .statFilters {
+    grid-template-columns: 1fr;
+  }
+
+  .statCard:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .field {
+    padding: var(--space-6) 0;
+    grid-template-columns: repeat(auto-fit, minmax(18px, 1fr));
+    gap: 13px 14px;
+    background-size: 72px 72px;
+  }
+
+  .marker {
+    min-width: 18px;
+    height: 18px;
+  }
+
+  .diamond {
+    width: 8px;
+    height: 8px;
+  }
+
+  .markerLabel {
+    left: 16px;
+    max-width: 130px;
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .markerLabel[data-label-rank="3"],
+  .markerLabel[data-label-rank="4"],
+  .markerLabel[data-label-rank="5"],
+  .markerLabel[data-label-rank="6"] {
+    display: none;
+  }
+
+  .fieldFooter {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
