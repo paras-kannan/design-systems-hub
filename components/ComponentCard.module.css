@@ -1,0 +1,85 @@
+.card {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--background);
+  transition:
+    transform var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) ease,
+    box-shadow var(--motion-fast) ease;
+}
+
+.link {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.specimen {
+  height: 220px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+  background: var(--ds-background-neutral);
+}
+
+.body {
+  min-height: 128px;
+  padding: 18px;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+
+.name {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.description {
+  margin: 0;
+  min-height: 3.15em;
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--gray-muted);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.aliases {
+  margin: 0;
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--gray-muted);
+  font-size: 0.76rem;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 0 18px 18px;
+  color: var(--gray-muted);
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card:hover {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--ds-brand) 45%, var(--border));
+    box-shadow: 0 14px 32px rgba(9, 30, 66, .1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card:hover {
+    border-color: color-mix(in srgb, var(--ds-brand) 45%, var(--border));
+  }
+}
