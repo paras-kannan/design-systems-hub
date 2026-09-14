@@ -28,7 +28,7 @@
   padding: 18px;
   display: grid;
   align-content: start;
-  gap: 8px;
+  gap: 6px;
 }
 
 .name {
@@ -37,6 +37,13 @@
   font-size: 1rem;
   font-weight: 700;
   line-height: 1.25;
+}
+
+.systemCount {
+  margin: 0;
+  color: var(--gray-muted);
+  font-size: 0.78rem;
+  line-height: 1.35;
 }
 
 .description {
@@ -49,25 +56,6 @@
   line-height: 1.55;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
-}
-
-.aliases {
-  margin: 0;
-  display: -webkit-box;
-  overflow: hidden;
-  color: var(--gray-muted);
-  font-size: 0.76rem;
-  line-height: 1.4;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 1;
-}
-
-.footer {
-  margin-top: auto;
-  padding: 0 18px 18px;
-  color: var(--gray-muted);
-  font-size: 0.75rem;
-  line-height: 1.35;
 }
 
 @media (prefers-reduced-motion: no-preference) {

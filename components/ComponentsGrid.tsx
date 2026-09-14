@@ -12,7 +12,7 @@ export function ComponentsGrid({ components }: { components: CatalogComponent[] 
     const q = query.trim().toLowerCase();
     if (!q) return components;
     return components.filter((component) =>
-      [component.name, ...(component.aliases ?? [])].some((label) => label.toLowerCase().includes(q)),
+      [component.name, ...(component.searchTerms ?? [])].some((label) => label.toLowerCase().includes(q)),
     );
   }, [components, query]);
 
