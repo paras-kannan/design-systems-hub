@@ -4,7 +4,8 @@ import { ComponentSpecimen } from "./ComponentSpecimen";
 import styles from "./ComponentCard.module.css";
 
 export function ComponentCard({ component }: { component: CatalogComponent }) {
-  const { name, slug, specimenType, description, systemCount, aliases } = component;
+  const { name, slug, specimenType, description, systemCount } = component;
+  const systemCountLabel = `${systemCount} design ${systemCount === 1 ? "system" : "systems"}`;
 
   return (
     <article className={styles.card}>
@@ -14,14 +15,9 @@ export function ComponentCard({ component }: { component: CatalogComponent }) {
         </div>
         <div className={styles.body}>
           <h3 className={styles.name}>{name}</h3>
+          <p className={styles.systemCount}>{systemCountLabel}</p>
           {description && <p className={styles.description}>{description}</p>}
-          {aliases && aliases.length > 0 && (
-            <p className={styles.aliases}>Also called {aliases.join(", ")}</p>
-          )}
         </div>
-        {systemCount !== undefined && (
-          <div className={styles.footer}>Found in {systemCount} systems</div>
-        )}
       </Link>
     </article>
   );
