@@ -48,3 +48,15 @@ next-env.d.ts
 graphify-out/
 skills-lock.json
 scripts/output/capture-review/
+capture-covers.js
+output/
+sources.json
+scripts/component-capture/generic/
+scripts/component-capture/import-from-playwrigh.json
+scripts/output/blank-captures/
+scripts/output/button-implementations*.json
+scripts/output/button-pipeline/
+scripts/output/component-cover-decisions.json
+scripts/output/component-crawl-failures.json
+scripts/output/cover-region-review/
+scripts/output/generic-surface-test/
