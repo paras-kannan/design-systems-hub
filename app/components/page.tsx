@@ -15,11 +15,8 @@ export default function ComponentsPage() {
       <SiteHeader />
       <main className={styles.main}>
         <header className={styles.intro}>
-          <p className={styles.eyebrow}>Components</p>
-          <h1>Explore components across design systems.</h1>
-          <p className={styles.lede}>
-            Browse common UI components and discover how they&apos;re designed across leading design systems.
-          </p>
+          <h1>Components</h1>
+          <p>Browse common UI components and discover how they&apos;re designed across leading design systems.</p>
         </header>
         <ComponentsGrid components={getComponentsCatalog()} />
       </main>

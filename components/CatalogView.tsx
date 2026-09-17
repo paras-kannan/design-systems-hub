@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from "react";
-import { LayoutGrid, List, Search } from "lucide-react";
+import { Search } from "lucide-react";
 import type { DesignSystem } from "@/lib/types";
 import { SystemCard } from "./SystemCard";
 import { FilterBar, type Filters } from "./FilterBar";
@@ -144,20 +144,10 @@ export function CatalogView({
 
   return (
     <section id="catalog" className={styles.catalog}>
-      <div className={styles.heading}>
-        <div>
-          <p className={styles.eyebrow}>Explore design systems</p>
-          <h2>Systems worth studying</h2>
-        </div>
-        <div className={styles.headingActions}><span>{filtered.length} systems</span><div className={styles.viewToggle} aria-label="Catalog view">
-          <button type="button" aria-label="Grid view" aria-pressed={view === "grid"} onClick={() => setView("grid")}><LayoutGrid size={16} /></button>
-          <button type="button" aria-label="List view" aria-pressed={view === "list"} onClick={() => setView("list")}><List size={16} /></button>
-        </div></div>
-      </div>
       <div ref={stickySentinelRef} className={styles.stickySentinel} aria-hidden="true" />
       <div className={styles.stickyControls} data-stuck={isControlsStuck}>
         <CatalogSearch systems={systems} query={filters.query} onChange={(query) => setFilters({ ...filters, query })} />
-        <FilterBar systems={systems} filters={filters} onChange={setFilters} />
+        <FilterBar systems={systems} filters={filters} onChange={setFilters} view={view} onViewChange={setView} />
       </div>
       <div className={styles.results}>
         {filtered.length === 0 ? (

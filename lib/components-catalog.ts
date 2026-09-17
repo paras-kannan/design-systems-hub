@@ -1,3 +1,5 @@
+import { getVerifiedSystemCount } from "./component-relationships";
+
 export type ComponentCategory =
   | "Forms"
   | "Media"
@@ -90,7 +92,7 @@ function component(
 export const componentsCatalog: CatalogComponent[] = [
   component("Forms", "Button", "button", "button", 146, "Triggers an action, submits a form, or confirms a choice."),
   component("Forms", "Checkbox", "checkbox", "checkbox", 132, "Lets people select one or more independent options."),
-  component("Forms", "Text field", "text-field", "text-input", 130, "Accepts a short line of typed text."),
+  component("Forms", "Text field", "text-field", "text-input", 130, "Accepts a short line of typed text.", ["text input", "input"]),
   component("Forms", "Radio", "radio", "radio", 124, "Lets people choose one option from a set of mutually exclusive choices."),
   component("Forms", "Select", "select", "select", 120, "Lets people choose one option from a list."),
   component("Forms", "Search", "search", "search", 116, "Finds content by keyword or query."),
@@ -116,7 +118,7 @@ export const componentsCatalog: CatalogComponent[] = [
   component("Labels", "Tag", "tag", "tag", 92, "Labels objects for recognition, filtering, or navigation.", ["tag group"], ["Badge"]),
 
   component("Layout", "Card", "card", "card", 118, "Groups related content and actions in one surface."),
-  component("Layout", "Accordion", "accordion", "accordion", 89, "Lets people expand and collapse sections of related content."),
+  component("Layout", "Accordion", "accordion", "accordion", 89, "Lets people expand and collapse sections of related content.", ["disclosure", "collapsible"]),
   component("Layout", "Divider", "divider", "divider", 84, "Separates related sections or choices."),
   component("Layout", "Page header", "page-header", "page-header", 66, "Introduces a page with title, context, and actions."),
   component("Layout", "Panel", "panel", "panel", 57, "Presents supporting content beside or within a main view.", [], ["Page"]),
@@ -155,5 +157,8 @@ export const componentsCatalog: CatalogComponent[] = [
 ];
 
 export function getComponentsCatalog(): CatalogComponent[] {
-  return componentsCatalog;
+  return componentsCatalog.map((component) => ({
+    ...component,
+    systemCount: getVerifiedSystemCount(component.slug),
+  }));
 }

@@ -1,4 +1,4 @@
-import { Check, ChevronDown, Search } from "lucide-react";
+import { Check, ChevronDown, LayoutGrid, List, Search } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/Button";
 import type { DesignSystem } from "@/lib/types";
@@ -68,7 +68,10 @@ function FilterMenu({ label, group, options, systems, filters, onChange }: {
   );
 }
 
-export function FilterBar({ systems, filters, onChange }: { systems: DesignSystem[]; filters: CatalogFilters; onChange: (filters: CatalogFilters) => void }) {
+export function FilterBar({ systems, filters, onChange, view, onViewChange }: {
+  systems: DesignSystem[]; filters: CatalogFilters; onChange: (filters: CatalogFilters) => void;
+  view?: "grid" | "list"; onViewChange?: (view: "grid" | "list") => void;
+}) {
   const toolbarRef = useRef<HTMLDivElement>(null);
   const technology = Array.from(new Set(systems.flatMap((system) => system.frameworks))).sort().map((value) => [value, value] as const);
   const activeCount = filters.resources.length + filters.technology.length + filters.guidance.length + filters.bestFor.length;
@@ -112,6 +115,12 @@ export function FilterBar({ systems, filters, onChange }: { systems: DesignSyste
           ))}
         </fieldset>
       </details>
+      {view && onViewChange && (
+        <div className={styles.viewToggle} aria-label="Catalog view">
+          <button type="button" aria-label="Grid view" aria-pressed={view === "grid"} onClick={() => onViewChange("grid")}><LayoutGrid size={16} /></button>
+          <button type="button" aria-label="List view" aria-pressed={view === "list"} onClick={() => onViewChange("list")}><List size={16} /></button>
+        </div>
+      )}
     </div>
   );
 }

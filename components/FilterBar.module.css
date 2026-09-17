@@ -21,6 +21,10 @@
 .checkbox { width: 20px; height: 20px; display: grid; place-items: center; flex: 0 0 auto; border: 1px solid var(--border-hover); border-radius: 5px; color: var(--atlas); }
 .option:has(input:checked) .checkbox { border-color: var(--atlas); background: color-mix(in srgb, var(--atlas) 10%, var(--background)); }
 .noResults { min-height: 260px; display: grid; place-content: center; justify-items: center; gap: .5rem; color: var(--gray-muted); font-size: .86rem; }
+.viewToggle { padding: 3px; display: flex; border: 1px solid var(--border); border-radius: var(--radius); }
+.viewToggle button { width: 32px; height: 30px; display: grid; place-items: center; border: 0; border-radius: calc(var(--radius) - 4px); background: transparent; color: var(--gray-muted); cursor: pointer; }
+.viewToggle button[aria-pressed="true"] { background: var(--surface); color: var(--atlas); }
+
 .sort { width: 220px; flex: 0 0 220px; margin-left: auto; }
 .sort summary { width: 100%; border-color: var(--border); white-space: nowrap; }
 .sort summary > svg { margin-left: auto; }
