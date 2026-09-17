@@ -9,7 +9,9 @@
     "lint": "eslint",
     "check:filters": "tsx scripts/check-catalog-filters.ts",
     "import-awesome": "tsx scripts/import-awesome-design-systems.ts",
-    "fetch-live-data": "tsx scripts/fetch-live-data.ts"
+    "fetch-live-data": "tsx scripts/fetch-live-data.ts",
+    "build-component-urls": "tsx scripts/build-component-urls.ts",
+    "screenshot-button-test": "tsx scripts/screenshot-button-test.ts"
   },
   "dependencies": {
     "@adobe/react-spectrum": "^3.47.5",
@@ -20,6 +22,7 @@
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "react-markdown": "^10.1.0",
+    "sharp": "^0.35.4",
     "simple-icons": "^16.27.0"
   },
   "devDependencies": {
@@ -28,6 +31,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.9",
+    "playwright": "^1.63.0",
     "tsx": "^4.22.4",
     "typescript": "^5"
   }

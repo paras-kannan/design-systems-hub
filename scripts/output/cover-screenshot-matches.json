@@ -1,0 +1,317 @@
+{
+  "matches": [
+    {
+      "file": "Alibaba Ant Design Button.webp",
+      "systemId": "alibaba-ant-design",
+      "systemName": "Alibaba Ant Design",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Astro UXDS Button.webp",
+      "systemId": "astro-uxds",
+      "systemName": "Astro UXDS",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Bold-design-system-button.png",
+      "systemId": "bold-bridge-design-system",
+      "systemName": "Bold (Bridge Design System)",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Boundless Button.webp",
+      "systemId": "enigma-boundless",
+      "systemName": "Boundless",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Braid-design-system-button.png",
+      "systemId": "braid-design-system",
+      "systemName": "Braid Design System",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Cedar-design-system-button.png",
+      "systemId": "cedar",
+      "systemName": "Cedar",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Cedar-design-system-toggle-button.png",
+      "systemId": "cedar",
+      "systemName": "Cedar",
+      "matchedComponentName": "Toggle button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "Cloudscape Button.webp",
+      "systemId": "aws-cloudscape-design-system",
+      "systemName": "Cloudscape",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Duet Button.webp",
+      "systemId": "duet",
+      "systemName": "Duet",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Garden-design-system-button.png",
+      "systemId": "zendesk-garden",
+      "systemName": "Garden",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Garden-design-system-split-button.png",
+      "systemId": "zendesk-garden",
+      "systemName": "Garden",
+      "matchedComponentName": "Split button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "Garden-design-system-toggle-button.png",
+      "systemId": "zendesk-garden",
+      "systemName": "Garden",
+      "matchedComponentName": "Toggle button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "Geist Button.webp",
+      "systemId": "vercel",
+      "systemName": "Geist",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Geist Copy Button.webp",
+      "systemId": "vercel",
+      "systemName": "Geist",
+      "matchedComponentName": "Copy button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "Geist Load More Button.webp",
+      "systemId": "vercel",
+      "systemName": "Geist",
+      "matchedComponentName": "Load more button",
+      "canonicalComponentId": "button",
+      "score": 3
+    },
+    {
+      "file": "Geist Split Button.webp",
+      "systemId": "vercel",
+      "systemName": "Geist",
+      "matchedComponentName": "Split button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "Geist Text With Copy Button.webp",
+      "systemId": "vercel",
+      "systemName": "Geist",
+      "matchedComponentName": "Text with copy button",
+      "canonicalComponentId": "button",
+      "score": 4
+    },
+    {
+      "file": "KoliBri Button.webp",
+      "systemId": "kolibri",
+      "systemName": "KoliBri",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Kontur Button.webp",
+      "systemId": "kontur",
+      "systemName": "Kontur",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "New York State Design System Button.webp",
+      "systemId": "new-york-state-design-system",
+      "systemName": "New York State Design System",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Nordhealth Button.webp",
+      "systemId": "nordhealth",
+      "systemName": "Nordhealth",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Pajamas Button.webp",
+      "systemId": "gitlab-design-system-pajamas",
+      "systemName": "Pajamas",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Reshaped Button.webp",
+      "systemId": "reshaped",
+      "systemName": "Reshaped",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Scottish Government Design System Button.webp",
+      "systemId": "scottish-government-design-system",
+      "systemName": "Scottish Government Design System",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "U.S. CMS.gov Design System Button.webp",
+      "systemId": "u-s-cms-gov-design-system",
+      "systemName": "U.S. CMS.gov Design System",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "U.S. Web Design Standards Button.webp",
+      "systemId": "u-s-web-design-standards",
+      "systemName": "U.S. Web Design Standards",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "Wedges Button.webp",
+      "systemId": "lemon-squeezy-wedges",
+      "systemName": "Wedges",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "amplify-design-system-button.png",
+      "systemId": "amplify-ui",
+      "systemName": "Amplify UI",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "ant-design-system-floating-button.png",
+      "systemId": "alibaba-ant-design",
+      "systemName": "Alibaba Ant Design",
+      "matchedComponentName": "Float button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "astrouxds-design-system-push-button.png",
+      "systemId": "astro-uxds",
+      "systemName": "Astro UXDS",
+      "matchedComponentName": "Push button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "astrouxds-design-system-segment-button.png",
+      "systemId": "astro-uxds",
+      "systemName": "Astro UXDS",
+      "matchedComponentName": "Segmented button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "atlas-design-system-button.png",
+      "systemId": "adjust-atlas",
+      "systemName": "Atlas",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "cloudscape-design-system-toggle-button.png",
+      "systemId": "aws-cloudscape-design-system",
+      "systemName": "Cloudscape",
+      "matchedComponentName": "Toggle button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "dell-design-system-button.png",
+      "systemId": "dell-design-system",
+      "systemName": "DDS",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "duet-design-system-action-button.png",
+      "systemId": "duet",
+      "systemName": "Duet",
+      "matchedComponentName": "Action button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "forma36-design-system-button.png",
+      "systemId": "contentful-forma-36",
+      "systemName": "Forma 36",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    },
+    {
+      "file": "forma36-design-system-copy-button.png",
+      "systemId": "contentful-forma-36",
+      "systemName": "Forma 36",
+      "matchedComponentName": "Copy button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "forma36-design-system-toggle-button.png",
+      "systemId": "contentful-forma-36",
+      "systemName": "Forma 36",
+      "matchedComponentName": "Toggle button",
+      "canonicalComponentId": "button",
+      "score": 2
+    },
+    {
+      "file": "iX Button.webp",
+      "systemId": "siemens-ix",
+      "systemName": "iX",
+      "matchedComponentName": "Button",
+      "canonicalComponentId": "button",
+      "score": 1
+    }
+  ],
+  "unmatched": []
+}

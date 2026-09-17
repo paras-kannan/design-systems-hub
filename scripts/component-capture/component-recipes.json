@@ -1,0 +1,43 @@
+{
+  "alibaba-ant-design:button": {
+    "url": "https://ant.design/components/button/",
+    "frameSelector": null,
+    "scopeSelector": "#button-demo-basic",
+    "locatorType": "role",
+    "role": "button",
+    "expectedText": "Primary Button",
+    "exact": true
+  },
+  "alibaba-ant-design:float-button": {
+    "url": "https://ant.design/components/float-button/",
+    "frameSelector": "#float-button-demo-basic iframe[title=\"demo\"]",
+    "locatorType": "role",
+    "role": "button",
+    "expectedText": "file-text",
+    "exact": true
+  },
+  "amplify-ui:button": {
+    "url": "https://ui.docs.amplify.aws/react/components/button?tab=",
+    "frameSelector": null,
+    "locatorType": "role",
+    "role": "button",
+    "expectedText": "Click me!",
+    "exact": true
+  },
+  "astro-uxds:button": {
+    "url": "https://www.astrouxds.com/components/button/",
+    "frameSelector": "main iframe",
+    "locatorType": "role",
+    "role": "button",
+    "expectedText": "Button",
+    "exact": true
+  },
+  "dell-design-system:button": {
+    "url": "https://www.delldesignsystem.com/components/button?tab=Angular",
+    "frameSelector": "iframe[title=\"Developer documentation for angular components-button--docs\"]",
+    "locatorType": "role",
+    "role": "button",
+    "expectedText": "Button",
+    "exact": true
+  }
+}

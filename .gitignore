@@ -47,3 +47,4 @@ next-env.d.ts
 .tokensave/
 graphify-out/
 skills-lock.json
+scripts/output/capture-review/
