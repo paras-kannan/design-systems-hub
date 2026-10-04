@@ -18,7 +18,7 @@ const MAX_CONTENT_WIDTH = COVER_WIDTH - CROP_PADDING * 2;
 const MAX_CONTENT_HEIGHT = COVER_HEIGHT - CROP_PADDING * 2;
 const MAX_UPSCALE = 1; // preserve the source component's captured pixel size
 
-export async function waitForStableRender(page: import("playwright").Page, handle?: import("playwright").ElementHandle) {
+export async function waitForStableRender(page: import("playwright").Page, handle?: import("playwright").ElementHandle<Element>) {
   // If the candidate lives inside an iframe (e.g. a Storybook demo embed),
   // waiting for the OUTER page's fonts/animation-frames tells us nothing
   // about whether that iframe's own content has actually painted yet - the
@@ -51,7 +51,7 @@ export async function waitForStableRender(page: import("playwright").Page, handl
   }
 }
 
-export async function waitForStableLayout(handle: import("playwright").ElementHandle) {
+export async function waitForStableLayout(handle: import("playwright").ElementHandle<Element>) {
   await handle.evaluate(async (el) => {
     const rect = () => {
       const box = (el as Element).getBoundingClientRect();
@@ -72,7 +72,7 @@ export async function captureElementImage({
   page,
   absPath,
 }: {
-  handle: import("playwright").ElementHandle;
+  handle: import("playwright").ElementHandle<Element>;
   page: import("playwright").Page;
   absPath: string;
 }): Promise<{

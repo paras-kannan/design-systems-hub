@@ -4,7 +4,7 @@ export type Confidence = "high" | "medium" | "low";
 export type ReviewStatus = "auto-approved" | "ai-approved" | "needs-review" | "rejected";
 
 export type DemoRegion = {
-  handle: ElementHandle;
+  handle: ElementHandle<Element>;
   selector: string;
   type: string;
   index: number;
@@ -34,7 +34,7 @@ export type CandidateSummary = {
 };
 
 export type Candidate = {
-  handle: ElementHandle;
+  handle: ElementHandle<Element>;
   selector: string;
   text: string;
   ariaLabel: string;
@@ -80,7 +80,7 @@ export type SelectionDiagnostics = {
 };
 
 export type ButtonSelection = SelectionDiagnostics & {
-  handle: ElementHandle | null;
+  handle: ElementHandle<Element> | null;
   selectorUsed: string | null;
   allCandidates: Candidate[];
 };

@@ -43,7 +43,7 @@ function recipeFor(systemId: string, componentName: string): ComponentRecipe | u
 async function resolveRecipeHandle(
   page: Page,
   recipe: ComponentRecipe,
-): Promise<{ handle: ElementHandle; selector: string; text: string; tagName: string } | null> {
+): Promise<{ handle: ElementHandle<Element>; selector: string; text: string; tagName: string } | null> {
   const frameRoot = recipe.frameSelector
     ? page.locator(recipe.frameSelector).contentFrame()
     : page;
