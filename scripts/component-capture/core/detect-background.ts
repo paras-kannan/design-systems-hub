@@ -1,6 +1,6 @@
 export const FALLBACK_PREVIEW_BACKGROUND = "#f1f2f4";
 
-export async function detectSourceBackground(handle: import("playwright").ElementHandle): Promise<{ sourceBackground: string; backgroundDetection: "detected" | "fallback" }> {
+export async function detectSourceBackground(handle: import("playwright").ElementHandle<Element>): Promise<{ sourceBackground: string; backgroundDetection: "detected" | "fallback" }> {
   const sourceBackground = await handle.evaluate((el) => {
     try {
       const seen = new Set<Element>();
@@ -8,9 +8,9 @@ export async function detectSourceBackground(handle: import("playwright").Elemen
 
       // Follow the composed tree so slotted demos inherit their painted Shadow DOM background.
       while (node) {
-        let parent = node.assignedSlot ?? node.parentElement;
+        let parent: Element | null = node.assignedSlot ?? node.parentElement;
         if (!parent) {
-          const root = node.getRootNode();
+          const root: Node = node.getRootNode();
           parent = root instanceof ShadowRoot ? root.host : null;
         }
         if (!parent || seen.has(parent)) break;

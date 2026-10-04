@@ -1,7 +1,7 @@
 import { DEFAULT_BUTTON_CANDIDATE_SELECTORS, NAV_ANCESTORS, RESOURCE_OR_PROMO_TEXT, WEAK_CONTAINER_HINTS, type Candidate, type CandidateBase, type CaptureAdapter, type DemoRegion, withTimeout } from "./types";
 import { scoreCandidate } from "./score-candidates";
 
-async function readCandidateMetadata(handle: import("playwright").ElementHandle) {
+async function readCandidateMetadata(handle: import("playwright").ElementHandle<Element>) {
   return handle.evaluate((el) => {
     const htmlEl = el as HTMLElement;
     const label = htmlEl.getAttribute("aria-label") ?? "";
@@ -82,7 +82,7 @@ function contextForCandidate(candidate: Omit<CandidateBase, "eligible" | "target
 // right place to look), and (b) the container's own text also carries a
 // resource/promo signal ("Download", "View source", "Design kit", ...).
 async function isInsideChrome(
-  handle: import("playwright").ElementHandle,
+  handle: import("playwright").ElementHandle<Element>,
   insideDemoRegion: boolean,
   adapter?: CaptureAdapter,
 ): Promise<{ insideChrome: boolean; chromeEvidence: string[] }> {
