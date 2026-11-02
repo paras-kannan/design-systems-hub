@@ -57,6 +57,10 @@ export default async function ComponentDetailPage({
           <h2 id="names-title">How systems name this</h2>
           {names.length === 0 ? (
             <p className={styles.empty}>No verified name data found yet for this component.</p>
+          ) : names.length === 1 ? (
+            <p className={styles.singleName}>
+              Every verified system calls this <strong>{names[0].name}</strong>.
+            </p>
           ) : (
             <ul className={styles.nameList}>
               {names.map((entry) => (

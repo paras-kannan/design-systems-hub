@@ -1,19 +1,27 @@
-.filters { display: flex; flex-wrap: wrap; gap: var(--space-5); margin-bottom: var(--space-5); }
-.filterGroup { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
-.filterLabel { color: var(--gray-muted); font-size: .74rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; margin-right: 2px; }
+.stickySentinel { height: 1px; }
 
-.pill {
-  padding: 4px 10px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--background);
-  color: var(--gray-muted);
-  font-size: .78rem;
-  cursor: pointer;
-  transition: border-color var(--motion-fast) ease, color var(--motion-fast) ease, background var(--motion-fast) ease;
+.controls {
+  margin: -1px calc(var(--space-3) * -1) var(--space-5);
+  padding: var(--space-3);
+  position: sticky;
+  top: var(--space-2);
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: transparent;
+  transition: background var(--motion-fast) ease, border-color var(--motion-fast) ease, box-shadow var(--motion-fast) ease;
 }
-.pill:hover { border-color: var(--border-hover); color: var(--foreground); }
-.pill[data-active="true"] { border-color: var(--atlas); color: var(--atlas); background: color-mix(in srgb, var(--atlas) 10%, var(--background)); }
+
+.controls[data-stuck="true"] {
+  border-color: var(--border);
+  background: color-mix(in srgb, var(--background) 97%, transparent);
+  box-shadow: 0 8px 24px rgba(9, 30, 66, .08);
+  backdrop-filter: blur(14px);
+}
 
 .empty { color: var(--gray-muted); font-size: .9rem; }
 
