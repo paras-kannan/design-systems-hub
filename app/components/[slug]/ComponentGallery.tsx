@@ -1,63 +1,89 @@
 "use client";
 
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Check, ChevronDown } from "lucide-react";
 import Image from "next/image";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import type { Implementation } from "@/lib/component-relationships";
+import { Button } from "@/components/Button";
 import styles from "./ComponentGallery.module.css";
+import filterStyles from "@/components/FilterBar.module.css";
 
 function uniqueSorted(values: string[]): string[] {
   return Array.from(new Set(values)).sort((a, b) => a.localeCompare(b));
+}
+
+function PillFilter({ label, options, selected, onChange }: {
+  label: string; options: string[]; selected: string[]; onChange: (values: string[]) => void;
+}) {
+  return (
+    <details name="gallery-filter" className={filterStyles.filter}>
+      <summary>
+        {label}
+        {selected.length > 0 && <span className={filterStyles.count}>{selected.length}</span>}
+        <ChevronDown size={15} aria-hidden="true" />
+      </summary>
+      <fieldset className={filterStyles.menu}>
+        <legend className={filterStyles.srOnly}>{label}</legend>
+        {options.map((option) => {
+          const checked = selected.includes(option);
+          return (
+            <label key={option} className={filterStyles.option}>
+              <input
+                className={filterStyles.srOnly}
+                type="checkbox"
+                name={label}
+                value={option}
+                checked={checked}
+                onChange={() => onChange(checked ? selected.filter((item) => item !== option) : [...selected, option])}
+              />
+              <i className={filterStyles.checkbox}>{checked && <Check size={13} aria-hidden="true" />}</i>
+              <span>{option}</span>
+            </label>
+          );
+        })}
+      </fieldset>
+    </details>
+  );
 }
 
 export function ComponentGallery({ implementations }: { implementations: Implementation[] }) {
   const techOptions = useMemo(() => uniqueSorted(implementations.flatMap((item) => item.tech)), [implementations]);
   const featureOptions = useMemo(() => uniqueSorted(implementations.flatMap((item) => item.features)), [implementations]);
 
-  const [activeTech, setActiveTech] = useState<string | null>(null);
-  const [activeFeature, setActiveFeature] = useState<string | null>(null);
+  const [activeTech, setActiveTech] = useState<string[]>([]);
+  const [activeFeatures, setActiveFeatures] = useState<string[]>([]);
+  const stickySentinelRef = useRef<HTMLDivElement>(null);
+  const [isControlsStuck, setIsControlsStuck] = useState(false);
+
+  useEffect(() => {
+    const sentinel = stickySentinelRef.current;
+    if (!sentinel) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      setIsControlsStuck(!entry.isIntersecting && entry.boundingClientRect.top < 8);
+    }, { rootMargin: "-8px 0px 0px" });
+    observer.observe(sentinel);
+    return () => observer.disconnect();
+  }, []);
 
   const filtered = implementations.filter(
     (item) =>
-      (!activeTech || item.tech.includes(activeTech)) &&
-      (!activeFeature || item.features.includes(activeFeature)),
+      (activeTech.length === 0 || activeTech.some((tech) => item.tech.includes(tech))) &&
+      (activeFeatures.length === 0 || activeFeatures.some((feature) => item.features.includes(feature))),
   );
+
+  const activeCount = activeTech.length + activeFeatures.length;
 
   return (
     <div>
+      <div ref={stickySentinelRef} className={styles.stickySentinel} aria-hidden="true" />
       {(techOptions.length > 0 || featureOptions.length > 0) && (
-        <div className={styles.filters}>
-          {techOptions.length > 0 && (
-            <div className={styles.filterGroup}>
-              <span className={styles.filterLabel}>Tech</span>
-              {techOptions.map((tech) => (
-                <button
-                  key={tech}
-                  type="button"
-                  className={styles.pill}
-                  data-active={activeTech === tech}
-                  onClick={() => setActiveTech(activeTech === tech ? null : tech)}
-                >
-                  {tech}
-                </button>
-              ))}
-            </div>
-          )}
-          {featureOptions.length > 0 && (
-            <div className={styles.filterGroup}>
-              <span className={styles.filterLabel}>Resources</span>
-              {featureOptions.map((feature) => (
-                <button
-                  key={feature}
-                  type="button"
-                  className={styles.pill}
-                  data-active={activeFeature === feature}
-                  onClick={() => setActiveFeature(activeFeature === feature ? null : feature)}
-                >
-                  {feature}
-                </button>
-              ))}
-            </div>
+        <div className={styles.controls} data-stuck={isControlsStuck}>
+          {techOptions.length > 0 && <PillFilter label="Tech" options={techOptions} selected={activeTech} onChange={setActiveTech} />}
+          {featureOptions.length > 0 && <PillFilter label="Resources" options={featureOptions} selected={activeFeatures} onChange={setActiveFeatures} />}
+          {activeCount > 0 && (
+            <Button hierarchy="tertiaryGray" onClick={() => { setActiveTech([]); setActiveFeatures([]); }}>
+              Clear filters
+            </Button>
           )}
         </div>
       )}
