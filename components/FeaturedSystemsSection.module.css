@@ -51,7 +51,7 @@
 
 .viewAll:hover,
 .viewAll:focus-visible {
-  color: var(--atlas);
+  color: var(--atlas-ink, var(--atlas));
 }
 
 .viewAll:hover svg,
@@ -63,42 +63,43 @@
   margin: var(--space-4) 0 0;
   padding: 0;
   list-style: none;
-  border-top: 1px solid color-mix(in srgb, var(--border) 62%, var(--background));
-}
-
-.row {
-  border-bottom: 1px solid color-mix(in srgb, var(--border) 62%, var(--background));
+  display: grid;
+  gap: var(--space-3);
 }
 
 .rowLink {
   min-height: 104px;
   display: grid;
-  grid-template-columns: 28px 32px minmax(0, 1fr) auto 20px;
+  grid-template-columns: 28px 44px minmax(0, 1fr) auto 34px;
   grid-template-areas:
     "index logo identity arrow arrow"
     ". logo identity resources resources";
   column-gap: var(--space-4);
   row-gap: var(--space-2);
   align-items: start;
-  padding: 18px 10px 16px;
+  padding: 18px 16px 16px;
+  border: 1px solid var(--edge, var(--border));
+  border-radius: var(--radius);
+  background: var(--card, transparent);
   color: var(--foreground);
-  transition: background var(--motion-fast) ease;
+  transition: transform var(--motion-base) var(--ease-out), box-shadow var(--motion-base) ease, border-color var(--motion-base) ease;
 }
 
 .rowLink:hover,
 .rowLink:focus-visible {
-  background: color-mix(in srgb, var(--ds-background-neutral) 40%, var(--background));
+  border-color: var(--edge-hover, var(--border-hover));
+  box-shadow: 0 16px 30px -18px color-mix(in srgb, var(--foreground) 45%, transparent);
 }
 
 .rowLink:hover .rowArrow,
 .rowLink:focus-visible .rowArrow {
-  color: var(--atlas);
+  color: var(--atlas-ink, var(--atlas));
   transform: translate(2px, -2px);
 }
 
 .index {
   grid-area: index;
-  color: var(--foreground);
+  color: var(--gray-muted);
   font-size: 18px;
   font-weight: 500;
   line-height: 28px;
@@ -114,13 +115,18 @@
 
 .logo {
   grid-area: logo;
-  width: 32px;
-  height: 32px;
-  border-radius: 6px;
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+  border: 1px solid var(--edge, var(--border));
+  border-radius: 12px;
+  background: var(--gray-subtle);
   object-fit: contain;
   align-self: start;
-  margin-top: 4px;
+  transition: background var(--motion-base) ease;
 }
+
+.rowLink:hover .logo { background: var(--card, #fff); }
 
 .logoFallback {
   background: var(--ds-background-neutral);
@@ -150,7 +156,7 @@
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: var(--space-5);
+  gap: var(--space-2);
   color: var(--gray-muted);
   font-size: 14px;
   font-weight: 400;
@@ -161,7 +167,12 @@
 .resource {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--gray-subtle);
+  color: var(--foreground);
+  font-size: 13px;
 }
 
 .resource svg {
@@ -207,4 +218,28 @@
     gap: var(--space-3);
     white-space: normal;
   }
+}
+
+/* Floating card: lifts on hover when motion is allowed. */
+@media (prefers-reduced-motion: no-preference) {
+  .rowLink:hover { transform: translateY(-4px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .list { animation: fadeInUp 420ms 200ms var(--ease-out) both; }
+}
+
+.rowArrow {
+  box-sizing: content-box;
+  padding: 7px;
+  border: 1px solid var(--edge, var(--border));
+  border-radius: 50%;
+  justify-self: end;
+}
+
+.rowLink:hover .rowArrow,
+.rowLink:focus-visible .rowArrow {
+  border-color: var(--foreground);
+  background: var(--foreground);
+  color: var(--card, #fff);
 }

@@ -41,7 +41,7 @@ export default function Home() {
     .filter((system) => system !== undefined);
 
   return (
-    <main>
+    <main className="paper">
       <Hero systems={featuredSystems} />
       <InsideCodexSection
         systems={catalog}

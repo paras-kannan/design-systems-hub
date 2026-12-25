@@ -23,7 +23,6 @@ export default async function ComponentDetailPage({
 
   const names = getNameDistribution(slug);
   const implementations = getImplementations(slug);
-  const topCount = names[0]?.systems ?? 0;
   const systemCountLabel = `${component.systemCount} verified design ${component.systemCount === 1 ? "system" : "systems"}`;
   const implementationsHeading =
     implementations.length === 0
@@ -40,7 +39,7 @@ export default async function ComponentDetailPage({
           </ButtonLink>
         </div>
       </nav>
-      <main className={styles.main}>
+      <main className={`paper ${styles.main}`}>
         <header className={styles.hero}>
           <div className={styles.specimen}>
             <ComponentSpecimen type={component.specimenType} />
@@ -57,24 +56,19 @@ export default async function ComponentDetailPage({
           <h2 id="names-title">How systems name this</h2>
           {names.length === 0 ? (
             <p className={styles.empty}>No verified name data found yet for this component.</p>
-          ) : names.length === 1 ? (
-            <p className={styles.singleName}>
-              Every verified system calls this <strong>{names[0].name}</strong>.
-            </p>
           ) : (
-            <ul className={styles.nameList}>
-              {names.map((entry) => (
-                <li key={entry.name}>
-                  <div className={styles.nameRow}>
-                    <span className={styles.nameLabel}>{entry.name}</span>
-                    <span className={styles.nameCount}>{entry.systems}</span>
-                  </div>
-                  <div className={styles.barTrack}>
-                    <div className={styles.barFill} style={{ width: `${(entry.systems / topCount) * 100}%` }} />
-                  </div>
-                </li>
-              ))}
-            </ul>
+            <>
+              <p className={styles.tip}>
+                {names.length === 1
+                  ? "Every verified system uses the same name. Search docs with it."
+                  : "Systems use different names for this. Try each one when searching docs or Figma libraries."}
+              </p>
+              <ul className={styles.nameList}>
+                {names.map((entry) => (
+                  <li key={entry.name} className={styles.nameBadge}>{entry.name}</li>
+                ))}
+              </ul>
+            </>
           )}
         </section>
 

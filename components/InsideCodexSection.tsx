@@ -1,4 +1,4 @@
-import { Package } from "lucide-react";
+import { ResourceIcon, type Resource } from "./ResourceIcon";
 import styles from "./InsideCodexSection.module.css";
 
 export type CodexFieldSystem = {
@@ -17,6 +17,8 @@ type InsideCodexSectionProps = {
 };
 
 type StatFilterId = "all" | "react" | "figma" | "tokens" | "github";
+
+const statIcons: Record<StatFilterId, Resource> = { all: "All", react: "React", figma: "Figma", tokens: "Tokens", github: "GitHub" };
 
 type StatFilter = {
   id: StatFilterId;
@@ -72,11 +74,9 @@ export function InsideCodexSection({ systems }: InsideCodexSectionProps) {
       <div className={styles.statFilters} aria-label="Codex coverage">
         {statFilters.map((filter) => (
           <div className={styles.statCard} aria-label={filter.ariaLabel} key={filter.id}>
+            <span className={styles.statIcon}><ResourceIcon resource={statIcons[filter.id]} size={18} /></span>
             <span className={`${styles.statNumber} type-research-stat`}>{filter.count}</span>
-            <span className={styles.statLabel}>
-              <Package className={styles.statIcon} size={16} strokeWidth={1.8} aria-hidden="true" />
-              {filter.label}
-            </span>
+            <span className={styles.statLabel}>{filter.label}</span>
           </div>
         ))}
       </div>

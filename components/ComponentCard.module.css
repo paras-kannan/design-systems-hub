@@ -3,7 +3,7 @@
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 8px;
-  background: var(--background);
+  background: var(--card, var(--background));
   transition:
     transform var(--motion-fast) var(--ease-out),
     border-color var(--motion-fast) ease,
@@ -61,13 +61,13 @@
 @media (prefers-reduced-motion: no-preference) {
   .card:hover {
     transform: translateY(-3px);
-    border-color: color-mix(in srgb, var(--ds-brand) 45%, var(--border));
-    box-shadow: 0 14px 32px rgba(9, 30, 66, .1);
+    border-color: var(--edge-hover, color-mix(in srgb, var(--ds-brand) 45%, var(--border)));
+    box-shadow: 0 16px 30px -18px color-mix(in srgb, var(--foreground) 45%, transparent);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .card:hover {
-    border-color: color-mix(in srgb, var(--ds-brand) 45%, var(--border));
+    border-color: var(--edge-hover, color-mix(in srgb, var(--ds-brand) 45%, var(--border)));
   }
 }

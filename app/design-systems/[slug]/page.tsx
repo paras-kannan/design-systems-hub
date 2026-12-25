@@ -118,7 +118,7 @@ export default async function DesignSystemPage({
           </ButtonLink>
         </div>
       </nav>
-      <main>
+      <main className="paper">
         <header className={styles.hero}>
           <div className={styles.heroCopy}>
             <h1>{system.name}</h1>

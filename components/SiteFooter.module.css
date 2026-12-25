@@ -94,7 +94,7 @@
 }
 
 .links a svg { transition: color 150ms ease, transform 150ms ease; }
-.links a:hover svg { color: var(--atlas); transform: translate(2px, -2px); }
+.links a:hover svg { color: var(--atlas-ink, var(--atlas)); transform: translate(2px, -2px); }
 
 @media (max-width: 640px) {
   .inner {

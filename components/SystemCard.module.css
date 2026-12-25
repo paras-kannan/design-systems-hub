@@ -3,8 +3,8 @@
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
-  background: var(--background);
-  transition: transform var(--motion-fast) var(--ease-out), border-color var(--motion-fast) ease;
+  background: var(--card, var(--background));
+  transition: transform var(--motion-base) var(--ease-out), border-color var(--motion-base) ease, box-shadow var(--motion-base) ease;
 }
 
 .profile {
@@ -63,13 +63,14 @@
 @media (prefers-reduced-motion: no-preference) {
   .card:hover {
     transform: translateY(-4px);
-    border-color: var(--atlas);
+    border-color: var(--edge-hover, var(--atlas));
+    box-shadow: 0 16px 30px -18px color-mix(in srgb, var(--foreground) 45%, transparent);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .card:hover {
-    border-color: var(--atlas);
+    border-color: var(--edge-hover, var(--atlas));
   }
 }
 
