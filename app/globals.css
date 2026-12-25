@@ -42,6 +42,7 @@
    the body and footer follow so the page has no seams. Pages move over one by
    one, then these values become the :root defaults. */
 body:has(.paper) {
+  --ds-text-subtle: #6b655c;
   --background: #fbf8f4;
   --foreground: #1c1a17;
   --border: #efe9e1;
@@ -55,9 +56,6 @@ body:has(.paper) {
   --card: #ffffff;
   --edge: #efe9e1;
   --edge-hover: #e3dacd;
-  --glow: #b9b0ff80;
-  --button-primary: #1c1a17;
-  --button-primary-hover: #000000;
   --button-radius: 999px;
   font-family: var(--font-geist), Arial, Helvetica, sans-serif;
 }
