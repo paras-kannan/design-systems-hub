@@ -77,7 +77,7 @@ export default async function ComponentDetailPage({
           {implementations.length === 0 ? (
             <p className={styles.empty}>No verified design systems found yet for this component.</p>
           ) : (
-            <ComponentGallery implementations={implementations} />
+            <ComponentGallery implementations={implementations} specimenType={component.specimenType} />
           )}
         </section>
       </main>
