@@ -65,7 +65,7 @@ Tried Design Codex? [Share what you think](https://tally.so/r/xVZLLy). It takes 
 
 ## Disclaimer
 
-Design Codex is an independent project. It is not affiliated with or endorsed by any company or design system listed. All product names, logos and screenshots belong to their respective owners and are shown for reference and comparison only. If you own a listed system and want something changed or removed, please [open an issue](https://github.com/parasulike/design-systems-hub/issues) and it will be handled quickly.
+Design Codex is an independent project. It is not affiliated with or endorsed by any company or design system listed. All product names, logos and screenshots belong to their respective owners and are shown for reference and comparison only. If you own a listed system and want something changed or removed, please [open an issue](https://github.com/paras-kannan/design-systems-hub/issues) and it will be handled quickly.
 
 ## License
 
@@ -73,4 +73,4 @@ Code is released under the [MIT License](LICENSE). Logos, product names and scre
 
 ## Author
 
-Made by [Parasuraman Kannan](https://paraskannan.com), Staff UX Designer. Find more on [GitHub](https://github.com/parasulike).
+Made by [Parasuraman Kannan](https://paraskannan.com), Staff UX Designer. Find more on [GitHub](https://github.com/paras-kannan).
