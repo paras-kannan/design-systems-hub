@@ -48,7 +48,7 @@
   "switch": {
     "canonicalName": "Switch",
     "systemCoverage": 36,
-    "implementationCount": 38,
+    "implementationCount": 39,
     "names": [
       {
         "name": "Switch",
@@ -58,7 +58,7 @@
       {
         "name": "Toggle",
         "relationshipType": "alias",
-        "systems": 14
+        "systems": 15
       },
       {
         "name": "Toggle switch",
@@ -79,20 +79,20 @@
       }
     ]
   },
-  "dropdown-menu": {
-    "canonicalName": "Dropdown menu",
-    "systemCoverage": 23,
-    "implementationCount": 23,
+  "date-picker": {
+    "canonicalName": "Date picker",
+    "systemCoverage": 29,
+    "implementationCount": 35,
     "names": [
       {
-        "name": "Dropdown",
-        "relationshipType": "alias",
-        "systems": 18
+        "name": "Date picker",
+        "relationshipType": "primary",
+        "systems": 23
       },
       {
-        "name": "Dropdown menu",
-        "relationshipType": "primary",
-        "systems": 5
+        "name": "Calendar",
+        "relationshipType": "alias",
+        "systems": 12
       }
     ]
   },
@@ -132,13 +132,25 @@
   },
   "avatar": {
     "canonicalName": "Avatar",
-    "systemCoverage": 23,
-    "implementationCount": 23,
+    "systemCoverage": 25,
+    "implementationCount": 25,
     "names": [
       {
         "name": "Avatar",
         "relationshipType": "primary",
-        "systems": 23
+        "systems": 25
+      }
+    ]
+  },
+  "avatar-group": {
+    "canonicalName": "Avatar group",
+    "systemCoverage": 1,
+    "implementationCount": 1,
+    "names": [
+      {
+        "name": "Avatar group",
+        "relationshipType": "primary",
+        "systems": 1
       }
     ]
   },
@@ -156,13 +168,40 @@
   },
   "tag": {
     "canonicalName": "Tag",
-    "systemCoverage": 24,
-    "implementationCount": 22,
+    "systemCoverage": 23,
+    "implementationCount": 23,
     "names": [
       {
         "name": "Tag",
         "relationshipType": "primary",
         "systems": 22
+      },
+      {
+        "name": "Tag group",
+        "relationshipType": "alias",
+        "systems": 1
+      }
+    ]
+  },
+  "accordion": {
+    "canonicalName": "Accordion",
+    "systemCoverage": 36,
+    "implementationCount": 37,
+    "names": [
+      {
+        "name": "Accordion",
+        "relationshipType": "primary",
+        "systems": 32
+      },
+      {
+        "name": "Collapsible",
+        "relationshipType": "alias",
+        "systems": 4
+      },
+      {
+        "name": "Disclosure",
+        "relationshipType": "alias",
+        "systems": 1
       }
     ]
   },
@@ -198,12 +237,12 @@
   "alert": {
     "canonicalName": "Alert",
     "systemCoverage": 41,
-    "implementationCount": 41,
+    "implementationCount": 40,
     "names": [
       {
         "name": "Alert",
         "relationshipType": "primary",
-        "systems": 23
+        "systems": 22
       },
       {
         "name": "Banner",
@@ -224,7 +263,7 @@
   },
   "toast": {
     "canonicalName": "Toast",
-    "systemCoverage": 19,
+    "systemCoverage": 18,
     "implementationCount": 18,
     "names": [
       {
@@ -241,13 +280,13 @@
   },
   "link": {
     "canonicalName": "Link",
-    "systemCoverage": 34,
-    "implementationCount": 28,
+    "systemCoverage": 33,
+    "implementationCount": 27,
     "names": [
       {
         "name": "Link",
         "relationshipType": "primary",
-        "systems": 23
+        "systems": 22
       },
       {
         "name": "Anchor",
@@ -309,9 +348,31 @@
       }
     ]
   },
+  "dialog": {
+    "canonicalName": "Dialog",
+    "systemCoverage": 41,
+    "implementationCount": 45,
+    "names": [
+      {
+        "name": "Modal",
+        "relationshipType": "alias",
+        "systems": 32
+      },
+      {
+        "name": "Dialog",
+        "relationshipType": "primary",
+        "systems": 12
+      },
+      {
+        "name": "Modal dialog",
+        "relationshipType": "alias",
+        "systems": 1
+      }
+    ]
+  },
   "table": {
     "canonicalName": "Table",
-    "systemCoverage": 39,
+    "systemCoverage": 40,
     "implementationCount": 41,
     "names": [
       {
@@ -322,72 +383,7 @@
       {
         "name": "Data table",
         "relationshipType": "alias",
-        "systems": 5
-      },
-      {
-        "name": "Dynamic table",
-        "relationshipType": "alias",
-        "systems": 1
-      }
-    ]
-  },
-  "list": {
-    "canonicalName": "List",
-    "systemCoverage": 30,
-    "implementationCount": 15,
-    "names": [
-      {
-        "name": "List",
-        "relationshipType": "primary",
-        "systems": 15
-      }
-    ]
-  },
-  "code": {
-    "canonicalName": "Code",
-    "systemCoverage": 19,
-    "implementationCount": 9,
-    "names": [
-      {
-        "name": "Code",
-        "relationshipType": "primary",
-        "systems": 9
-      }
-    ]
-  },
-  "heading": {
-    "canonicalName": "Heading",
-    "systemCoverage": 11,
-    "implementationCount": 10,
-    "names": [
-      {
-        "name": "Heading",
-        "relationshipType": "primary",
-        "systems": 10
-      }
-    ]
-  },
-  "grid": {
-    "canonicalName": "Grid",
-    "systemCoverage": 33,
-    "implementationCount": 26,
-    "names": [
-      {
-        "name": "Grid",
-        "relationshipType": "primary",
-        "systems": 26
-      }
-    ]
-  },
-  "design-tokens": {
-    "canonicalName": "Design tokens",
-    "systemCoverage": 13,
-    "implementationCount": 10,
-    "names": [
-      {
-        "name": "Design tokens",
-        "relationshipType": "primary",
-        "systems": 10
+        "systems": 6
       }
     ]
   },
@@ -405,13 +401,13 @@
   },
   "icon": {
     "canonicalName": "Icon",
-    "systemCoverage": 27,
-    "implementationCount": 24,
+    "systemCoverage": 28,
+    "implementationCount": 25,
     "names": [
       {
         "name": "Icon",
         "relationshipType": "primary",
-        "systems": 24
+        "systems": 25
       }
     ]
   },
@@ -439,31 +435,9 @@
       }
     ]
   },
-  "accordion": {
-    "canonicalName": "Accordion",
-    "systemCoverage": 36,
-    "implementationCount": 36,
-    "names": [
-      {
-        "name": "Accordion",
-        "relationshipType": "primary",
-        "systems": 31
-      },
-      {
-        "name": "Collapsible",
-        "relationshipType": "alias",
-        "systems": 4
-      },
-      {
-        "name": "Disclosure",
-        "relationshipType": "alias",
-        "systems": 1
-      }
-    ]
-  },
   "panel": {
     "canonicalName": "Panel",
-    "systemCoverage": 15,
+    "systemCoverage": 14,
     "implementationCount": 6,
     "names": [
       {
@@ -475,7 +449,7 @@
   },
   "page": {
     "canonicalName": "Page",
-    "systemCoverage": 17,
+    "systemCoverage": 14,
     "implementationCount": 3,
     "names": [
       {
@@ -521,25 +495,39 @@
       }
     ]
   },
-  "dialog": {
-    "canonicalName": "Dialog",
-    "systemCoverage": 40,
-    "implementationCount": 45,
+  "list": {
+    "canonicalName": "List",
+    "systemCoverage": 28,
+    "implementationCount": 14,
     "names": [
       {
-        "name": "Modal",
-        "relationshipType": "alias",
-        "systems": 32
-      },
-      {
-        "name": "Dialog",
+        "name": "List",
         "relationshipType": "primary",
-        "systems": 12
-      },
+        "systems": 14
+      }
+    ]
+  },
+  "grid": {
+    "canonicalName": "Grid",
+    "systemCoverage": 30,
+    "implementationCount": 23,
+    "names": [
       {
-        "name": "Modal dialog",
-        "relationshipType": "alias",
-        "systems": 1
+        "name": "Grid",
+        "relationshipType": "primary",
+        "systems": 23
+      }
+    ]
+  },
+  "design-tokens": {
+    "canonicalName": "Design tokens",
+    "systemCoverage": 11,
+    "implementationCount": 9,
+    "names": [
+      {
+        "name": "Design tokens",
+        "relationshipType": "primary",
+        "systems": 9
       }
     ]
   },
@@ -557,30 +545,13 @@
   },
   "form": {
     "canonicalName": "Form",
-    "systemCoverage": 26,
+    "systemCoverage": 23,
     "implementationCount": 14,
     "names": [
       {
         "name": "Form",
         "relationshipType": "primary",
         "systems": 14
-      }
-    ]
-  },
-  "date-picker": {
-    "canonicalName": "Date picker",
-    "systemCoverage": 29,
-    "implementationCount": 34,
-    "names": [
-      {
-        "name": "Date picker",
-        "relationshipType": "primary",
-        "systems": 23
-      },
-      {
-        "name": "Calendar",
-        "relationshipType": "alias",
-        "systems": 11
       }
     ]
   },
@@ -596,15 +567,32 @@
       }
     ]
   },
+  "dropdown-menu": {
+    "canonicalName": "Dropdown menu",
+    "systemCoverage": 22,
+    "implementationCount": 22,
+    "names": [
+      {
+        "name": "Dropdown",
+        "relationshipType": "alias",
+        "systems": 17
+      },
+      {
+        "name": "Dropdown menu",
+        "relationshipType": "primary",
+        "systems": 5
+      }
+    ]
+  },
   "image": {
     "canonicalName": "Image",
-    "systemCoverage": 18,
-    "implementationCount": 11,
+    "systemCoverage": 16,
+    "implementationCount": 10,
     "names": [
       {
         "name": "Image",
         "relationshipType": "primary",
-        "systems": 11
+        "systems": 10
       }
     ]
   },
@@ -644,27 +632,51 @@
       }
     ]
   },
+  "code": {
+    "canonicalName": "Code",
+    "systemCoverage": 13,
+    "implementationCount": 7,
+    "names": [
+      {
+        "name": "Code",
+        "relationshipType": "primary",
+        "systems": 7
+      }
+    ]
+  },
+  "heading": {
+    "canonicalName": "Heading",
+    "systemCoverage": 10,
+    "implementationCount": 9,
+    "names": [
+      {
+        "name": "Heading",
+        "relationshipType": "primary",
+        "systems": 9
+      }
+    ]
+  },
   "search": {
     "canonicalName": "Search",
-    "systemCoverage": 25,
-    "implementationCount": 17,
+    "systemCoverage": 21,
+    "implementationCount": 14,
     "names": [
       {
         "name": "Search",
         "relationshipType": "primary",
-        "systems": 17
+        "systems": 14
       }
     ]
   },
   "file-upload": {
     "canonicalName": "File upload",
-    "systemCoverage": 10,
-    "implementationCount": 9,
+    "systemCoverage": 9,
+    "implementationCount": 8,
     "names": [
       {
         "name": "File upload",
         "relationshipType": "primary",
-        "systems": 9
+        "systems": 8
       }
     ]
   },
@@ -714,22 +726,16 @@
       }
     ]
   },
-  "focus-ring": {
-    "canonicalName": "Focus ring",
-    "systemCoverage": 1,
-    "implementationCount": 1,
-    "names": [
-      {
-        "name": "Focus ring",
-        "relationshipType": "primary",
-        "systems": 1
-      }
-    ]
-  },
   "page-header": {
     "canonicalName": "Page header",
-    "systemCoverage": 1,
-    "implementationCount": 0,
-    "names": []
+    "systemCoverage": 4,
+    "implementationCount": 3,
+    "names": [
+      {
+        "name": "Page header",
+        "relationshipType": "primary",
+        "systems": 3
+      }
+    ]
   }
 }
