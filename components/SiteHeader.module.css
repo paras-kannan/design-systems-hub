@@ -1,11 +1,6 @@
 .wrapper { border-bottom: 1px solid var(--border); background: color-mix(in srgb, var(--background) 92%, transparent); }
 .nav { width: min(calc(100% - 2 * var(--gutter)), var(--container)); min-height: 68px; margin: 0 auto; display: flex; align-items: center; gap: var(--space-6); font-size: .85rem; }
 .logo { display: inline-flex; align-items: center; gap: .65rem; font-weight: 700; letter-spacing: -.025em; }
-.logo > span { width: 25px; height: 25px; padding: 5px; display: block; transform: rotate(45deg); border-radius: 7px; background: var(--foreground); transition: transform var(--motion-base) var(--ease-out); }
-.logo:hover > span { transform: rotate(49deg) scale(1.04); }
-.logo em { width: 100%; height: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
-.logo i { opacity: .14; border-radius: 50%; background: #ffffff; }
-.logo i:nth-child(1), .logo i:nth-child(3), .logo i:nth-child(7), .logo i:nth-child(9) { opacity: 1; background: var(--atlas); }
 .links { display: flex; align-items: center; gap: 1.25rem; }
 .links a { display: inline-flex; align-items: center; gap: 4px; color: var(--gray-muted); transition: color 150ms ease; }
 .links a:hover { color: var(--foreground); }
@@ -18,5 +13,5 @@
   .search { width: 45%; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .logo:hover > span, .links a:hover svg { transform: none; }
+  .links a:hover svg { transform: none; }
 }
