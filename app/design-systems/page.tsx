@@ -14,7 +14,7 @@ export default async function DesignSystemsPage({
   return (
     <>
       <SiteHeader />
-      <main className={styles.main}>
+      <main className={`paper ${styles.main}`}>
         <header className={styles.intro}>
           <h1>Design systems</h1>
           <p>Explore design systems from products and organizations around the world.</p>

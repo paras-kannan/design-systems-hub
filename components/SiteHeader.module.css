@@ -10,7 +10,7 @@
 .links a { display: inline-flex; align-items: center; gap: 4px; color: var(--gray-muted); transition: color 150ms ease; }
 .links a:hover { color: var(--foreground); }
 .links a svg { transition: color 150ms ease, transform 150ms ease; }
-.links a:hover svg { color: var(--atlas); transform: translate(2px, -2px); }
+.links a:hover svg { color: var(--atlas-ink, var(--atlas)); transform: translate(2px, -2px); }
 .search { width: min(280px, 30vw); margin-left: auto; }
 @media (max-width: 700px) {
   .nav { min-height: auto; padding-block: 1rem; flex-wrap: wrap; }

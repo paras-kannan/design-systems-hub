@@ -49,7 +49,7 @@ graphify-out/
 skills-lock.json
 scripts/output/capture-review/
 capture-covers.js
-output/
+/output/
 sources.json
 scripts/component-capture/generic/
 scripts/component-capture/import-from-playwrigh.json
@@ -60,3 +60,5 @@ scripts/output/component-cover-decisions.json
 scripts/output/component-crawl-failures.json
 scripts/output/cover-region-review/
 scripts/output/generic-surface-test/
+scripts/output/cover-review/
+.superpowers/

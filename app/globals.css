@@ -38,6 +38,30 @@
   --ease-out: cubic-bezier(.2, .8, .2, 1);
 }
 
+/* Warm paper theme. A page opts in by putting className="paper" on its root;
+   the body and footer follow so the page has no seams. Pages move over one by
+   one, then these values become the :root defaults. */
+body:has(.paper) {
+  --background: #fbf8f4;
+  --foreground: #1c1a17;
+  --border: #efe9e1;
+  --border-hover: #e3dacd;
+  --gray-subtle: #f6f1ea;
+  --gray-muted: #6b655c;
+  --atlas: #6d5cff;
+  --atlas-deep: #4a3bd6;
+  --atlas-ink: #4a3bd6;
+  --atlas-soft: #ece9ff;
+  --card: #ffffff;
+  --edge: #efe9e1;
+  --edge-hover: #e3dacd;
+  --glow: #b9b0ff80;
+  --button-primary: #1c1a17;
+  --button-primary-hover: #000000;
+  --button-radius: 999px;
+  font-family: var(--font-geist), Arial, Helvetica, sans-serif;
+}
+
 html {
   height: 100%;
 }
@@ -101,5 +125,13 @@ a {
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:has(.paper) *, body:has(.paper) *::before, body:has(.paper) *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
   }
 }

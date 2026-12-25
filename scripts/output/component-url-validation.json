@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-09-15T18:23:06.380Z",
+  "generatedAt": "2026-12-25T12:09:14.313Z",
   "totals": {
     "systemsTotal": 155,
     "systemsWithAtLeastOneVerifiedComponentUrl": 67,
     "systemsWithZeroMatches": 88,
     "componentsCanonical": 54,
-    "relationshipsFound": 1714,
-    "relationshipsVerified": 1663
+    "relationshipsFound": 1544,
+    "relationshipsVerified": 1515
   },
   "relationships": [
     {
@@ -15,7 +15,18 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Action button",
-      "componentUrl": "https://spectrum.adobe.com/page/action-button",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/action-button",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "button",
+      "canonicalComponentName": "Button",
+      "systemId": "adobe-spectrum",
+      "systemName": "Spectrum",
+      "matchedComponentName": "Close button",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/close-button",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -26,7 +37,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Button",
-      "componentUrl": "https://spectrum.adobe.com/page/button",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/button",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -36,8 +47,8 @@
       "canonicalComponentName": "Button",
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
-      "matchedComponentName": "Close button",
-      "componentUrl": "https://spectrum.adobe.com/page/close-button",
+      "matchedComponentName": "Ai button",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/ai-button",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -48,7 +59,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Checkbox",
-      "componentUrl": "https://spectrum.adobe.com/page/checkbox",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/checkbox",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -59,7 +70,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Text field",
-      "componentUrl": "https://spectrum.adobe.com/page/text-field",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/text-field",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -70,7 +81,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Switch",
-      "componentUrl": "https://spectrum.adobe.com/page/switch",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/switch",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -81,19 +92,30 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Text area",
-      "componentUrl": "https://spectrum.adobe.com/page/text-area",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/text-area",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "dropdown-menu",
-      "canonicalComponentName": "Dropdown menu",
+      "canonicalComponentId": "date-picker",
+      "canonicalComponentName": "Date picker",
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
-      "matchedComponentName": "Dropdown",
-      "componentUrl": "https://spectrum.adobe.com/page/dropdown",
+      "matchedComponentName": "Calendar",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/calendar",
       "relationshipType": "alias",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "date-picker",
+      "canonicalComponentName": "Date picker",
+      "systemId": "adobe-spectrum",
+      "systemName": "Spectrum",
+      "matchedComponentName": "Date picker",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/date-picker",
+      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -103,7 +125,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Combo box",
-      "componentUrl": "https://spectrum.adobe.com/page/combo-box",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/combo-box",
       "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
@@ -114,7 +136,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Color slider",
-      "componentUrl": "https://spectrum.adobe.com/page/color-slider",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/color-slider",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -125,7 +147,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Slider",
-      "componentUrl": "https://spectrum.adobe.com/page/slider",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/slider",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -136,7 +158,18 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Avatar",
-      "componentUrl": "https://spectrum.adobe.com/page/avatar",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/avatar",
+      "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "avatar-group",
+      "canonicalComponentName": "Avatar group",
+      "systemId": "adobe-spectrum",
+      "systemName": "Spectrum",
+      "matchedComponentName": "Avatar group",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/avatar-group",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -147,7 +180,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Badge",
-      "componentUrl": "https://spectrum.adobe.com/page/badge",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/badge",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -158,7 +191,29 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Tag",
-      "componentUrl": "https://spectrum.adobe.com/page/tag",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/tag",
+      "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "tag",
+      "canonicalComponentName": "Tag",
+      "systemId": "adobe-spectrum",
+      "systemName": "Spectrum",
+      "matchedComponentName": "Tag group",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/tag-group",
+      "relationshipType": "alias",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "accordion",
+      "canonicalComponentName": "Accordion",
+      "systemId": "adobe-spectrum",
+      "systemName": "Spectrum",
+      "matchedComponentName": "Accordion",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/accordion",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -169,7 +224,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Divider",
-      "componentUrl": "https://spectrum.adobe.com/page/divider",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/divider",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -180,7 +235,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Progress bar",
-      "componentUrl": "https://spectrum.adobe.com/page/progress-bar",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/progress-bar",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -190,19 +245,8 @@
       "canonicalComponentName": "Alert",
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
-      "matchedComponentName": "Alert banner",
-      "componentUrl": "https://spectrum.adobe.com/page/alert-banner",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "alert",
-      "canonicalComponentName": "Alert",
-      "systemId": "adobe-spectrum",
-      "systemName": "Spectrum",
-      "matchedComponentName": "In line alert",
-      "componentUrl": "https://spectrum.adobe.com/page/in-line-alert",
+      "matchedComponentName": "Inline alert",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/inline-alert",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -213,7 +257,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Toast",
-      "componentUrl": "https://spectrum.adobe.com/page/toast",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/toast",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -224,7 +268,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Link",
-      "componentUrl": "https://spectrum.adobe.com/page/link",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/link",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -235,7 +279,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Tabs",
-      "componentUrl": "https://spectrum.adobe.com/page/tabs",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/tabs",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -246,7 +290,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Breadcrumbs",
-      "componentUrl": "https://spectrum.adobe.com/page/breadcrumbs",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/breadcrumbs",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -257,7 +301,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Menu",
-      "componentUrl": "https://spectrum.adobe.com/page/menu",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/menu",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -268,8 +312,30 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Tooltip",
-      "componentUrl": "https://spectrum.adobe.com/page/tooltip",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/tooltip",
       "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "dialog",
+      "canonicalComponentName": "Dialog",
+      "systemId": "adobe-spectrum",
+      "systemName": "Spectrum",
+      "matchedComponentName": "Standard dialog",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/standard-dialog",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "dialog",
+      "canonicalComponentName": "Dialog",
+      "systemId": "adobe-spectrum",
+      "systemName": "Spectrum",
+      "matchedComponentName": "Takeover dialog",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/takeover-dialog",
+      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -279,62 +345,7 @@
       "systemId": "adobe-spectrum",
       "systemName": "Spectrum",
       "matchedComponentName": "Table",
-      "componentUrl": "https://spectrum.adobe.com/page/table",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "list",
-      "canonicalComponentName": "List",
-      "systemId": "adobe-spectrum",
-      "systemName": "Spectrum",
-      "matchedComponentName": "In product word list",
-      "componentUrl": "https://spectrum.adobe.com/page/in-product-word-list",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "adobe-spectrum",
-      "systemName": "Spectrum",
-      "matchedComponentName": "Code",
-      "componentUrl": "https://spectrum.adobe.com/page/code",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "heading",
-      "canonicalComponentName": "Heading",
-      "systemId": "adobe-spectrum",
-      "systemName": "Spectrum",
-      "matchedComponentName": "Heading",
-      "componentUrl": "https://spectrum.adobe.com/page/heading",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "grid",
-      "canonicalComponentName": "Grid",
-      "systemId": "adobe-spectrum",
-      "systemName": "Spectrum",
-      "matchedComponentName": "Responsive grid",
-      "componentUrl": "https://spectrum.adobe.com/page/responsive-grid",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "adobe-spectrum",
-      "systemName": "Spectrum",
-      "matchedComponentName": "Design tokens",
-      "componentUrl": "https://spectrum.adobe.com/page/design-tokens",
+      "componentUrl": "https://spectrum.adobe.com/web/rsp/components/table",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -751,17 +762,6 @@
       "canonicalComponentName": "Form",
       "systemId": "alibaba-ant-design",
       "systemName": "Alibaba Ant Design",
-      "matchedComponentName": "Research form",
-      "componentUrl": "https://ant.design/docs/spec/research-form",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "form",
-      "canonicalComponentName": "Form",
-      "systemId": "alibaba-ant-design",
-      "systemName": "Alibaba Ant Design",
       "matchedComponentName": "Form",
       "componentUrl": "https://ant.design/components/form",
       "relationshipType": "primary",
@@ -829,7 +829,7 @@
       "systemId": "alibaba-ant-design",
       "systemName": "Alibaba Ant Design",
       "matchedComponentName": "Icon",
-      "componentUrl": "https://ant.design/docs/spec/icon",
+      "componentUrl": "https://ant.design/components/icon",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -897,28 +897,6 @@
       "matchedComponentName": "Divider",
       "componentUrl": "https://ant.design/components/divider",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "alibaba-ant-design",
-      "systemName": "Alibaba Ant Design",
-      "matchedComponentName": "Visualization page",
-      "componentUrl": "https://ant.design/docs/spec/visualization-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "alibaba-ant-design",
-      "systemName": "Alibaba Ant Design",
-      "matchedComponentName": "Detail page",
-      "componentUrl": "https://ant.design/docs/spec/detail-page",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -1048,42 +1026,9 @@
       "canonicalComponentName": "Table",
       "systemId": "alibaba-ant-design",
       "systemName": "Alibaba Ant Design",
-      "matchedComponentName": "Virtual table",
-      "componentUrl": "https://ant.design/docs/blog/virtual-table",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "table",
-      "canonicalComponentName": "Table",
-      "systemId": "alibaba-ant-design",
-      "systemName": "Alibaba Ant Design",
       "matchedComponentName": "Table",
       "componentUrl": "https://ant.design/components/table",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "list",
-      "canonicalComponentName": "List",
-      "systemId": "alibaba-ant-design",
-      "systemName": "Alibaba Ant Design",
-      "matchedComponentName": "Research list",
-      "componentUrl": "https://ant.design/docs/spec/research-list",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "list",
-      "canonicalComponentName": "List",
-      "systemId": "alibaba-ant-design",
-      "systemName": "Alibaba Ant Design",
-      "matchedComponentName": "Data list",
-      "componentUrl": "https://ant.design/docs/spec/data-list",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -2397,17 +2342,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "form",
-      "canonicalComponentName": "Form",
-      "systemId": "braid-design-system",
-      "systemName": "Braid Design System",
-      "matchedComponentName": "Basic form",
-      "componentUrl": "https://seek-oss.github.io/braid-design-system/examples/basic-form",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "dropdown-menu",
       "canonicalComponentName": "Dropdown menu",
       "systemId": "braid-design-system",
@@ -2415,6 +2349,17 @@
       "matchedComponentName": "Dropdown",
       "componentUrl": "https://seek-oss.github.io/braid-design-system/components/Dropdown",
       "relationshipType": "alias",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "avatar",
+      "canonicalComponentName": "Avatar",
+      "systemId": "braid-design-system",
+      "systemName": "Braid Design System",
+      "matchedComponentName": "Avatar",
+      "componentUrl": "https://seek-oss.github.io/braid-design-system/components/Avatar",
+      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -2492,17 +2437,6 @@
       "matchedComponentName": "Page",
       "componentUrl": "https://seek-oss.github.io/braid-design-system/components/Page",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "alert",
-      "canonicalComponentName": "Alert",
-      "systemId": "braid-design-system",
-      "systemName": "Braid Design System",
-      "matchedComponentName": "Marketing banner",
-      "componentUrl": "https://seek-oss.github.io/braid-design-system/examples/marketing-banner",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -4608,39 +4542,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "select",
-      "canonicalComponentName": "Select",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Simple select",
-      "componentUrl": "https://primer.style/product/internal-components/simple-select",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Quick search",
-      "componentUrl": "https://primer.style/product/internal-components/quick-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Search",
-      "componentUrl": "https://primer.style/product/scenario-patterns/search",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "switch",
       "canonicalComponentName": "Switch",
       "systemId": "github-primer",
@@ -4652,28 +4553,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "switch",
-      "canonicalComponentName": "Switch",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Markdown editor view switch",
-      "componentUrl": "https://primer.style/product/internal-components/markdown-editor-view-switch",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "date-picker",
-      "canonicalComponentName": "Date picker",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Date picker",
-      "componentUrl": "https://primer.style/product/internal-components/date-picker",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "avatar",
       "canonicalComponentName": "Avatar",
       "systemId": "github-primer",
@@ -4681,17 +4560,6 @@
       "matchedComponentName": "Avatar",
       "componentUrl": "https://primer.style/product/components/avatar",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "avatar",
-      "canonicalComponentName": "Avatar",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Github avatar",
-      "componentUrl": "https://primer.style/product/internal-components/github-avatar",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -4718,24 +4586,13 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "card",
-      "canonicalComponentName": "Card",
+      "canonicalComponentId": "page-header",
+      "canonicalComponentName": "Page header",
       "systemId": "github-primer",
       "systemName": "Primer",
-      "matchedComponentName": "Chart card",
-      "componentUrl": "https://primer.style/product/internal-components/chart-card",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "accordion",
-      "canonicalComponentName": "Accordion",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Progressive disclosure",
-      "componentUrl": "https://primer.style/product/ui-patterns/progressive-disclosure",
-      "relationshipType": "specialized",
+      "matchedComponentName": "Page header",
+      "componentUrl": "https://primer.style/product/components/page-header",
+      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -4817,17 +4674,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "menu",
-      "canonicalComponentName": "Menu",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Primer css select menu",
-      "componentUrl": "https://primer.style/product/getting-started/rails/migration-guides/primer-css-select-menu",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "pagination",
       "canonicalComponentName": "Pagination",
       "systemId": "github-primer",
@@ -4872,17 +4718,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "dialog",
-      "canonicalComponentName": "Dialog",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Primer dialog",
-      "componentUrl": "https://primer.style/product/getting-started/rails/migration-guides/primer-dialog",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "table",
       "canonicalComponentName": "Table",
       "systemId": "github-primer",
@@ -4916,34 +4751,12 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Code",
-      "componentUrl": "https://primer.style/octicons/code",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "heading",
       "canonicalComponentName": "Heading",
       "systemId": "github-primer",
       "systemName": "Primer",
       "matchedComponentName": "Heading",
       "componentUrl": "https://primer.style/product/components/heading",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "grid",
-      "canonicalComponentName": "Grid",
-      "systemId": "github-primer",
-      "systemName": "Primer",
-      "matchedComponentName": "Grid",
-      "componentUrl": "https://primer.style/product/css-utilities/grid",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -5482,10 +5295,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Button",
-      "componentUrl": "https://www.gov.uk/components/button/",
+      "componentUrl": "https://design-system.service.gov.uk/components/button/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "text-field",
@@ -5493,10 +5306,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Date input",
-      "componentUrl": "https://www.gov.uk/components/date-input/",
+      "componentUrl": "https://design-system.service.gov.uk/components/date-input/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "text-field",
@@ -5504,10 +5317,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Password input",
-      "componentUrl": "https://www.gov.uk/components/password-input/",
+      "componentUrl": "https://design-system.service.gov.uk/components/password-input/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "text-field",
@@ -5515,10 +5328,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Text input",
-      "componentUrl": "https://www.gov.uk/components/text-input/",
+      "componentUrl": "https://design-system.service.gov.uk/components/text-input/",
       "relationshipType": "alias",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "select",
@@ -5526,10 +5339,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Select",
-      "componentUrl": "https://www.gov.uk/components/select/",
+      "componentUrl": "https://design-system.service.gov.uk/components/select/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "file-upload",
@@ -5537,10 +5350,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "File upload",
-      "componentUrl": "https://www.gov.uk/components/file-upload/",
+      "componentUrl": "https://design-system.service.gov.uk/components/file-upload/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "tag",
@@ -5548,10 +5361,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Tag",
-      "componentUrl": "https://www.gov.uk/components/tag/",
+      "componentUrl": "https://design-system.service.gov.uk/components/tag/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "accordion",
@@ -5559,10 +5372,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Accordion",
-      "componentUrl": "https://www.gov.uk/components/accordion/",
+      "componentUrl": "https://design-system.service.gov.uk/components/accordion/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "panel",
@@ -5570,10 +5383,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Panel",
-      "componentUrl": "https://www.gov.uk/components/panel/",
+      "componentUrl": "https://design-system.service.gov.uk/components/panel/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "page",
@@ -5581,21 +5394,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Exit this page",
-      "componentUrl": "https://www.gov.uk/components/exit-this-page/",
+      "componentUrl": "https://design-system.service.gov.uk/components/exit-this-page/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "gov-uk-design-system",
-      "systemName": "GOV.UK Design System",
-      "matchedComponentName": "Cookies page",
-      "componentUrl": "https://www.gov.uk/patterns/cookies-page/",
-      "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "alert",
@@ -5603,10 +5405,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Cookie banner",
-      "componentUrl": "https://www.gov.uk/components/cookie-banner/",
+      "componentUrl": "https://design-system.service.gov.uk/components/cookie-banner/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "alert",
@@ -5614,10 +5416,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Notification banner",
-      "componentUrl": "https://www.gov.uk/components/notification-banner/",
+      "componentUrl": "https://design-system.service.gov.uk/components/notification-banner/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "alert",
@@ -5625,10 +5427,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Phase banner",
-      "componentUrl": "https://www.gov.uk/components/phase-banner/",
+      "componentUrl": "https://design-system.service.gov.uk/components/phase-banner/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "link",
@@ -5636,10 +5438,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Back link",
-      "componentUrl": "https://www.gov.uk/components/back-link/",
+      "componentUrl": "https://design-system.service.gov.uk/components/back-link/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "link",
@@ -5647,10 +5449,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Skip link",
-      "componentUrl": "https://www.gov.uk/components/skip-link/",
+      "componentUrl": "https://design-system.service.gov.uk/components/skip-link/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "tabs",
@@ -5658,10 +5460,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Tabs",
-      "componentUrl": "https://www.gov.uk/components/tabs/",
+      "componentUrl": "https://design-system.service.gov.uk/components/tabs/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "breadcrumbs",
@@ -5669,10 +5471,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Breadcrumbs",
-      "componentUrl": "https://www.gov.uk/components/breadcrumbs/",
+      "componentUrl": "https://design-system.service.gov.uk/components/breadcrumbs/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "pagination",
@@ -5680,10 +5482,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Pagination",
-      "componentUrl": "https://www.gov.uk/components/pagination/",
+      "componentUrl": "https://design-system.service.gov.uk/components/pagination/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "table",
@@ -5691,10 +5493,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Table",
-      "componentUrl": "https://www.gov.uk/components/table/",
+      "componentUrl": "https://design-system.service.gov.uk/components/table/",
       "relationshipType": "primary",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "list",
@@ -5702,10 +5504,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Summary list",
-      "componentUrl": "https://www.gov.uk/components/summary-list/",
+      "componentUrl": "https://design-system.service.gov.uk/components/summary-list/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "list",
@@ -5713,10 +5515,10 @@
       "systemId": "gov-uk-design-system",
       "systemName": "GOV.UK Design System",
       "matchedComponentName": "Task list",
-      "componentUrl": "https://www.gov.uk/components/task-list/",
+      "componentUrl": "https://design-system.service.gov.uk/components/task-list/",
       "relationshipType": "specialized",
-      "verified": false,
-      "verificationMethod": "unchecked"
+      "verified": true,
+      "verificationMethod": "http-200"
     },
     {
       "canonicalComponentId": "button",
@@ -5726,28 +5528,6 @@
       "matchedComponentName": "Button",
       "componentUrl": "https://helios.hashicorp.design/components/button",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "button",
-      "canonicalComponentName": "Button",
-      "systemId": "hashicorp-helios",
-      "systemName": "Helios",
-      "matchedComponentName": "Dismiss button",
-      "componentUrl": "https://helios.hashicorp.design/utilities/dismiss-button",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "button",
-      "canonicalComponentName": "Button",
-      "systemId": "hashicorp-helios",
-      "systemName": "Helios",
-      "matchedComponentName": "Copy button",
-      "componentUrl": "https://helios.hashicorp.design/testing/components/copy-button",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -5829,17 +5609,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "select",
-      "canonicalComponentName": "Select",
-      "systemId": "hashicorp-helios",
-      "systemName": "Helios",
-      "matchedComponentName": "Power select",
-      "componentUrl": "https://helios.hashicorp.design/overrides/power-select",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "switch",
       "canonicalComponentName": "Switch",
       "systemId": "hashicorp-helios",
@@ -5858,17 +5627,6 @@
       "matchedComponentName": "Dropdown",
       "componentUrl": "https://helios.hashicorp.design/components/dropdown",
       "relationshipType": "alias",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "focus-ring",
-      "canonicalComponentName": "Focus ring",
-      "systemId": "hashicorp-helios",
-      "systemName": "Helios",
-      "matchedComponentName": "Focus ring",
-      "componentUrl": "https://helios.hashicorp.design/foundations/focus-ring",
-      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -5928,12 +5686,12 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "alert",
-      "canonicalComponentName": "Alert",
+      "canonicalComponentId": "page-header",
+      "canonicalComponentName": "Page header",
       "systemId": "hashicorp-helios",
       "systemName": "Helios",
-      "matchedComponentName": "Alert",
-      "componentUrl": "https://helios.hashicorp.design/components/alert",
+      "matchedComponentName": "Page header",
+      "componentUrl": "https://helios.hashicorp.design/components/page-header",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -5943,9 +5701,9 @@
       "canonicalComponentName": "Alert",
       "systemId": "hashicorp-helios",
       "systemName": "Helios",
-      "matchedComponentName": "Banner",
-      "componentUrl": "https://helios.hashicorp.design/testing/components/banner",
-      "relationshipType": "alias",
+      "matchedComponentName": "Alert",
+      "componentUrl": "https://helios.hashicorp.design/components/alert",
+      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -6055,28 +5813,6 @@
       "systemName": "Helios",
       "matchedComponentName": "List",
       "componentUrl": "https://helios.hashicorp.design/components/stepper/list",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "hashicorp-helios",
-      "systemName": "Helios",
-      "matchedComponentName": "More complex code",
-      "componentUrl": "https://helios.hashicorp.design/testing/markdown/more-complex-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "grid",
-      "canonicalComponentName": "Grid",
-      "systemId": "hashicorp-helios",
-      "systemName": "Helios",
-      "matchedComponentName": "Grid",
-      "componentUrl": "https://helios.hashicorp.design/layouts/grid",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -6999,6 +6735,83 @@
       "canonicalComponentName": "Text field",
       "systemId": "mantine",
       "systemName": "Mantine",
+      "matchedComponentName": "Date input",
+      "componentUrl": "https://mantine.dev/dates/date-input",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "text-field",
+      "canonicalComponentName": "Text field",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Masked date input",
+      "componentUrl": "https://mantine.dev/dates/masked-date-input",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "text-field",
+      "canonicalComponentName": "Text field",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Month picker input",
+      "componentUrl": "https://mantine.dev/dates/month-picker-input",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "text-field",
+      "canonicalComponentName": "Text field",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Quarter picker input",
+      "componentUrl": "https://mantine.dev/dates/quarter-picker-input",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "text-field",
+      "canonicalComponentName": "Text field",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Time input",
+      "componentUrl": "https://mantine.dev/dates/time-input",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "text-field",
+      "canonicalComponentName": "Text field",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Week picker input",
+      "componentUrl": "https://mantine.dev/dates/week-picker-input",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "text-field",
+      "canonicalComponentName": "Text field",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Year picker input",
+      "componentUrl": "https://mantine.dev/dates/year-picker-input",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "text-field",
+      "canonicalComponentName": "Text field",
+      "systemId": "mantine",
+      "systemName": "Mantine",
       "matchedComponentName": "Color input",
       "componentUrl": "https://mantine.dev/core/color-input",
       "relationshipType": "specialized",
@@ -7021,9 +6834,9 @@
       "canonicalComponentName": "Text field",
       "systemId": "mantine",
       "systemName": "Mantine",
-      "matchedComponentName": "Json input",
-      "componentUrl": "https://mantine.dev/core/json-input",
-      "relationshipType": "specialized",
+      "matchedComponentName": "Input",
+      "componentUrl": "https://mantine.dev/core/input",
+      "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -7032,9 +6845,9 @@
       "canonicalComponentName": "Text field",
       "systemId": "mantine",
       "systemName": "Mantine",
-      "matchedComponentName": "Input",
-      "componentUrl": "https://mantine.dev/core/input",
-      "relationshipType": "alias",
+      "matchedComponentName": "Json input",
+      "componentUrl": "https://mantine.dev/core/json-input",
+      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -7067,6 +6880,17 @@
       "systemName": "Mantine",
       "matchedComponentName": "Password input",
       "componentUrl": "https://mantine.dev/core/password-input",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "text-field",
+      "canonicalComponentName": "Text field",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Phone input",
+      "componentUrl": "https://mantine.dev/core/phone-input",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -7112,50 +6936,6 @@
       "matchedComponentName": "Text input",
       "componentUrl": "https://mantine.dev/core/text-input",
       "relationshipType": "alias",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "text-field",
-      "canonicalComponentName": "Text field",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Date input",
-      "componentUrl": "https://mantine.dev/dates/date-input",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "text-field",
-      "canonicalComponentName": "Text field",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Month picker input",
-      "componentUrl": "https://mantine.dev/dates/month-picker-input",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "text-field",
-      "canonicalComponentName": "Text field",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Time input",
-      "componentUrl": "https://mantine.dev/dates/time-input",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "text-field",
-      "canonicalComponentName": "Text field",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Year picker input",
-      "componentUrl": "https://mantine.dev/dates/year-picker-input",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -7230,20 +7010,9 @@
       "canonicalComponentName": "Switch",
       "systemId": "mantine",
       "systemName": "Mantine",
-      "matchedComponentName": "Use toggle",
-      "componentUrl": "https://mantine.dev/hooks/use-toggle",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "form",
-      "canonicalComponentName": "Form",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Use form",
-      "componentUrl": "https://mantine.dev/form/use-form",
-      "relationshipType": "specialized",
+      "matchedComponentName": "Toggle",
+      "componentUrl": "https://mantine.dev/core/toggle",
+      "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -7319,7 +7088,7 @@
       "systemId": "mantine",
       "systemName": "Mantine",
       "matchedComponentName": "Combobox",
-      "componentUrl": "https://mantine.dev/combobox",
+      "componentUrl": "https://mantine.dev/core/combobox",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -7342,6 +7111,17 @@
       "systemName": "Mantine",
       "matchedComponentName": "Angle slider",
       "componentUrl": "https://mantine.dev/core/angle-slider",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "slider",
+      "canonicalComponentName": "Slider",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Compare slider",
+      "componentUrl": "https://mantine.dev/core/compare-slider",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -7475,17 +7255,6 @@
       "matchedComponentName": "Accordion",
       "componentUrl": "https://mantine.dev/core/accordion",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "accordion",
-      "canonicalComponentName": "Accordion",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Use disclosure",
-      "componentUrl": "https://mantine.dev/hooks/use-disclosure",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -7633,17 +7402,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "pagination",
-      "canonicalComponentName": "Pagination",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Use pagination",
-      "componentUrl": "https://mantine.dev/hooks/use-pagination",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "tooltip",
       "canonicalComponentName": "Tooltip",
       "systemId": "mantine",
@@ -7673,17 +7431,6 @@
       "matchedComponentName": "Modal",
       "componentUrl": "https://mantine.dev/core/modal",
       "relationshipType": "alias",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "dialog",
-      "canonicalComponentName": "Dialog",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Use file dialog",
-      "componentUrl": "https://mantine.dev/hooks/use-file-dialog",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -7765,28 +7512,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "list",
-      "canonicalComponentName": "List",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Css files list",
-      "componentUrl": "https://mantine.dev/styles/css-files-list",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "list",
-      "canonicalComponentName": "List",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Css variables list",
-      "componentUrl": "https://mantine.dev/styles/css-variables-list",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "code",
       "canonicalComponentName": "Code",
       "systemId": "mantine",
@@ -7798,6 +7523,17 @@
       "verificationMethod": "http-200"
     },
     {
+      "canonicalComponentId": "code",
+      "canonicalComponentName": "Code",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Qr code",
+      "componentUrl": "https://mantine.dev/core/qr-code",
+      "relationshipType": "specialized",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
       "canonicalComponentId": "visually-hidden",
       "canonicalComponentName": "Visually hidden",
       "systemId": "mantine",
@@ -7805,6 +7541,17 @@
       "matchedComponentName": "Visually hidden",
       "componentUrl": "https://mantine.dev/core/visually-hidden",
       "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "grid",
+      "canonicalComponentName": "Grid",
+      "systemId": "mantine",
+      "systemName": "Mantine",
+      "matchedComponentName": "Time grid",
+      "componentUrl": "https://mantine.dev/dates/time-grid",
+      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -7826,17 +7573,6 @@
       "systemName": "Mantine",
       "matchedComponentName": "Simple grid",
       "componentUrl": "https://mantine.dev/core/simple-grid",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "grid",
-      "canonicalComponentName": "Grid",
-      "systemId": "mantine",
-      "systemName": "Mantine",
-      "matchedComponentName": "Time grid",
-      "componentUrl": "https://mantine.dev/dates/time-grid",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8073,6 +7809,17 @@
       "verificationMethod": "http-200"
     },
     {
+      "canonicalComponentId": "alert",
+      "canonicalComponentName": "Alert",
+      "systemId": "mesh-design-system",
+      "systemName": "Mesh Design System",
+      "matchedComponentName": "Banner",
+      "componentUrl": "https://www.meshdesignsystem.com/components/banner/",
+      "relationshipType": "alias",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
       "canonicalComponentId": "link",
       "canonicalComponentName": "Link",
       "systemId": "mesh-design-system",
@@ -8183,17 +7930,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "design-tokens",
-      "canonicalComponentName": "Design tokens",
-      "systemId": "mesh-design-system",
-      "systemName": "Mesh Design System",
-      "matchedComponentName": "Migrating to design tokens",
-      "componentUrl": "https://www.meshdesignsystem.com/design-tokens/migrating-to-design-tokens/",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "list",
       "canonicalComponentName": "List",
       "systemId": "mongodb-design-system",
@@ -8232,8 +7968,19 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Button",
-      "componentUrl": "https://designsystem.morningstar.com/components/button/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/button",
       "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "button",
+      "canonicalComponentName": "Button",
+      "systemId": "morningstar-design-system",
+      "systemName": "Morningstar Design System",
+      "matchedComponentName": "Segmented button",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/segmented-button",
+      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -8243,7 +7990,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Checkbox",
-      "componentUrl": "https://designsystem.morningstar.com/components/checkbox/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/checkbox",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8254,7 +8001,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Input",
-      "componentUrl": "https://designsystem.morningstar.com/components/input/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/input",
       "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8265,18 +8012,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Select",
-      "componentUrl": "https://designsystem.morningstar.com/components/select/",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "morningstar-design-system",
-      "systemName": "Morningstar Design System",
-      "matchedComponentName": "Search",
-      "componentUrl": "https://designsystem.morningstar.com/ux-patterns/search/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/select",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8287,7 +8023,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Switch",
-      "componentUrl": "https://designsystem.morningstar.com/components/switch/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/switch",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8298,7 +8034,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Form",
-      "componentUrl": "https://designsystem.morningstar.com/components/form/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/form",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8309,7 +8045,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Date picker",
-      "componentUrl": "https://designsystem.morningstar.com/components/date-picker/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/date-picker",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8320,7 +8056,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Combo box",
-      "componentUrl": "https://designsystem.morningstar.com/components/combo-box/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/combo-box",
       "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8331,19 +8067,30 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Range slider",
-      "componentUrl": "https://designsystem.morningstar.com/components/range-slider/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/range-slider",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
+      "canonicalComponentId": "icon",
+      "canonicalComponentName": "Icon",
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
-      "matchedComponentName": "Profile image",
-      "componentUrl": "https://designsystem.morningstar.com/components/profile-image/",
-      "relationshipType": "specialized",
+      "matchedComponentName": "Icon",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/icon?tab=library",
+      "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "avatar",
+      "canonicalComponentName": "Avatar",
+      "systemId": "morningstar-design-system",
+      "systemName": "Morningstar Design System",
+      "matchedComponentName": "Avatar",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/avatar",
+      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -8353,7 +8100,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Tag",
-      "componentUrl": "https://designsystem.morningstar.com/components/tag/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/tag",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8364,19 +8111,8 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Card",
-      "componentUrl": "https://designsystem.morningstar.com/components/card/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/card",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "alert",
-      "canonicalComponentName": "Alert",
-      "systemId": "morningstar-design-system",
-      "systemName": "Morningstar Design System",
-      "matchedComponentName": "Inline message",
-      "componentUrl": "https://designsystem.morningstar.com/components/inline-message/",
-      "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -8386,7 +8122,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Banner",
-      "componentUrl": "https://designsystem.morningstar.com/components/banner/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/banner",
       "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8396,20 +8132,9 @@
       "canonicalComponentName": "Alert",
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
-      "matchedComponentName": "Alert",
-      "componentUrl": "https://designsystem.morningstar.com/components/alert/",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "toast",
-      "canonicalComponentName": "Toast",
-      "systemId": "morningstar-design-system",
-      "systemName": "Morningstar Design System",
-      "matchedComponentName": "Hover flag",
-      "componentUrl": "https://designsystem.morningstar.com/charts/hover-flag/",
-      "relationshipType": "specialized",
+      "matchedComponentName": "Inline message",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/inline-message",
+      "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -8419,7 +8144,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Empty state",
-      "componentUrl": "https://designsystem.morningstar.com/components/empty-state/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/empty-state",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8430,7 +8155,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Link",
-      "componentUrl": "https://designsystem.morningstar.com/components/link/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/link",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8440,19 +8165,8 @@
       "canonicalComponentName": "Tabs",
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
-      "matchedComponentName": "With tabs",
-      "componentUrl": "https://designsystem.morningstar.com/for-publishers/with-tabs/",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "tabs",
-      "canonicalComponentName": "Tabs",
-      "systemId": "morningstar-design-system",
-      "systemName": "Morningstar Design System",
       "matchedComponentName": "Tabs",
-      "componentUrl": "https://designsystem.morningstar.com/components/tabs/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/tabs",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8463,7 +8177,7 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Pagination",
-      "componentUrl": "https://designsystem.morningstar.com/components/pagination/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/pagination",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8474,7 +8188,18 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Tooltip",
-      "componentUrl": "https://designsystem.morningstar.com/components/tooltip/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/tooltip",
+      "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
+      "canonicalComponentId": "dialog",
+      "canonicalComponentName": "Dialog",
+      "systemId": "morningstar-design-system",
+      "systemName": "Morningstar Design System",
+      "matchedComponentName": "Dialog",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/dialog",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -8485,30 +8210,8 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Modal",
-      "componentUrl": "https://designsystem.morningstar.com/components/modal/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/modal",
       "relationshipType": "alias",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "dialog",
-      "canonicalComponentName": "Dialog",
-      "systemId": "morningstar-design-system",
-      "systemName": "Morningstar Design System",
-      "matchedComponentName": "Dialog",
-      "componentUrl": "https://designsystem.morningstar.com/components/dialog/",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "progress-indicator",
-      "canonicalComponentName": "Progress indicator",
-      "systemId": "morningstar-design-system",
-      "systemName": "Morningstar Design System",
-      "matchedComponentName": "New year new stepper",
-      "componentUrl": "https://designsystem.morningstar.com/whats-new/blog/new-year-new-stepper/",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -8518,19 +8221,19 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Stepper",
-      "componentUrl": "https://designsystem.morningstar.com/components/stepper/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/stepper",
       "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
+      "canonicalComponentId": "table",
+      "canonicalComponentName": "Table",
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
-      "matchedComponentName": "Contributing code",
-      "componentUrl": "https://designsystem.morningstar.com/getting-started/contributions/contributing-code/",
-      "relationshipType": "specialized",
+      "matchedComponentName": "Data table",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/data-table",
+      "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -8540,19 +8243,8 @@
       "systemId": "morningstar-design-system",
       "systemName": "Morningstar Design System",
       "matchedComponentName": "Layout grid",
-      "componentUrl": "https://designsystem.morningstar.com/components/layout-grid/",
+      "componentUrl": "https://design.morningstar.com/systems/product/components/layout-grid?tab=design",
       "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "grid",
-      "canonicalComponentName": "Grid",
-      "systemId": "morningstar-design-system",
-      "systemName": "Morningstar Design System",
-      "matchedComponentName": "Grid",
-      "componentUrl": "https://designsystem.morningstar.com/charts/grid/",
-      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -10284,6 +9976,17 @@
       "verificationMethod": "http-200"
     },
     {
+      "canonicalComponentId": "page-header",
+      "canonicalComponentName": "Page header",
+      "systemId": "patternfly",
+      "systemName": "PatternFly",
+      "matchedComponentName": "Page header",
+      "componentUrl": "https://www.patternfly.org/extensions/component-groups/page-header",
+      "relationshipType": "primary",
+      "verified": true,
+      "verificationMethod": "http-200"
+    },
+    {
       "canonicalComponentId": "panel",
       "canonicalComponentName": "Panel",
       "systemId": "patternfly",
@@ -10653,17 +10356,6 @@
       "systemName": "PatternFly",
       "matchedComponentName": "Data list",
       "componentUrl": "https://www.patternfly.org/components/data-list",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "patternfly",
-      "systemName": "PatternFly",
-      "matchedComponentName": "Contribute code",
-      "componentUrl": "https://www.patternfly.org/get-involved/contribute/contribute-code",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -12612,809 +12304,6 @@
       "matchedComponentName": "Data table",
       "componentUrl": "https://developer.semrush.com/intergalactic/table-group/data-table/data-table",
       "relationshipType": "alias",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Bulk textarea code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/bulk-textarea/bulk-textarea-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Carousel code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/carousel/carousel-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Color picker code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/color-picker/color-picker-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Base trigger code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/base-trigger/base-trigger-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Counter code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/counter/counter-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Dot code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/dot/dot-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Drag and drop code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/drag-and-drop/drag-and-drop-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Dropdown code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/dropdown/dropdown-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Ellipsis code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/ellipsis/ellipsis-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Feature popover code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/feature-popover/feature-popover-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Feedback form code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/feedback-form/feedback-form-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Filter trigger code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/filter-trigger/filter-trigger-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Fullscreen modal code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/fullscreen-modal/fullscreen-modal-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Inline input code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/inline-input/inline-input-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Input mask code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/input-mask/input-mask-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Input phone code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/input-phone/input-phone-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Input number code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/input-number/input-number-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Input tags code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/input-tags/input-tags-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Input code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/input/input-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Modal code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/modal/modal-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Notice bubble code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/notice-bubble/notice-bubble-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Notice code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/notice/notice-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Pills code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/pills/pills-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Product head code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/product-head/product-head-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Scroll area code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/scroll-area/scroll-area-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Side panel code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/side-panel/side-panel-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Spin container code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/spin-container/spin-container-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Spin code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/spin/spin-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Tab line code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/tab-line/tab-line-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Tab panel code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/tab-panel/tab-panel-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Textarea code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/textarea/textarea-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Widget empty code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/widget-empty/widget-empty-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Wizard code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/components/wizard/wizard-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Bar horizontal compact code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/bar-horizontal-compact/bar-horizontal-compact-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Area chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/area-chart/area-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Bar chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/bar-chart/bar-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Bar horizontal code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/bar-horizontal/bar-horizontal-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Bubble chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/bubble-chart/bubble-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Chart legend code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/chart-legend/chart-legend-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Cigarette chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/cigarette-chart/cigarette-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "D3 chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/d3-chart/d3-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Donut chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/donut-chart/donut-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Histogram chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/histogram-chart/histogram-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Line chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/line-chart/line-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Mini chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/mini-chart/mini-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Radar chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/radar-chart/radar-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Radial tree chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/radial-tree-chart/radial-tree-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Scatterplot chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/scatterplot-chart/scatterplot-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Stacked area chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/stacked-area-chart/stacked-area-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Stacked bar chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/stacked-bar-chart/stacked-bar-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Stacked horizontal bar code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/stacked-horizontal-bar/stacked-horizontal-bar-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Venn chart code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/data-display/venn-chart/venn-chart-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Advanced filters code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/filter-group/advanced-filters/advanced-filters-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Filter custom range code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/filter-group/filter-custom-range/filter-custom-range-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Filter include exclude code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/filter-group/filter-include-exclude/filter-include-exclude-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Filter search code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/filter-group/filter-search/filter-search-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Add filter code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/filter-group/add-filter/add-filter-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Filter serp features code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/filter-group/filter-serp-features/filter-serp-features-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Filter tags code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/filter-group/filter-tags/filter-tags-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Feedback rating code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/patterns/feedback-rating/feedback-rating-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Feedback yes no code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/patterns/feedback-yes-no/feedback-yes-no-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Breakpoints code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/layout/breakpoints/breakpoints-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Confirm dialog code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/patterns/confirm-dialog/confirm-dialog-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Informer code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/patterns/informer/informer-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Box system code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/layout/box-system/box-system-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Summary code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/patterns/summary/summary-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Auto suggest code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/patterns/auto-suggest/auto-suggest-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Global errors code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/patterns/global-errors/global-errors-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Validation form code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/patterns/validation-form/validation-form-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Illustration code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/style/illustration/illustration-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Typography code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/style/typography/typography-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Data table code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/table-group/data-table/data-table-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "semrush-intergalactic-design-system",
-      "systemName": "Intergalactic Design System",
-      "matchedComponentName": "Hint code",
-      "componentUrl": "https://developer.semrush.com/intergalactic/utils/hint/hint-code",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -16378,28 +15267,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "select",
-      "canonicalComponentName": "Select",
-      "systemId": "visa-product-design-system",
-      "systemName": "VPDS",
-      "matchedComponentName": "Multi select",
-      "componentUrl": "https://design.visa.com/patterns/dynamic-table/multi-select/",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "visa-product-design-system",
-      "systemName": "VPDS",
-      "matchedComponentName": "Search",
-      "componentUrl": "https://design.visa.com/patterns/search/",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "switch",
       "canonicalComponentName": "Switch",
       "systemId": "visa-product-design-system",
@@ -16429,39 +15296,6 @@
       "matchedComponentName": "Combobox",
       "componentUrl": "https://design.visa.com/components/combobox/",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "file-upload",
-      "canonicalComponentName": "File upload",
-      "systemId": "visa-product-design-system",
-      "systemName": "VPDS",
-      "matchedComponentName": "File upload",
-      "componentUrl": "https://design.visa.com/patterns/file-upload/",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "file-upload",
-      "canonicalComponentName": "File upload",
-      "systemId": "visa-product-design-system",
-      "systemName": "VPDS",
-      "matchedComponentName": "Automatic file upload",
-      "componentUrl": "https://design.visa.com/patterns/file-upload/automatic-file-upload/",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "file-upload",
-      "canonicalComponentName": "File upload",
-      "systemId": "visa-product-design-system",
-      "systemName": "VPDS",
-      "matchedComponentName": "Manual file upload",
-      "componentUrl": "https://design.visa.com/patterns/file-upload/manual-file-upload/",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -16539,28 +15373,6 @@
       "matchedComponentName": "Panel",
       "componentUrl": "https://design.visa.com/components/panel/",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "visa-product-design-system",
-      "systemName": "VPDS",
-      "matchedComponentName": "Multi page",
-      "componentUrl": "https://design.visa.com/patterns/wizard/multi-page/",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "visa-product-design-system",
-      "systemName": "VPDS",
-      "matchedComponentName": "Single page",
-      "componentUrl": "https://design.visa.com/patterns/wizard/single-page/",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -16715,17 +15527,6 @@
       "matchedComponentName": "Table",
       "componentUrl": "https://design.visa.com/components/table/",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "table",
-      "canonicalComponentName": "Table",
-      "systemId": "visa-product-design-system",
-      "systemName": "VPDS",
-      "matchedComponentName": "Dynamic table",
-      "componentUrl": "https://design.visa.com/patterns/dynamic-table/",
-      "relationshipType": "alias",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -17460,8 +16261,8 @@
       "canonicalComponentName": "Text field",
       "systemId": "vercel",
       "systemName": "Geist",
-      "matchedComponentName": "File input",
-      "componentUrl": "https://vercel.com/docs/ai-gateway/inputs-and-tools/file-input",
+      "matchedComponentName": "Address input",
+      "componentUrl": "https://vercel.com/geist/address-input",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -17471,19 +16272,8 @@
       "canonicalComponentName": "Text field",
       "systemId": "vercel",
       "systemName": "Geist",
-      "matchedComponentName": "Audio input",
-      "componentUrl": "https://vercel.com/docs/ai-gateway/inputs-and-tools/audio-input",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "text-field",
-      "canonicalComponentName": "Text field",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Video input",
-      "componentUrl": "https://vercel.com/docs/ai-gateway/inputs-and-tools/video-input",
+      "matchedComponentName": "Destructive confirmation input",
+      "componentUrl": "https://vercel.com/geist/destructive-confirmation-input",
       "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
@@ -17522,127 +16312,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Dashboard universal search",
-      "componentUrl": "https://vercel.com/changelog/dashboard-universal-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Upstash search",
-      "componentUrl": "https://vercel.com/marketplace/upstash/upstash-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Web search",
-      "componentUrl": "https://vercel.com/docs/ai-gateway/models-and-providers/web-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Natural language image search",
-      "componentUrl": "https://vercel.com/templates/next.js/natural-language-image-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Semantic image search",
-      "componentUrl": "https://vercel.com/templates/next.js/semantic-image-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Xata search",
-      "componentUrl": "https://vercel.com/templates/next.js/xata-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Parallel search",
-      "componentUrl": "https://vercel.com/ai-gateway/models/parallel-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Perplexity search",
-      "componentUrl": "https://vercel.com/ai-gateway/models/perplexity-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Exa search",
-      "componentUrl": "https://vercel.com/ai-gateway/models/exa-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "search",
-      "canonicalComponentName": "Search",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Tako search",
-      "componentUrl": "https://vercel.com/ai-gateway/models/tako-search",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "switch",
-      "canonicalComponentName": "Switch",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Switch",
-      "componentUrl": "https://vercel.com/docs/cli/switch",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "switch",
       "canonicalComponentName": "Switch",
       "systemId": "vercel",
@@ -17654,13 +16323,13 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "form",
-      "canonicalComponentName": "Form",
+      "canonicalComponentId": "switch",
+      "canonicalComponentName": "Switch",
       "systemId": "vercel",
       "systemName": "Geist",
-      "matchedComponentName": "Support form",
-      "componentUrl": "https://vercel.com/blog/support-form",
-      "relationshipType": "specialized",
+      "matchedComponentName": "Switch",
+      "componentUrl": "https://vercel.com/geist/switch",
+      "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -17709,127 +16378,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "avatar",
-      "canonicalComponentName": "Avatar",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Upload a project avatar",
-      "componentUrl": "https://vercel.com/docs/rest-api/projects/upload-a-project-avatar",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Images next image",
-      "componentUrl": "https://vercel.com/academy/nextjs-foundations/images-next-image",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Image",
-      "componentUrl": "https://vercel.com/docs/ai-gateway/getting-started/image",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Build image",
-      "componentUrl": "https://vercel.com/docs/builds/build-image",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Grok imagine image",
-      "componentUrl": "https://vercel.com/ai-gateway/models/grok-imagine-image",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Nextjs use next image",
-      "componentUrl": "https://vercel.com/docs/conformance/rules/nextjs_use_next_image",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Invalidate by source image",
-      "componentUrl": "https://vercel.com/docs/rest-api/edge-cache/invalidate-by-source-image",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Using svg image",
-      "componentUrl": "https://vercel.com/kb/guide/using-svg-image",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Gemini 3 pro image",
-      "componentUrl": "https://vercel.com/ai-gateway/models/gemini-3-pro-image",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Get a repository image",
-      "componentUrl": "https://vercel.com/docs/rest-api/vcr/get-a-repository-image",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "image",
-      "canonicalComponentName": "Image",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Delete a repository image",
-      "componentUrl": "https://vercel.com/docs/rest-api/sdk/vcr/delete-a-repository-image",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "badge",
       "canonicalComponentName": "Badge",
       "systemId": "vercel",
@@ -17837,50 +16385,6 @@
       "matchedComponentName": "Badge",
       "componentUrl": "https://vercel.com/geist/badge",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "tag",
-      "canonicalComponentName": "Tag",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Dangerously delete by tag",
-      "componentUrl": "https://vercel.com/docs/rest-api/sdk/edge-cache/dangerously-delete-by-tag",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "tag",
-      "canonicalComponentName": "Tag",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Invalidate by tag",
-      "componentUrl": "https://vercel.com/docs/rest-api/edge-cache/invalidate-by-tag",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "tag",
-      "canonicalComponentName": "Tag",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Get a repository tag",
-      "componentUrl": "https://vercel.com/docs/rest-api/sdk/vcr/get-a-repository-tag",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "card",
-      "canonicalComponentName": "Card",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Extract card",
-      "componentUrl": "https://vercel.com/academy/production-monorepos/extract-card",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -17918,138 +16422,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "panel",
-      "canonicalComponentName": "Panel",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Ai thought leadership panel",
-      "componentUrl": "https://vercel.com/ship/ai/session/ai-thought-leadership-panel",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Consent page",
-      "componentUrl": "https://vercel.com/docs/sign-in-with-vercel/consent-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Snippet list page",
-      "componentUrl": "https://vercel.com/academy/production-monorepos/snippet-list-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Improved team overview page",
-      "componentUrl": "https://vercel.com/changelog/improved-team-overview-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Improved domains page",
-      "componentUrl": "https://vercel.com/changelog/improved-domains-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Subscription management page",
-      "componentUrl": "https://vercel.com/academy/subscription-store/subscription-management-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Add features page",
-      "componentUrl": "https://vercel.com/academy/production-monorepos/add-features-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Custom 404 page",
-      "componentUrl": "https://vercel.com/kb/guide/custom-404-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Nextjs no async page",
-      "componentUrl": "https://vercel.com/docs/conformance/rules/nextjs_no_async_page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Maintenance page",
-      "componentUrl": "https://vercel.com/templates/next.js/maintenance-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Finwise saas landing page",
-      "componentUrl": "https://vercel.com/templates/next.js/finwise-saas-landing-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "page",
-      "canonicalComponentName": "Page",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Read the usage page",
-      "componentUrl": "https://vercel.com/academy/optimize-your-vercel-account/read-the-usage-page",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "spinner",
       "canonicalComponentName": "Spinner",
       "systemId": "vercel",
@@ -18057,17 +16429,6 @@
       "matchedComponentName": "Spinner",
       "componentUrl": "https://vercel.com/geist/spinner",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "skeleton",
-      "canonicalComponentName": "Skeleton",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Agent skeleton",
-      "componentUrl": "https://vercel.com/academy/filesystem-agents/agent-skeleton",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },
@@ -18127,89 +16488,12 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "toast",
-      "canonicalComponentName": "Toast",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Create a flag",
-      "componentUrl": "https://vercel.com/docs/rest-api/feature-flags/create-a-flag",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "toast",
-      "canonicalComponentName": "Toast",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Feature flag",
-      "componentUrl": "https://vercel.com/docs/flags/vercel-flags/dashboard/feature-flag",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "toast",
-      "canonicalComponentName": "Toast",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Delete a flag",
-      "componentUrl": "https://vercel.com/docs/rest-api/feature-flags/delete-a-flag",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "toast",
-      "canonicalComponentName": "Toast",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Get a flag",
-      "componentUrl": "https://vercel.com/docs/rest-api/sdk/feature-flags/get-a-flag",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "toast",
-      "canonicalComponentName": "Toast",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Update a flag",
-      "componentUrl": "https://vercel.com/docs/rest-api/feature-flags/update-a-flag",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "empty-state",
       "canonicalComponentName": "Empty state",
       "systemId": "vercel",
       "systemName": "Geist",
       "matchedComponentName": "Empty state",
       "componentUrl": "https://vercel.com/geist/empty-state",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "link",
-      "canonicalComponentName": "Link",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Troubleshooting content link",
-      "componentUrl": "https://vercel.com/kb/guide/troubleshooting-content-link",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "link",
-      "canonicalComponentName": "Link",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Link",
-      "componentUrl": "https://vercel.com/docs/cli/link",
       "relationshipType": "primary",
       "verified": true,
       "verificationMethod": "http-200"
@@ -18318,17 +16602,6 @@
       "canonicalComponentName": "Dialog",
       "systemId": "vercel",
       "systemName": "Geist",
-      "matchedComponentName": "Snippet creation modal",
-      "componentUrl": "https://vercel.com/academy/production-monorepos/snippet-creation-modal",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "dialog",
-      "canonicalComponentName": "Dialog",
-      "systemId": "vercel",
-      "systemName": "Geist",
       "matchedComponentName": "Destructive action modal",
       "componentUrl": "https://vercel.com/geist/destructive-action-modal",
       "relationshipType": "specialized",
@@ -18358,72 +16631,6 @@
       "verificationMethod": "http-200"
     },
     {
-      "canonicalComponentId": "table",
-      "canonicalComponentName": "Table",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Dns table",
-      "componentUrl": "https://vercel.com/docs/platforms/platform-elements/blocks/dns-table",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "table",
-      "canonicalComponentName": "Table",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Tanstack table",
-      "componentUrl": "https://vercel.com/i/tanstack-table",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "list",
-      "canonicalComponentName": "List",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Error list",
-      "componentUrl": "https://vercel.com/docs/errors/error-list",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "list",
-      "canonicalComponentName": "List",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "List",
-      "componentUrl": "https://vercel.com/docs/cli/list",
-      "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "list",
-      "canonicalComponentName": "List",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Redesigned deployments list",
-      "componentUrl": "https://vercel.com/changelog/redesigned-deployments-list",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Forbidden code",
-      "componentUrl": "https://vercel.com/docs/conformance/custom-rules/forbidden-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
       "canonicalComponentId": "code",
       "canonicalComponentName": "Code",
       "systemId": "vercel",
@@ -18431,83 +16638,6 @@
       "matchedComponentName": "Code",
       "componentUrl": "https://vercel.com/geist/code",
       "relationshipType": "primary",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Claude code",
-      "componentUrl": "https://vercel.com/docs/ai-gateway/coding-agents/claude-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Roo code",
-      "componentUrl": "https://vercel.com/docs/ai-gateway/coding-agents/roo-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Kimi k2 7 code",
-      "componentUrl": "https://vercel.com/ai-gateway/models/kimi-k2.7-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Kilo code",
-      "componentUrl": "https://vercel.com/docs/ai-gateway/coding-agents/kilo-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Command code",
-      "componentUrl": "https://vercel.com/docs/ai-gateway/coding-agents/command-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Verify software factory code",
-      "componentUrl": "https://vercel.com/i/verify-software-factory-code",
-      "relationshipType": "specialized",
-      "verified": true,
-      "verificationMethod": "http-200"
-    },
-    {
-      "canonicalComponentId": "code",
-      "canonicalComponentName": "Code",
-      "systemId": "vercel",
-      "systemName": "Geist",
-      "matchedComponentName": "Cursor vs claude code",
-      "componentUrl": "https://vercel.com/i/cursor-vs-claude-code",
-      "relationshipType": "specialized",
       "verified": true,
       "verificationMethod": "http-200"
     },

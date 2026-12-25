@@ -1,8 +1,11 @@
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
+import { parseArgs } from "node:util";
 import { getCatalog } from "../lib/catalog";
 import { componentsCatalog } from "../lib/components-catalog";
 import type { DesignSystem } from "../lib/types";
+import { isAllowed } from "./covers/checks";
+import { SITES } from "./covers/sites";
 
 const OUTPUT_PATH = path.join(process.cwd(), "scripts", "output", "component-url-validation.json");
 const REQUEST_TIMEOUT_MS = 8000;
@@ -306,21 +309,48 @@ function buildNameDistribution(relationships: Relationship[]) {
   return distribution;
 }
 
+// A tab of a component page, like /button/button-code. Its slug ends in "code"
+// or "api", so it would otherwise match the Code or API component.
+const TAB_PAGE = /\/([^/]+)\/\1-(code|api|a11y|accessibility|changelog|usage|design|examples|props)\/?$/;
+
 async function main() {
-  const systems = getCatalog();
+  // --system a,b rebuilds only those systems and keeps every other link as is.
+  const { values } = parseArgs({ options: { system: { type: "string" } } });
+  const only = values.system?.split(",");
+  const catalog = getCatalog();
+  const unknown = only?.filter((id) => !catalog.some((system) => system.id === id)) ?? [];
+  if (unknown.length > 0) throw new Error(`Unknown system: ${unknown.join(", ")}`);
+  const systems = only ? catalog.filter((system) => only.includes(system.id)) : catalog;
   const relationships: Relationship[] = [];
   const failures: UnmatchedSystem[] = [];
-  let systemsWithAtLeastOneMatch = 0;
+  const previousLinks = new Map<string, Relationship[]>();
+  if (only) {
+    const previous = JSON.parse(await readFile(OUTPUT_PATH, "utf8")) as { relationships: Relationship[] };
+    relationships.push(...previous.relationships.filter((r) => !only.includes(r.systemId)));
+    for (const r of previous.relationships) {
+      if (only.includes(r.systemId)) previousLinks.set(r.systemId, [...(previousLinks.get(r.systemId) ?? []), r]);
+    }
+    const previousFailures = await readFile(FAILURES_PATH, "utf8").then(JSON.parse, () => ({ failures: [] })) as { failures: UnmatchedSystem[] };
+    failures.push(...previousFailures.failures.filter((f) => !only.includes(f.systemId)));
+  }
 
   for (const system of systems) {
     console.log(`Crawling ${system.id}...`);
     try {
-      const { candidates, diagnostics } = await collectCandidateUrls(system.site_url);
+      const rule = SITES[system.id];
+      const { candidates: allCandidates, diagnostics } = await collectCandidateUrls(rule?.docsUrl ?? system.site_url);
+      const candidates = allCandidates.filter((url) => isAllowed(url, rule) && !TAB_PAGE.test(new URL(url).pathname));
       const { relationships: found } = await matchSystem(system, candidates);
+      // Finding nothing where there used to be links means the crawl or its rule
+      // is wrong, not that the system lost every component.
+      const kept = previousLinks.get(system.id);
+      if (found.length === 0 && kept) {
+        console.warn(`${system.id}: found no links, keeping the previous ${kept.length}`);
+        relationships.push(...kept);
+        continue;
+      }
       relationships.push(...found);
-      if (found.length > 0) {
-        systemsWithAtLeastOneMatch++;
-      } else {
+      if (found.length === 0) {
         const status: "zero-results" | "failed" = candidates.length === 0 ? "failed" : "zero-results";
         failures.push({
           systemId: system.id,
@@ -342,11 +372,14 @@ async function main() {
     await new Promise((resolve) => setTimeout(resolve, DELAY_BETWEEN_SYSTEMS_MS));
   }
 
+  const catalogOrder = new Map(catalog.map((system, index) => [system.id, index]));
+  relationships.sort((a, b) => (catalogOrder.get(a.systemId) ?? 0) - (catalogOrder.get(b.systemId) ?? 0));
+
   const output = {
     generatedAt: new Date().toISOString(),
     totals: {
-      systemsTotal: systems.length,
-      systemsWithAtLeastOneVerifiedComponentUrl: systemsWithAtLeastOneMatch,
+      systemsTotal: catalog.length,
+      systemsWithAtLeastOneVerifiedComponentUrl: new Set(relationships.map((r) => r.systemId)).size,
       systemsWithZeroMatches: failures.length,
       componentsCanonical: componentsCatalog.length,
       relationshipsFound: relationships.length,

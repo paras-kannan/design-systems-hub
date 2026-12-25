@@ -4,7 +4,7 @@
   justify-content: center;
   gap: 8px;
   border: 1px solid transparent;
-  border-radius: 6px;
+  border-radius: var(--button-radius, 6px);
   font-weight: 500;
   white-space: nowrap;
   cursor: pointer;
@@ -57,18 +57,18 @@
 }
 
 .primary {
-  background: var(--atlas);
+  background: var(--button-primary, var(--atlas));
   color: #fff;
 }
 
 .primary:hover {
-  background: var(--atlas-deep);
+  background: var(--button-primary-hover, var(--atlas-deep));
 }
 
 .secondary {
   border-color: var(--atlas);
-  background: var(--background);
-  color: var(--atlas);
+  background: var(--card, var(--background));
+  color: var(--atlas-ink, var(--atlas));
 }
 
 .secondary:hover {
@@ -78,7 +78,7 @@
 
 .secondaryGray {
   border-color: var(--border);
-  background: var(--background);
+  background: var(--card, var(--background));
   color: var(--gray-muted);
 }
 

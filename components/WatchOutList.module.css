@@ -4,10 +4,10 @@
 .list { margin: 0 0 .8rem; padding: 0; list-style: none; display: grid; gap: .5rem; }
 .list a { min-width: 0; display: flex; align-items: center; gap: .5rem; padding: .5rem 0; color: var(--foreground); font-size: .84rem; border-bottom: 1px solid var(--border); transition: color 150ms ease; }
 .list li:last-child a { border-bottom: 0; }
-.list a:hover { color: var(--atlas); }
+.list a:hover { color: var(--atlas-ink, var(--atlas)); }
 .iconBug { flex-shrink: 0; color: #d92d20; }
-.iconFeature { flex-shrink: 0; color: var(--atlas); }
+.iconFeature { flex-shrink: 0; color: var(--atlas-ink, var(--atlas)); }
 .iconDefault { flex-shrink: 0; color: var(--gray-muted); }
 .title { min-width: 0; overflow-wrap: anywhere; }
 .comments { margin-left: auto; flex-shrink: 0; display: inline-flex; align-items: center; gap: .3rem; color: var(--gray-muted); font-size: .76rem; }
-.viewAll { display: inline-flex; align-items: center; gap: .35rem; color: var(--atlas); font-size: .78rem; font-weight: 600; }
+.viewAll { display: inline-flex; align-items: center; gap: .35rem; color: var(--atlas-ink, var(--atlas)); font-size: .78rem; font-weight: 600; }

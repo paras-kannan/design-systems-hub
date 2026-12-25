@@ -8,7 +8,7 @@
 .heroDetails { padding-top: var(--space-6); display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-5); }
 .heroDetails .eyebrow { margin-bottom: .7rem; }
 .intro { max-width: 560px; color: var(--gray-muted); font-size: 1.08rem; line-height: 1.65; }
-.heroCover { aspect-ratio: 690 / 388; overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); background: var(--background); }
+.heroCover { aspect-ratio: 690 / 388; overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card, var(--background)); }
 .heroCover img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .actions { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: .75rem; }
 .actions a svg:last-child { transition: color 150ms ease, transform 150ms ease; }
@@ -21,7 +21,7 @@
 .perspectives div + div { padding-top: var(--space-5); }
 .perspectives span { display: block; margin-bottom: var(--space-2); color: var(--ds-text); font-size: .68rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
 .snapshotFacts { margin-top: var(--space-7); display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); }
-.snapshotFacts div { min-height: 220px; padding: var(--space-5); display: flex; flex-direction: column; align-items: flex-start; border: 1px solid var(--border); border-radius: var(--radius); background: var(--background); }
+.snapshotFacts div { min-height: 220px; padding: var(--space-5); display: flex; flex-direction: column; align-items: flex-start; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card, var(--background)); }
 .factIcon { width: 48px; height: 48px; margin-bottom: var(--space-6); padding: 12px; border-radius: 10px; }
 .snapshotFacts div:nth-child(1) .factIcon { background: color-mix(in srgb, var(--ds-success) 10%, white); color: var(--ds-success); }
 .snapshotFacts div:nth-child(2) .factIcon { background: color-mix(in srgb, var(--ds-brand) 10%, white); color: var(--ds-brand); }
@@ -58,29 +58,29 @@
 .density i:nth-child(3) { width: 64%; opacity: .3; }
 .density i:nth-child(4) { width: 42%; background: #0f62fe; opacity: 1; }
 .referenceGrid { display: grid; grid-template-columns: repeat(2, 1fr); overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); }
-.referenceGrid > a { min-height: 250px; padding: var(--space-5); display: flex; flex-direction: column; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); transition: background 160ms ease; }
+.referenceGrid > a { min-height: 250px; padding: var(--space-5); display: flex; flex-direction: column; border-right: 1px solid var(--border); border-bottom: 1px solid var(--border); transition: background 160ms ease; background: var(--card, var(--background)); }
 .referenceGrid > a:nth-child(2n) { border-right: 0; }
 .referenceGrid > a:nth-last-child(-n + 2) { border-bottom: 0; }
-.referenceGrid > a:hover { background: color-mix(in srgb, var(--atlas) 5%, white); }
+.referenceGrid > a:hover { background: color-mix(in srgb, var(--atlas) 5%, var(--card, white)); }
 .cardTop { display: flex; justify-content: space-between; color: var(--gray-muted); font-size: .72rem; }
 .referenceGrid > a svg, .patternTop svg { transition: color 150ms ease, transform 150ms ease; }
-.referenceGrid > a:hover svg, .patterns a:hover .patternTop svg { color: var(--atlas); transform: translate(2px, -2px); }
+.referenceGrid > a:hover svg, .patterns a:hover .patternTop svg { color: var(--atlas-ink, var(--atlas)); transform: translate(2px, -2px); }
 .referenceGrid small { margin-top: auto; color: var(--atlas-deep); font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; }
 .referenceGrid h3 { margin: .5rem 0; font-size: 1.55rem; letter-spacing: -.035em; }
 .referenceGrid p { max-width: 440px; color: var(--gray-muted); font-size: .82rem; line-height: 1.6; }
 .resourceLinks { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: var(--space-3); }
-.resourceLinks a { min-height: 190px; padding: var(--space-5); display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--radius); background: var(--background); transition: border-color var(--motion-fast) ease, transform var(--motion-fast) var(--ease-out); }
+.resourceLinks a { min-height: 190px; padding: var(--space-5); display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card, var(--background)); transition: border-color var(--motion-fast) ease, transform var(--motion-fast) var(--ease-out); }
 .resourceLinks a:hover { border-color: var(--atlas); transform: translateY(-3px); }
-.resourceLinks a > div { display: flex; align-items: center; justify-content: space-between; color: var(--atlas); }
-.resourceIcon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 10px; background: color-mix(in srgb, var(--atlas) 8%, white); color: var(--atlas); }
+.resourceLinks a > div { display: flex; align-items: center; justify-content: space-between; color: var(--atlas-ink, var(--atlas)); }
+.resourceIcon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 10px; background: color-mix(in srgb, var(--atlas) 8%, white); color: var(--atlas-ink, var(--atlas)); }
 .resourceIcon img { width: 22px; height: 22px; object-fit: contain; }
 .resourceLinks h3 { margin: auto 0 var(--space-2); font-size: 1.1rem; letter-spacing: -.025em; }
 .resourceLinks p { color: var(--gray-muted); font-size: .8rem; line-height: 1.55; }
 .patterns { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-3); }
-.patterns a { min-height: 360px; padding: var(--space-5); display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--radius); background: var(--background); transition: border-color var(--motion-fast) ease, transform var(--motion-fast) var(--ease-out); }
+.patterns a { min-height: 360px; padding: var(--space-5); display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card, var(--background)); transition: border-color var(--motion-fast) ease, transform var(--motion-fast) var(--ease-out); }
   .patterns a:hover { border-color: var(--atlas); transform: translateY(-4px); }
-.patternTop { display: flex; align-items: center; justify-content: space-between; color: var(--atlas); font-size: .72rem; font-weight: 600; }
-.patternIcon { width: 48px; height: 48px; margin-top: var(--space-6); padding: 12px; border-radius: 10px; background: color-mix(in srgb, var(--atlas) 10%, white); color: var(--atlas); transition: background var(--motion-base) ease, transform var(--motion-base) var(--ease-out); }
+.patternTop { display: flex; align-items: center; justify-content: space-between; color: var(--atlas-ink, var(--atlas)); font-size: .72rem; font-weight: 600; }
+.patternIcon { width: 48px; height: 48px; margin-top: var(--space-6); padding: 12px; border-radius: 10px; background: color-mix(in srgb, var(--atlas) 10%, white); color: var(--atlas-ink, var(--atlas)); transition: background var(--motion-base) ease, transform var(--motion-base) var(--ease-out); }
 .patterns a:hover .patternIcon { background: color-mix(in srgb, var(--atlas) 16%, white); transform: scale(1.06) rotate(-2deg); }
 .patterns h3 { margin: var(--space-4) 0 var(--space-5); font-size: 1.4rem; letter-spacing: -.035em; }
 .patterns dl { display: grid; gap: var(--space-4); }
