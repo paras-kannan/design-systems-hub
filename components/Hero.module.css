@@ -15,7 +15,7 @@
 
 .eyebrow {
   margin: 0 0 var(--space-4);
-  color: var(--atlas);
+  color: var(--atlas-ink, var(--atlas));
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -31,12 +31,22 @@
   text-align: center;
 }
 
+/* Soft violet glow behind the headline. */
+.copy::before {
+  content: "";
+  position: absolute;
+  inset: -45% -20%;
+  z-index: -1;
+  background: radial-gradient(closest-side, var(--glow, transparent), transparent);
+  pointer-events: none;
+}
+
 .copy h1 {
   max-width: 520px;
   margin: 0 0 var(--space-4);
   font-size: 40px;
   font-weight: 650;
-  letter-spacing: 0;
+  letter-spacing: -0.03em;
   line-height: 46px;
 }
 
@@ -61,7 +71,7 @@
   align-items: center;
   justify-content: center;
   border: 1px solid var(--foreground);
-  border-radius: 8px;
+  border-radius: 999px;
   background: var(--foreground);
   color: var(--background);
   font-size: 0.95rem;
@@ -73,7 +83,12 @@
 .primaryAction:hover,
 .primaryAction:focus-visible {
   opacity: 0.9;
-  transform: translateY(-1px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .primaryAction:hover,
+  .primaryAction:focus-visible { transform: translateY(-1px); }
+  .primaryAction:active { transform: translateY(1px) scale(0.98); }
 }
 
 .ecosystem {
@@ -94,8 +109,8 @@
   top: 50%;
   z-index: 0;
   background-image:
-    linear-gradient(color-mix(in srgb, var(--border) 22%, transparent) 1px, transparent 1px),
-    linear-gradient(90deg, color-mix(in srgb, var(--border) 22%, transparent) 1px, transparent 1px);
+    linear-gradient(color-mix(in srgb, var(--atlas) 14%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--atlas) 14%, transparent) 1px, transparent 1px);
   background-size: 5% 16.6667%;
   mask-image: radial-gradient(ellipse at 50% 50%, #000 0 52%, transparent 78%);
   transform: translate(-50%, -50%);
@@ -131,6 +146,7 @@
   display: block;
   opacity: 0;
   background: linear-gradient(90deg, transparent 0%, var(--atlas) 50%, transparent 100%);
+  filter: drop-shadow(0 0 6px var(--atlas));
 }
 
 .traces i:nth-child(1),
@@ -203,7 +219,13 @@
 .systemLogo:focus-visible {
   z-index: 4;
   opacity: 1 !important;
-  transform: scale(calc(var(--scale) + 0.04));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .systemLogo:hover,
+  .systemLogo:focus-visible { transform: scale(calc(var(--scale) + 0.04)); }
+  .systemLogo:hover img,
+  .systemLogo:focus-visible img { transform: translateY(-6px); }
 }
 
 .systemLogo img {
@@ -219,7 +241,6 @@
 .systemLogo:focus-visible img {
   opacity: 1 !important;
   filter: none !important;
-  transform: translateY(-6px);
 }
 
 .systemIndex:has(.systemLogo:hover) .systemLogo img,
@@ -244,11 +265,11 @@
   display: grid;
   justify-items: center;
   gap: 2px;
-  border: 0;
-  border-radius: 7px;
-  background: color-mix(in srgb, var(--background) 82%, transparent);
+  border: 1px solid var(--edge, transparent);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--card, var(--background)) 88%, transparent);
   backdrop-filter: blur(12px);
-  box-shadow: none;
+  box-shadow: 0 12px 24px -14px color-mix(in srgb, var(--foreground) 40%, transparent);
   opacity: 0;
   text-align: center;
   transform: translateX(-50%) translateY(4px);

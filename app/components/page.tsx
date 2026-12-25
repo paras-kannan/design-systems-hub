@@ -13,7 +13,7 @@ export default function ComponentsPage() {
   return (
     <>
       <SiteHeader />
-      <main className={styles.main}>
+      <main className={`paper ${styles.main}`}>
         <header className={styles.intro}>
           <h1>Components</h1>
           <p>Browse common UI components and discover how they&apos;re designed across leading design systems.</p>

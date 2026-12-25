@@ -28,16 +28,40 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 8px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--edge, var(--border));
+  border-radius: var(--radius);
+  background: var(--card, transparent);
   color: var(--foreground);
+  transition: transform var(--motion-base) var(--ease-out), box-shadow var(--motion-base) ease, border-color var(--motion-base) ease;
 }
 
+.statCard:hover {
+  border-color: var(--edge-hover, var(--border-hover));
+  box-shadow: 0 16px 30px -18px color-mix(in srgb, var(--foreground) 45%, transparent);
+}
+
+.statCard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(160deg, var(--atlas-soft, transparent), transparent 60%);
+  opacity: 0;
+  transition: opacity var(--motion-base) ease;
+}
+
+.statCard:hover::before { opacity: 1; }
+
 .statNumber {
+  margin-top: 8px;
   color: var(--foreground);
-  font-size: 32px;
+  font-size: 36px;
+  font-weight: 600;
   line-height: 40px;
-  letter-spacing: -0.64px;
+  letter-spacing: -0.03em;
 }
 
 .statLabel {
@@ -52,10 +76,20 @@
 }
 
 .statIcon {
-  width: 16px;
-  height: 16px;
-  flex: 0 0 auto;
-  color: currentColor;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--edge, var(--border));
+  border-radius: 10px;
+  background: var(--gray-subtle);
+  color: var(--foreground);
+  transition: background var(--motion-base) ease, border-color var(--motion-base) ease;
+}
+
+.statCard:hover .statIcon {
+  border-color: transparent;
+  background: var(--card, #fff);
 }
 
 .field {
@@ -118,7 +152,7 @@
 .activeMarker,
 .marker:hover,
 .marker:focus-visible {
-  color: var(--atlas);
+  color: var(--atlas-ink, var(--atlas));
 }
 
 .activeMarker .diamond,
@@ -210,7 +244,7 @@
 .discover:hover,
 .discover:focus-visible {
   border-bottom-color: var(--atlas);
-  color: var(--atlas);
+  color: var(--atlas-ink, var(--atlas));
 }
 
 .discover:focus-visible {
@@ -324,4 +358,13 @@
     align-items: flex-start;
     flex-direction: column;
   }
+}
+
+/* Floating card: lifts on hover when motion is allowed. */
+@media (prefers-reduced-motion: no-preference) {
+  .statCard:hover { transform: translateY(-4px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .inside { animation: fadeInUp 420ms 120ms var(--ease-out) both; }
 }

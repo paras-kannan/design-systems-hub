@@ -27,9 +27,11 @@
 
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-5); list-style: none; margin: 0; padding: 0; }
 
-.card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--background); }
+.card { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--card, var(--background)); transition: transform var(--motion-base) var(--ease-out), box-shadow var(--motion-base) ease, border-color var(--motion-base) ease; }
+.card:hover { border-color: var(--edge-hover, var(--border-hover)); box-shadow: 0 16px 30px -18px color-mix(in srgb, var(--foreground) 45%, transparent); }
+@media (prefers-reduced-motion: no-preference) { .card:hover { transform: translateY(-4px); } }
 
-.preview { position: relative; aspect-ratio: 3 / 2; background: var(--ds-background-neutral); border-bottom: 1px solid var(--border); }
+.preview { position: relative; aspect-ratio: 3 / 2; background: var(--gray-subtle); border-bottom: 1px solid var(--border); }
 .previewImage { object-fit: contain; }
 .previewPlaceholder { display: block; width: 100%; height: 100%; background: repeating-linear-gradient(135deg, var(--surface), var(--surface) 8px, var(--ds-background-neutral) 8px, var(--ds-background-neutral) 16px); }
 

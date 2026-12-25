@@ -35,7 +35,7 @@
   place-items: center;
   border: 0;
   border-radius: 6px;
-  background: var(--background);
+  background: var(--card, var(--background));
   color: var(--gray-muted);
   cursor: pointer;
   transition: background var(--motion-fast) ease, color var(--motion-fast) ease;
@@ -44,5 +44,5 @@
 .snippet button:hover,
 .snippet button[data-copied="true"] {
   background: color-mix(in srgb, var(--atlas) 10%, var(--background));
-  color: var(--atlas);
+  color: var(--atlas-ink, var(--atlas));
 }

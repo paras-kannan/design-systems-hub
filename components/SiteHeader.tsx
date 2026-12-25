@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { SearchInput } from "./SearchInput";
 import styles from "./SiteHeader.module.css";
 
@@ -19,9 +18,7 @@ export function SiteHeader({
         <div className={styles.links}>
           <Link href="/design-systems">Design systems</Link>
           <Link href="/components">Components</Link>
-          <Link href="/design-systems?q=pattern" onClick={() => onQueryChange?.("pattern")}>Patterns</Link>
-          <Link href="/design-systems?q=foundation" onClick={() => onQueryChange?.("foundation")}>Foundations</Link>
-          <a href="https://github.com/parasulike/design-systems-hub" target="_blank" rel="noopener noreferrer">About <ArrowUpRight size={14} aria-hidden="true" /></a>
+          <Link href="/about">About</Link>
         </div>
         <form className={styles.search} action="/design-systems" role="search">
           <SearchInput

@@ -156,9 +156,10 @@ export const componentsCatalog: CatalogComponent[] = [
   component("Tooling", "Design tokens", "design-tokens", "tag", 84, "Stores named design decisions for reuse across products."),
 ];
 
+// Components no verified system implements are left out of the site. The link
+// builder still reads the full list, so they return once a system matches.
 export function getComponentsCatalog(): CatalogComponent[] {
-  return componentsCatalog.map((component) => ({
-    ...component,
-    systemCount: getVerifiedSystemCount(component.slug),
-  }));
+  return componentsCatalog
+    .map((component) => ({ ...component, systemCount: getVerifiedSystemCount(component.slug) }))
+    .filter((component) => component.systemCount > 0);
 }

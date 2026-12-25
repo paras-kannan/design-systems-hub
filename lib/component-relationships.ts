@@ -3,6 +3,7 @@ import validationJson from "@/scripts/output/component-url-validation.json";
 import buttonScreenshotsJson from "@/scripts/output/button-screenshot-test.json";
 import coverScreenshotsJson from "@/scripts/output/cover-screenshot-matches.json";
 import previewBackgroundsJson from "@/scripts/output/preview-backgrounds.json";
+import capturedCoversJson from "@/scripts/output/covers.json";
 import { getCatalog } from "./catalog";
 
 type RelationshipType = "primary" | "alias" | "specialized";
@@ -82,6 +83,10 @@ const COVER_SCREENSHOTS = new Map(
   ),
 );
 
+// Captured with `npm run covers` using the per site rules in
+// scripts/covers/sites.ts. Only fills gaps: the covers above always win.
+const CAPTURED_COVERS = capturedCoversJson as Record<string, { status: string; image?: string; background?: string }>;
+
 function featureTags(system: ReturnType<typeof getCatalog>[number]): string[] {
   const tags: string[] = [];
   if (system.storybook_url) tags.push("Examples");
@@ -100,8 +105,10 @@ export function getImplementations(componentSlug: string): Implementation[] {
   return getMatchedSystems(componentSlug).map((match) => {
     const system = catalogById.get(match.systemId);
     const key = `${match.systemId}::${match.matchedComponentName}`;
-    const screenshotPath = screenshots?.get(key) ?? COVER_SCREENSHOTS.get(key) ?? null;
-    const sourceBackground = sourceBackgrounds?.get(key) ?? null;
+    const existingCover = screenshots?.get(key) ?? COVER_SCREENSHOTS.get(key);
+    const captured = existingCover ? undefined : CAPTURED_COVERS[key];
+    const screenshotPath = existingCover ?? captured?.image ?? null;
+    const sourceBackground = sourceBackgrounds?.get(key) ?? captured?.background ?? null;
     return {
       ...match,
       screenshotPath,
