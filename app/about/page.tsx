@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 
 const FEEDBACK_URL = "https://tally.so/r/xVZLLy";
 const PORTFOLIO_URL = "https://paraskannan.com";
-const GITHUB_URL = "https://github.com/parasulike";
+const GITHUB_URL = "https://github.com/paras-kannan";
 
 export const metadata: Metadata = {
   title: "About · Design Codex",
