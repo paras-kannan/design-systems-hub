@@ -59,7 +59,7 @@ export default function AboutPage() {
         <section className={styles.section} aria-labelledby="maker-title">
           <h2 id="maker-title">Who made it</h2>
           <p>
-            I&apos;m Paras Kannan, a Staff UX Designer working on enterprise products and design
+            I&apos;m Parasuraman Kannan, a Staff UX Designer working on enterprise products and design
             systems. I like turning complex things into simple tools, and Design Codex is one of them.
             I also make Figma plugins and design system templates.
           </p>
