@@ -27,7 +27,7 @@ export default function SiteFooter() {
           <Link href="/design-systems">Design systems</Link>
           <Link href="/about">About</Link>
           <a
-            href="https://github.com/parasulike/design-systems-hub"
+            href="https://github.com/paras-kannan/design-systems-hub"
             rel="noreferrer"
             target="_blank"
           >
