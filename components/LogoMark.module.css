@@ -1,0 +1,56 @@
+.mark {
+  flex: 0 0 auto;
+  display: block;
+  overflow: visible;
+}
+
+.mark rect {
+  stroke: var(--atlas);
+  stroke-width: 1.8;
+}
+
+.mark circle {
+  fill: var(--atlas);
+  opacity: .3;
+  transform: scale(.7);
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: opacity 90ms ease, transform 90ms ease;
+}
+
+.mark circle[data-on] {
+  opacity: 1;
+  transform: scale(1);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .mark {
+    transition: transform 520ms cubic-bezier(.34, 1.4, .64, 1);
+  }
+
+  a:hover > .mark,
+  a:focus-visible > .mark,
+  .mark:hover {
+    transform: rotate(90deg);
+  }
+
+  .mark[data-intro] rect {
+    stroke-dasharray: 1;
+    animation: draw 700ms cubic-bezier(.65, 0, .35, 1) both;
+  }
+
+  .mark[data-intro] circle {
+    animation: pop 320ms cubic-bezier(.34, 1.56, .64, 1) backwards;
+    animation-delay: calc(520ms + var(--i) * 45ms);
+  }
+}
+
+@keyframes draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes pop {
+  from { transform: scale(0); }
+  to { transform: scale(1); }
+}

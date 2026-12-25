@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { LogoMark } from "./LogoMark";
 import { SearchInput } from "./SearchInput";
 import styles from "./SiteHeader.module.css";
 
@@ -14,7 +15,7 @@ export function SiteHeader({
   return (
     <header className={styles.wrapper}>
       <nav className={styles.nav} aria-label="Primary navigation">
-        <Link href="/" className={styles.logo}><span aria-hidden="true"><em><i /><i /><i /><i /><i /><i /><i /><i /><i /></em></span>Design Codex</Link>
+        <Link href="/" className={styles.logo}><LogoMark intro />Design Codex</Link>
         <div className={styles.links}>
           <Link href="/design-systems">Design systems</Link>
           <Link href="/components">Components</Link>
