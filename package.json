@@ -8,6 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "check:filters": "tsx scripts/check-catalog-filters.ts",
+    "check:covers": "tsx scripts/covers/check-covers.ts",
+    "covers": "tsx scripts/covers/capture.ts",
     "import-awesome": "tsx scripts/import-awesome-design-systems.ts",
     "fetch-live-data": "tsx scripts/fetch-live-data.ts",
     "build-component-urls": "tsx scripts/build-component-urls.ts",
