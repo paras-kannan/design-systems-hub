@@ -4,11 +4,13 @@
 
 **Explore the design systems behind great products.**
 
+**[Visit designcodex.dev](https://designcodex.dev)**
+
 A free, open catalog of 150+ public design systems. Compare their components side by side, see real screenshots from each system's docs, and find out which systems are still alive before you build on them.
 
 ![Design Codex homepage](docs/screenshots/home.png)
 
-[About](#about) · [Features](#features) · [Run it locally](#run-it-locally) · [Contributing](#contributing) · [Feedback](https://tally.so/r/xVZLLy)
+[Live site](https://designcodex.dev) · [About](#about) · [Features](#features) · [Run it locally](#run-it-locally) · [Contributing](#contributing) · [Feedback](https://tally.so/r/xVZLLy)
 
 </div>
 
