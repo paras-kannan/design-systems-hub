@@ -24,7 +24,7 @@
 .snapshotFacts div { min-height: 220px; padding: var(--space-5); display: flex; flex-direction: column; align-items: flex-start; border: 1px solid var(--border); border-radius: var(--radius); background: var(--card, var(--background)); }
 .factIcon { width: 48px; height: 48px; margin-bottom: var(--space-6); padding: 12px; border-radius: 10px; }
 .snapshotFacts div:nth-child(1) .factIcon { background: color-mix(in srgb, var(--ds-success) 10%, white); color: var(--ds-success); }
-.snapshotFacts div:nth-child(2) .factIcon { background: color-mix(in srgb, var(--ds-brand) 10%, white); color: var(--ds-brand); }
+.snapshotFacts div:nth-child(2) .factIcon { background: var(--atlas-soft, color-mix(in srgb, var(--ds-brand) 10%, white)); color: var(--atlas-ink, var(--ds-brand)); }
 .snapshotFacts div:nth-child(3) .factIcon { background: color-mix(in srgb, var(--ds-warning) 10%, white); color: var(--ds-warning); }
 .snapshotFacts dt { color: var(--ds-text-subtle); font-size: .68rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
 .snapshotFacts dd { max-width: 280px; margin: var(--space-3) 0 0; color: var(--foreground); font-size: 1rem; font-weight: 550; line-height: 1.5; }

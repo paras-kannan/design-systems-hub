@@ -52,6 +52,8 @@
 .viewAll:hover,
 .viewAll:focus-visible {
   color: var(--atlas-ink, var(--atlas));
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .viewAll:hover svg,
@@ -239,7 +241,7 @@
 
 .rowLink:hover .rowArrow,
 .rowLink:focus-visible .rowArrow {
-  border-color: var(--foreground);
-  background: var(--foreground);
-  color: var(--card, #fff);
+  border-color: var(--atlas);
+  background: var(--atlas);
+  color: #ffffff;
 }

@@ -31,16 +31,6 @@
   text-align: center;
 }
 
-/* Soft violet glow behind the headline. */
-.copy::before {
-  content: "";
-  position: absolute;
-  inset: -45% -20%;
-  z-index: -1;
-  background: radial-gradient(closest-side, var(--glow, transparent), transparent);
-  pointer-events: none;
-}
-
 .copy h1 {
   max-width: 520px;
   margin: 0 0 var(--space-4);
@@ -70,19 +60,20 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--foreground);
+  border: 1px solid var(--atlas);
   border-radius: 999px;
-  background: var(--foreground);
-  color: var(--background);
+  background: var(--atlas);
+  color: #ffffff;
   font-size: 0.95rem;
   font-weight: 700;
   text-decoration: none;
-  transition: transform var(--motion-fast) var(--ease-out), opacity var(--motion-fast) ease;
+  transition: transform var(--motion-fast) var(--ease-out), background var(--motion-fast) ease;
 }
 
 .primaryAction:hover,
 .primaryAction:focus-visible {
-  opacity: 0.9;
+  border-color: var(--atlas-deep);
+  background: var(--atlas-deep);
 }
 
 @media (prefers-reduced-motion: no-preference) {

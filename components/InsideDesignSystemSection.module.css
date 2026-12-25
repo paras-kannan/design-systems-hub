@@ -13,8 +13,10 @@
 .cardCopy { min-height: 68px; margin-bottom: 24px; }
 .cardCopy h3 { font-size: 20px; font-weight: 500; line-height: 28px; margin: 0 0 4px; }
 .cardCopy p { color: var(--gray-muted); font-size: 14px; line-height: 20px; margin: 0; }
-.systemSource { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 12px; line-height: 20px; color: var(--ds-text-subtle); text-decoration: underline; text-underline-offset: 3px; }
-.systemSource:hover { color: var(--atlas-ink, var(--foreground)); }
+.systemSource { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 12px; line-height: 20px; color: var(--ds-text-subtle); text-decoration: none; text-underline-offset: 3px; transition: color var(--motion-fast) ease; }
+.systemSource svg { transition: transform var(--motion-fast) var(--ease-out); }
+.systemSource:hover, .systemSource:focus-visible { color: var(--atlas-ink, var(--atlas)); text-decoration: underline; }
+.systemSource:hover svg, .systemSource:focus-visible svg { transform: translateX(2px); }
 .spectrumForm { display: grid; align-content: start; gap: 14px; min-height: 294px; padding-top: 4px; }
 .spectrumStatus { min-height: 40px; margin: 0; color: var(--ds-success); font-size: 13px; line-height: 20px; overflow-wrap: anywhere; }
 .materialSpecimen { --material-surface: #ffffff; --material-text: #1f1f1f; --material-accent: #0b57d0; --material-container: #e3e3e3; --material-outline: #747474; min-height: 294px; padding: 20px; border-radius: 8px; background: var(--material-surface); color: var(--material-text); }
