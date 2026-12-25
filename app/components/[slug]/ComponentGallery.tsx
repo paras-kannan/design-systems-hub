@@ -5,6 +5,8 @@ import Image from "next/image";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Implementation } from "@/lib/component-relationships";
 import { Button } from "@/components/Button";
+import { ComponentSpecimen } from "@/components/ComponentSpecimen";
+import type { ComponentSpecimenType } from "@/lib/components-catalog";
 import styles from "./ComponentGallery.module.css";
 import filterStyles from "@/components/FilterBar.module.css";
 
@@ -46,7 +48,7 @@ function PillFilter({ label, options, selected, onChange }: {
   );
 }
 
-export function ComponentGallery({ implementations }: { implementations: Implementation[] }) {
+export function ComponentGallery({ implementations, specimenType }: { implementations: Implementation[]; specimenType: ComponentSpecimenType }) {
   const techOptions = useMemo(() => uniqueSorted(implementations.flatMap((item) => item.tech)), [implementations]);
   const featureOptions = useMemo(() => uniqueSorted(implementations.flatMap((item) => item.features)), [implementations]);
 
@@ -107,7 +109,10 @@ export function ComponentGallery({ implementations }: { implementations: Impleme
                     unoptimized
                   />
                 ) : (
-                  <span className={styles.previewPlaceholder} aria-hidden="true" />
+                  <div className={styles.wireframe}>
+                    <ComponentSpecimen type={specimenType} />
+                    <span className={styles.wireframeLabel}>Wireframe · see docs</span>
+                  </div>
                 )}
               </div>
               <div className={styles.body}>
