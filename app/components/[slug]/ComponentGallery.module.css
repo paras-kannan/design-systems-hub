@@ -33,7 +33,9 @@
 
 .preview { position: relative; aspect-ratio: 3 / 2; background: var(--gray-subtle); border-bottom: 1px solid var(--border); }
 .previewImage { object-fit: contain; }
-.previewPlaceholder { display: block; width: 100%; height: 100%; background: repeating-linear-gradient(135deg, var(--surface), var(--surface) 8px, var(--ds-background-neutral) 8px, var(--ds-background-neutral) 16px); }
+.wireframe { position: absolute; inset: 0; display: grid; }
+.wireframe > div { height: 100%; opacity: .75; }
+.wireframeLabel { position: absolute; left: 12px; bottom: 12px; padding: 3px 9px; border: 1px solid var(--edge, var(--border)); border-radius: 999px; background: var(--card, #fff); color: var(--gray-muted); font-size: .72rem; }
 
 .body { padding: 14px; display: grid; gap: 4px; }
 .nameRow { display: flex; align-items: center; gap: 6px; color: inherit; text-decoration: none; width: fit-content; }
