@@ -6,13 +6,13 @@
 
 **Explore the design systems behind great products.**
 
-**[Visit the live site](https://design-systems-hub.vercel.app)**
+**[Visit the live site](https://designcodex.dev)**
 
 A free, open catalog of 150+ public design systems. Compare their components side by side, see real screenshots from each system's docs, and find out which systems are still alive before you build on them.
 
 ![Design Codex homepage](docs/screenshots/home.png)
 
-[Live site](https://design-systems-hub.vercel.app) · [About](#about) · [Features](#features) · [Feedback](https://tally.so/r/xVZLLy)
+[Live site](https://designcodex.dev) · [About](#about) · [Features](#features) · [Feedback](https://tally.so/r/xVZLLy)
 
 </div>
 
