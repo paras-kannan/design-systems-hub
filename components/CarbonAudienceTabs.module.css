@@ -5,7 +5,7 @@
 .tabs { padding: 3px; display: flex; border: 1px solid var(--border); border-radius: var(--radius); }
 .tabs button { padding: .45rem .8rem; border: 0; border-radius: calc(var(--radius) - 2px); background: transparent; color: var(--gray-muted); cursor: pointer; font: inherit; font-size: .78rem; transition: background var(--motion-fast) ease, color var(--motion-fast) ease, transform var(--motion-fast) var(--ease-out); }
 .tabs button:active { transform: scale(.98); }
-.tabs button[aria-pressed="true"] { background: var(--atlas); color: #ffffff; }
+.tabs button[aria-pressed="true"] { background: var(--atlas-soft, var(--surface)); color: var(--atlas-ink, var(--atlas)); }
 .panel { border-top: 1px solid var(--border); }
 .panel > div, .facts { padding: 1.25rem 0; border-bottom: 1px solid var(--border); }
 .panel h3 { margin-bottom: .45rem; font-size: 1rem; }
@@ -17,7 +17,7 @@
 .health div { display: flex; flex-direction: column; gap: .4rem; }
 .health span { color: var(--gray-muted); font-size: .7rem; }
 .health strong { font-family: var(--font-geist-mono), monospace; font-size: 1.25rem; font-weight: 500; }
-.health div:nth-child(1) strong { color: var(--ds-brand); }
+.health div:nth-child(1) strong { color: var(--atlas-ink, var(--ds-brand)); }
 .health div:nth-child(2) strong { color: var(--ds-success); }
 .health div:nth-child(3) strong { color: var(--ds-warning); }
 .health div:nth-child(4) strong { color: var(--ds-discovery); }
@@ -41,9 +41,10 @@
 .checked { color: var(--gray-muted); font-size: .72rem; }
 .checked { display: block; margin-top: .75rem; }
 .links { display: flex; flex-wrap: wrap; gap: 1.5rem; }
-.links a { display: inline-flex; align-items: center; gap: .4rem; color: var(--ds-text); font-size: .82rem; }
-.links a svg:last-child { transition: color 150ms ease, transform 150ms ease; }
-.links a:hover svg:last-child { color: var(--ds-brand); transform: translate(2px, -2px); }
+.links a { display: inline-flex; align-items: center; gap: .4rem; color: var(--ds-text-subtle); font-size: .82rem; text-decoration: none; text-underline-offset: 3px; transition: color var(--motion-fast) ease; }
+.links a svg:last-child { transition: transform var(--motion-fast) var(--ease-out); }
+.links a:hover, .links a:focus-visible { color: var(--atlas-ink, var(--atlas)); text-decoration: underline; }
+.links a:hover svg:last-child, .links a:focus-visible svg:last-child { transform: translate(2px, -2px); }
 @media (max-width: 640px) {
   .heading { align-items: stretch; flex-direction: column; }
   .tabs button { flex: 1; }
