@@ -73,4 +73,4 @@ Code is released under the [MIT License](LICENSE). Logos, product names and scre
 
 ## Author
 
-Made by [Paras Kannan](https://paraskannan.com), Staff UX Designer. Find more on [GitHub](https://github.com/parasulike).
+Made by [Parasuraman Kannan](https://paraskannan.com), Staff UX Designer. Find more on [GitHub](https://github.com/parasulike).
