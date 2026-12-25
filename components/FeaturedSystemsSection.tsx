@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Package } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import { ResourceIcon, type Resource } from "./ResourceIcon";
 import type { DesignSystem } from "@/lib/types";
 import styles from "./FeaturedSystemsSection.module.css";
 
@@ -19,7 +20,7 @@ const logoOverrides: Record<string, string> = {
 };
 
 function resourceList(system: FeaturedSystem) {
-  const resources: string[] = [];
+  const resources: Resource[] = [];
   if (system.frameworks?.includes("React")) resources.push("React");
   if (system.figma_url) resources.push("Figma");
   if (system.tokens_url || system.token_format) resources.push("Tokens");
@@ -44,7 +45,7 @@ export function FeaturedSystemsSection({ systems, totalCount }: FeaturedSystemsS
 
       <ol className={styles.list}>
         {systems.map((system, index) => (
-          <li className={styles.row} key={system.id}>
+          <li key={system.id}>
             <Link className={styles.rowLink} href={`/design-systems/${system.id}`}>
               <span className={styles.index}>{String(index + 1).padStart(2, "0")}</span>
               {(() => {
@@ -62,7 +63,7 @@ export function FeaturedSystemsSection({ systems, totalCount }: FeaturedSystemsS
               <span className={styles.resources}>
                 {resourceList(system).map((resource) => (
                   <span className={styles.resource} key={resource}>
-                    <Package size={14} strokeWidth={1.6} aria-hidden="true" />
+                    <ResourceIcon resource={resource} size={14} />
                     {resource}
                   </span>
                 ))}

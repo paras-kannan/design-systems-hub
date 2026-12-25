@@ -7,13 +7,14 @@
 .eyebrow { margin: 0; font-size: 24px; font-weight: 700; line-height: 32px; }
 .subtext { margin: 0; color: var(--gray-muted); font-size: 16px; line-height: 24px; }
 .grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
-.card { grid-column: span 2; min-width: 0; padding: 24px; border: 1px solid color-mix(in srgb, var(--border) 62%, var(--background)); border-radius: 8px; }
+.card { grid-column: span 2; min-width: 0; padding: 24px; border: 1px solid var(--edge, var(--border)); border-radius: var(--radius); background: var(--card, transparent); transition: transform var(--motion-base) var(--ease-out), box-shadow var(--motion-base) ease, border-color var(--motion-base) ease; }
+.card:hover { border-color: var(--edge-hover, var(--border-hover)); box-shadow: 0 16px 30px -18px color-mix(in srgb, var(--foreground) 45%, transparent); }
 .wide { grid-column: span 3; }
 .cardCopy { min-height: 68px; margin-bottom: 24px; }
 .cardCopy h3 { font-size: 20px; font-weight: 500; line-height: 28px; margin: 0 0 4px; }
 .cardCopy p { color: var(--gray-muted); font-size: 14px; line-height: 20px; margin: 0; }
 .systemSource { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font-size: 12px; line-height: 20px; color: var(--ds-text-subtle); text-decoration: underline; text-underline-offset: 3px; }
-.systemSource:hover { color: var(--foreground); }
+.systemSource:hover { color: var(--atlas-ink, var(--foreground)); }
 .spectrumForm { display: grid; align-content: start; gap: 14px; min-height: 294px; padding-top: 4px; }
 .spectrumStatus { min-height: 40px; margin: 0; color: var(--ds-success); font-size: 13px; line-height: 20px; overflow-wrap: anywhere; }
 .materialSpecimen { --material-surface: #ffffff; --material-text: #1f1f1f; --material-accent: #0b57d0; --material-container: #e3e3e3; --material-outline: #747474; min-height: 294px; padding: 20px; border-radius: 8px; background: var(--material-surface); color: var(--material-text); }
@@ -58,7 +59,7 @@
 .primerActions [role="status"] { flex: 1 1 100px; min-height: 36px; font-size: 12px; line-height: 18px; color: #1a7f37; }
 .label { display: block; color: var(--ds-text-subtle); font-size: 13px; line-height: 20px; }
 .foundations { display: grid; grid-template-columns: 1fr 1.3fr; gap: 24px; min-height: 232px; }
-.typeSample { display: flex; flex-direction: column; padding: 18px 20px; border-radius: 4px; background: var(--atlas); color: var(--background); }
+.typeSample { display: flex; flex-direction: column; padding: 18px 20px; border-radius: 4px; background: var(--ds-brand); color: #ffffff; }
 .typeSample .label { color: var(--background); }
 .typeSample strong { font-size: 88px; font-weight: 400; line-height: 1.15; }
 .alphabet { margin-top: auto; font-size: 20px; line-height: 24px; font-weight: 500; }
@@ -148,3 +149,14 @@
 @media (max-width: 360px) {
   .card { padding: 16px; }
 }
+
+/* Floating card: lifts on hover when motion is allowed. */
+@media (prefers-reduced-motion: no-preference) {
+  .card:hover { transform: translateY(-4px); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .grid { animation: fadeInUp 420ms 280ms var(--ease-out) both; }
+}
+
+.cardIcon { width: 36px; height: 36px; margin-bottom: 14px; display: grid; place-items: center; border-radius: 10px; background: var(--atlas-soft, var(--gray-subtle)); color: var(--atlas-ink, var(--foreground)); }
