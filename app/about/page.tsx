@@ -4,8 +4,7 @@ import { ButtonLink } from "@/components/Button";
 import { SiteHeader } from "@/components/SiteHeader";
 import styles from "./page.module.css";
 
-// Placeholder until the Tally form exists. Swap in the real form link here.
-const FEEDBACK_URL = "https://tally.so";
+const FEEDBACK_URL = "https://tally.so/r/xVZLLy";
 const PORTFOLIO_URL = "https://paraskannan.com";
 const GITHUB_URL = "https://github.com/parasulike";
 
@@ -76,10 +75,10 @@ export default function AboutPage() {
 
         <section className={styles.section} aria-labelledby="feedback-title">
           <h2 id="feedback-title">Feedback</h2>
-          <p>Spotted wrong data, a missing system, or something confusing? I&apos;d love to hear it.</p>
+          <p>What do you think of Design Codex? I&apos;d love your honest take. It takes 30 seconds.</p>
           <div className={styles.actions}>
             <ButtonLink href={FEEDBACK_URL} {...external} trailingIcon={arrow}>
-              Share feedback
+              Share your thoughts
             </ButtonLink>
           </div>
         </section>
