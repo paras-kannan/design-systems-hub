@@ -6,6 +6,7 @@ import type { CatalogComponent } from "@/lib/components-catalog";
 import { ComponentCard } from "./ComponentCard";
 import { SearchInput } from "./SearchInput";
 import { Button } from "./Button";
+import { MobileFilters } from "./MobileFilters";
 import styles from "./ComponentsGrid.module.css";
 import filterStyles from "./FilterBar.module.css";
 
@@ -116,11 +117,22 @@ export function ComponentsGrid({ components }: { components: CatalogComponent[] 
         </div>
         <CategoryFilter categories={categoryOptions} selected={categories} onChange={setCategories} />
         {categories.length > 0 && (
-          <Button hierarchy="tertiaryGray" onClick={() => setCategories([])}>
+          <Button className={filterStyles.desktopOnly} hierarchy="tertiaryGray" onClick={() => setCategories([])}>
             Clear filters
           </Button>
         )}
         <SortMenu sort={sort} onChange={setSort} />
+        <MobileFilters
+          groups={[{
+            label: "Category",
+            options: categoryOptions.map(([value, count]) => ({ value, label: value, count })),
+            selected: categories,
+            onChange: setCategories,
+          }]}
+          resultCount={filtered.length}
+          onClear={() => setCategories([])}
+          sort={{ value: sort, options: SORT_OPTIONS, onChange: setSort }}
+        />
       </div>
       {filtered.length === 0 ? (
         <p className={styles.empty}>No components match your search.</p>

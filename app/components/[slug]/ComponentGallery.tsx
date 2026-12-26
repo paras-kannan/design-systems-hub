@@ -9,6 +9,7 @@ import { ComponentSpecimen } from "@/components/ComponentSpecimen";
 import type { ComponentSpecimenType } from "@/lib/components-catalog";
 import styles from "./ComponentGallery.module.css";
 import filterStyles from "@/components/FilterBar.module.css";
+import { MobileFilters } from "@/components/MobileFilters";
 
 function uniqueSorted(values: string[]): string[] {
   return Array.from(new Set(values)).sort((a, b) => a.localeCompare(b));
@@ -83,10 +84,18 @@ export function ComponentGallery({ implementations, specimenType }: { implementa
           {techOptions.length > 0 && <PillFilter label="Tech" options={techOptions} selected={activeTech} onChange={setActiveTech} />}
           {featureOptions.length > 0 && <PillFilter label="Resources" options={featureOptions} selected={activeFeatures} onChange={setActiveFeatures} />}
           {activeCount > 0 && (
-            <Button hierarchy="tertiaryGray" onClick={() => { setActiveTech([]); setActiveFeatures([]); }}>
+            <Button className={filterStyles.desktopOnly} hierarchy="tertiaryGray" onClick={() => { setActiveTech([]); setActiveFeatures([]); }}>
               Clear filters
             </Button>
           )}
+          <MobileFilters
+            groups={[
+              { label: "Tech", options: techOptions.map((value) => ({ value, label: value })), selected: activeTech, onChange: setActiveTech },
+              { label: "Resources", options: featureOptions.map((value) => ({ value, label: value })), selected: activeFeatures, onChange: setActiveFeatures },
+            ].filter((group) => group.options.length > 0)}
+            resultCount={filtered.length}
+            onClear={() => { setActiveTech([]); setActiveFeatures([]); }}
+          />
         </div>
       )}
 

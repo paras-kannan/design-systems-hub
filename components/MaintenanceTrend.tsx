@@ -1,3 +1,7 @@
+"use client";
+
+import { useEffect, useRef, useState, type SyntheticEvent } from "react";
+import { createPortal } from "react-dom";
 import type { CommitWeek } from "@/lib/types";
 import styles from "./MaintenanceTrend.module.css";
 
@@ -16,7 +20,40 @@ function levelFor(commits: number, max: number) {
   return 1;
 }
 
+const DAY_LABELS = ["", "Mon", "", "Wed", "", "Fri", ""];
+
 export function MaintenanceTrend({ commits: rawCommits }: { commits: CommitWeek[] | null }) {
+  const scrollerRef = useRef<HTMLDivElement>(null);
+  const [tip, setTip] = useState<{ text: string; x: number; y: number } | null>(null);
+
+  // Open on the newest weeks, like GitHub's contribution graph.
+  useEffect(() => {
+    const scroller = scrollerRef.current;
+    if (scroller) scroller.scrollLeft = scroller.scrollWidth;
+  }, []);
+
+  // One fixed-position tooltip for the whole chart, so the scroll box can't clip it.
+  const showTip = (event: SyntheticEvent) => {
+    const cell = (event.target as HTMLElement).closest<HTMLElement>("[data-tip]");
+    if (!cell) return setTip(null);
+    const rect = cell.getBoundingClientRect();
+    const x = Math.min(Math.max(rect.left + rect.width / 2, 90), window.innerWidth - 90);
+    setTip({ text: cell.dataset.tip ?? "", x, y: rect.top });
+  };
+  const hideTip = () => setTip(null);
+
+  // The tooltip is position: fixed, so any scroll (page or chart) or resize would strand it.
+  useEffect(() => {
+    if (!tip) return;
+    const hide = () => setTip(null);
+    window.addEventListener("scroll", hide, { capture: true, passive: true });
+    window.addEventListener("resize", hide);
+    return () => {
+      window.removeEventListener("scroll", hide, { capture: true });
+      window.removeEventListener("resize", hide);
+    };
+  }, [tip]);
+
   const commits = rawCommits?.filter((week) => typeof week.week === "string") ?? null;
   if (!commits || commits.length === 0) {
     return (
@@ -30,58 +67,53 @@ export function MaintenanceTrend({ commits: rawCommits }: { commits: CommitWeek[
   const max = Math.max(...commits.flatMap((week) => week.days ?? []), 1);
   const totalCommits = commits.reduce((sum, week) => sum + week.commits, 0);
 
-  // Trailing 12-month window, oldest to newest, ending at the current month.
-  const monthLabels: { label: string; column: number }[] = [];
+  // Label the first week of each month. A partial leading month would collide with the next label.
+  const labels = new Map<number, string>();
   let lastMonth = "";
-
   commits.forEach((week, index) => {
     const month = MONTH_FORMAT.format(new Date(`${week.week}T00:00:00Z`));
-
-    if (month !== lastMonth) {
-      lastMonth = month;
-      monthLabels.push({ label: month, column: index + 1 });
-    }
+    if (month !== lastMonth) labels.set(index, (lastMonth = month));
   });
-
-  const columnTemplate = `repeat(${commits.length}, var(--trend-cell))`;
+  const [first, second] = labels.keys();
+  if (second !== undefined && second - first < 3) labels.delete(first);
 
   return (
     <div className={styles.wrap}>
-      <p className={styles.caption}>Commit activity, last 12 months</p>
-      <div className={styles.calendar}>
-        <div className={styles.months} style={{ gridTemplateColumns: columnTemplate }}>
-          {monthLabels.map((entry) => (
-            <span key={entry.label + entry.column} className={styles.monthLabel} style={{ gridColumnStart: entry.column }}>
-              {entry.label}
-            </span>
-          ))}
+      <p className={styles.caption}>
+        Commit activity, last 12 months
+      </p>
+      <div className={styles.chart} style={{ "--weeks": commits.length } as React.CSSProperties}>
+        <div className={styles.days} aria-hidden="true">
+          <span className={styles.monthLabel} />
+          {DAY_LABELS.map((day, index) => <span key={index}>{day}</span>)}
         </div>
-        <div className={styles.grid} style={{ gridTemplateColumns: columnTemplate }}>
-          {commits.map((week) => {
-            const start = new Date(`${week.week}T00:00:00Z`);
-            return (
-              <div key={week.week} className={styles.weekColumn}>
-                {Array.from({ length: DAYS_PER_WEEK }, (_, day) => {
-                  const commits = week.days[day] ?? 0;
-                  const date = new Date(start.getTime() + day * DAY_MS);
-                  const label = `Week of ${DATE_FORMAT.format(date)}: ${commits} commits`;
-                  return (
-                    <div
-                      key={day}
-                      className={styles.cell}
-                      data-level={levelFor(commits, max)}
-                      tabIndex={0}
-                      aria-label={label}
-                    >
-                      <span className={styles.tooltip}>{label}</span>
-                    </div>
-                  );
-                })}
-              </div>
-            );
-          })}
+        <div
+          ref={scrollerRef}
+          className={styles.scroller}
+          onPointerOver={showTip}
+          onPointerLeave={hideTip}
+          onFocus={showTip}
+          onBlur={hideTip}
+        >
+          <div className={styles.grid}>
+            {commits.map((week, index) => {
+              const start = new Date(`${week.week}T00:00:00Z`);
+              return (
+                <div key={week.week} className={styles.weekColumn}>
+                  <span className={styles.monthLabel}>{labels.get(index)}</span>
+                  {Array.from({ length: DAYS_PER_WEEK }, (_, day) => {
+                    const commits = week.days[day] ?? 0;
+                    const label = `${commits} ${commits === 1 ? "commit" : "commits"} on ${DATE_FORMAT.format(new Date(start.getTime() + day * DAY_MS))}`;
+                    return <div key={day} className={styles.cell} data-level={levelFor(commits, max)} data-tip={label} tabIndex={0} aria-label={label} />;
+                  })}
+                </div>
+              );
+            })}
+          </div>
         </div>
       </div>
+      {/* Portal to body: the section's reveal animation transform would otherwise anchor position: fixed to it. */}
+      {tip && createPortal(<span role="tooltip" className={styles.tooltip} style={{ left: tip.x, top: tip.y }}>{tip.text}</span>, document.body)}
       <div className={styles.footer}>
         <p className={styles.total}>{totalCommits} commits in the last year</p>
         <div className={styles.legend}>
