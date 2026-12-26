@@ -29,7 +29,7 @@
 .snapshotFacts dt { color: var(--ds-text-subtle); font-size: .68rem; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; }
 .snapshotFacts dd { max-width: 280px; margin: var(--space-3) 0 0; color: var(--foreground); font-size: 1rem; font-weight: 550; line-height: 1.5; }
 .maintenanceGrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); overflow: hidden; border: 1px solid var(--border); border-radius: var(--radius); }
-.maintenancePane { min-width: 0; min-height: 220px; overflow-x: auto; padding: var(--space-5); border-right: 1px solid var(--border); }
+.maintenancePane { min-width: 0; min-height: 220px; padding: var(--space-5); border-right: 1px solid var(--border); }
 .maintenancePane:last-child { border-right: 0; }
 
 @media (max-width: 1100px) {
@@ -125,7 +125,16 @@
   .patterns a { min-height: 0; }
   .technical dl { grid-template-columns: 1fr; }
   .technical dl div, .technical dl div:nth-child(3n), .technical dl div:nth-child(2n) { border-right: 0; border-bottom: 1px solid var(--border); }
+  .technical dl div:nth-last-child(-n + 2) { border-bottom: 1px solid var(--border); }
   .technical dl div:last-child { border-bottom: 0; }
+  /* Phone rhythm: halve section gaps, drop desktop min-heights that leave dead space */
+  .snapshot, .section { padding: var(--space-7) 0; }
+  .sectionHeading { margin-bottom: var(--space-5); }
+  .snapshotFacts div, .referenceGrid > a, .resourceLinks a, .decision article, .technical dl div { min-height: 0; }
+  .factIcon { margin-bottom: var(--space-4); }
+  .referenceGrid small { margin-top: var(--space-4); }
+  .resourceLinks h3 { margin-top: var(--space-4); }
+  .decision p { margin-top: var(--space-3); }
 }
 @media (prefers-reduced-motion: reduce) {
   .patterns a:hover, .patterns a:hover .patternIcon, .referenceGrid > a:hover svg, .patterns a:hover .patternTop svg, .actions a:hover svg:last-child { transform: none; }
