@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "Design systems",
-  description: "Browse 155+ public design systems by resources, frameworks, guidance and maintenance health.",
+  description: "Browse and filter 155+ public design systems by resources, frameworks, Figma kits, tokens, guidance and maintenance health to find the right reference.",
 };
 
 export default async function DesignSystemsPage({

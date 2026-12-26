@@ -6,7 +6,7 @@ import styles from "./page.module.css";
 
 export const metadata: Metadata = {
   title: "Components",
-  description: "Browse common UI components and see how they're designed across leading design systems.",
+  description: "Browse common UI components like buttons, modals and tabs, and compare how they're named, designed and built across leading design systems.",
 };
 
 export default function ComponentsPage() {

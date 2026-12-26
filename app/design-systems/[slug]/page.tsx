@@ -84,11 +84,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const system = getCatalog().find((item) => item.id === slug);
   if (!system) return {};
   const title = system.company && system.company !== system.name ? `${system.name} by ${system.company}` : system.name;
+  const description = `${system.description} See its components, tokens, Figma kit, frameworks and maintenance health.`;
   return {
     title,
-    description: system.description,
+    description,
     alternates: { canonical: `/design-systems/${system.id}` },
-    openGraph: { title, description: system.description, url: `/design-systems/${system.id}`, siteName: "Design Codex", images: "/opengraph-image.png" },
+    openGraph: { title, description, url: `/design-systems/${system.id}`, siteName: "Design Codex", images: "/opengraph-image.png" },
   };
 }
 
