@@ -7,8 +7,7 @@
 .eyebrow { margin: 0; font-size: 24px; font-weight: 700; line-height: 32px; }
 .subtext { margin: 0; color: var(--gray-muted); font-size: 16px; line-height: 24px; }
 .grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
-.card { grid-column: span 2; min-width: 0; padding: 24px; border: 1px solid var(--edge, var(--border)); border-radius: var(--radius); background: var(--card, transparent); transition: transform var(--motion-base) var(--ease-out), box-shadow var(--motion-base) ease, border-color var(--motion-base) ease; }
-.card:hover { border-color: var(--edge-hover, var(--border-hover)); box-shadow: 0 16px 30px -18px color-mix(in srgb, var(--foreground) 45%, transparent); }
+.card { grid-column: span 2; min-width: 0; padding: 24px; border: 1px solid var(--edge, var(--border)); border-radius: var(--radius); background: var(--card, transparent); }
 .wide { grid-column: span 3; }
 .cardCopy { min-height: 68px; margin-bottom: 24px; }
 .cardCopy h3 { font-size: 20px; font-weight: 500; line-height: 28px; margin: 0 0 4px; }
@@ -152,10 +151,6 @@
   .card { padding: 16px; }
 }
 
-/* Floating card: lifts on hover when motion is allowed. */
-@media (prefers-reduced-motion: no-preference) {
-  .card:hover { transform: translateY(-4px); }
-}
 
 @media (prefers-reduced-motion: no-preference) {
   .grid { animation: fadeInUp 420ms 280ms var(--ease-out) both; }

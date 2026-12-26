@@ -35,18 +35,14 @@ async function main() {
   const ratio = contrast(eyebrow, paper);
   expect(ratio >= 4.5, `/ hero eyebrow contrast ${ratio.toFixed(2)} is below 4.5`);
 
-  // Cards lift on hover, unless the visitor asked for reduced motion.
+  // Stat cards aren't links: hover tints with a gradient but never lifts or casts a shadow.
   const stat = "[class*='statCard']";
   await page.hover(stat);
   await page.waitForTimeout(400);
-  expect((await style(page, stat, "transform")) !== "none", "/ stat card does not lift on hover");
-
-  const calm = await browser.newPage({ viewport: { width: 1280, height: 900 }, reducedMotion: "reduce" });
-  await calm.goto(`${base}/`, { waitUntil: "networkidle" });
-  await calm.hover(stat);
-  await calm.waitForTimeout(400);
-  expect((await style(calm, stat, "transform")) === "none", "/ stat card moves despite reduced motion");
-  await calm.close();
+  expect((await style(page, stat, "transform")) === "none", "/ stat card lifts on hover (reads as clickable)");
+  expect((await style(page, stat, "box-shadow")) === "none", "/ stat card casts a shadow on hover (reads as clickable)");
+  const glow = await page.$eval(stat, (el) => getComputedStyle(el, "::before").opacity);
+  expect(glow === "1", "/ stat card hover gradient is missing");
 
   const phone = await browser.newPage({ viewport: { width: 375, height: 800 } });
   await phone.goto(`${base}/`, { waitUntil: "networkidle" });
