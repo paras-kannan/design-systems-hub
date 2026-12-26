@@ -8,7 +8,7 @@
 
 **[Visit the live site](https://designcodex.dev)**
 
-A free, open catalog of 150+ public design systems. Compare their components side by side, see real screenshots from each system's docs, and find out which systems are still alive before you build on them.
+A free, open catalog of 155+ public design systems. Compare their components side by side, see real screenshots from each system's docs, and find out which systems are still alive before you build on them.
 
 ![Design Codex homepage](docs/screenshots/home.png)
 
@@ -29,7 +29,7 @@ Design Codex answers those on one page. It is built for designers and developers
 
 ## Features
 
-### Browse 150+ design systems
+### Browse 155+ design systems
 
 Filter by resources (Figma, React, tokens, GitHub), technology, guidance and what each system is best suited for. Every card shows a maintenance signal, so abandoned systems are easy to spot.
 
