@@ -147,7 +147,7 @@ export function CatalogView({
       <div ref={stickySentinelRef} className={styles.stickySentinel} aria-hidden="true" />
       <div className={styles.stickyControls} data-stuck={isControlsStuck}>
         <CatalogSearch systems={systems} query={filters.query} onChange={(query) => setFilters({ ...filters, query })} />
-        <FilterBar systems={systems} filters={filters} onChange={setFilters} view={view} onViewChange={setView} />
+        <FilterBar systems={systems} filters={filters} onChange={setFilters} view={view} onViewChange={setView} resultCount={filtered.length} />
       </div>
       <div className={styles.results}>
         {filtered.length === 0 ? (

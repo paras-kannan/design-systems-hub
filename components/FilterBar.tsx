@@ -1,6 +1,7 @@
 import { Check, ChevronDown, LayoutGrid, List, Search } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { Button } from "@/components/Button";
+import { MobileFilters, type MobileFilterGroup } from "@/components/MobileFilters";
 import type { DesignSystem } from "@/lib/types";
 import {
   BEST_FOR_OPTIONS, GUIDANCE_OPTIONS, RESOURCE_OPTIONS, systemValues,
@@ -68,14 +69,26 @@ function FilterMenu({ label, group, options, systems, filters, onChange }: {
   );
 }
 
-export function FilterBar({ systems, filters, onChange, view, onViewChange }: {
-  systems: DesignSystem[]; filters: CatalogFilters; onChange: (filters: CatalogFilters) => void;
+export function FilterBar({ systems, filters, onChange, view, onViewChange, resultCount }: {
+  systems: DesignSystem[]; filters: CatalogFilters; onChange: (filters: CatalogFilters) => void; resultCount: number;
   view?: "grid" | "list"; onViewChange?: (view: "grid" | "list") => void;
 }) {
   const toolbarRef = useRef<HTMLDivElement>(null);
   const technology = Array.from(new Set(systems.flatMap((system) => system.frameworks))).sort().map((value) => [value, value] as const);
   const activeCount = filters.resources.length + filters.technology.length + filters.guidance.length + filters.bestFor.length;
   const sortLabel = SORT_OPTIONS.find(([value]) => value === filters.sort)?.[1];
+  const clearFilters = () => onChange({ ...filters, resources: [], technology: [], guidance: [], bestFor: [] });
+  const mobileGroups: MobileFilterGroup[] = ([
+    ["Resources", "resources", RESOURCE_OPTIONS], ["Technology", "technology", technology],
+    ["Guidance", "guidance", GUIDANCE_OPTIONS], ["Best suited for", "bestFor", BEST_FOR_OPTIONS],
+  ] as const).map(([label, group, options]) => ({
+    label,
+    options: options.map(([value, optionLabel]) => ({
+      value, label: optionLabel, count: systems.filter((system) => systemValues(system, group).includes(value)).length,
+    })),
+    selected: filters[group],
+    onChange: (selected) => onChange({ ...filters, [group]: selected }),
+  }));
 
   useEffect(() => {
     const closeOpenMenus = (event: PointerEvent) => {
@@ -89,6 +102,12 @@ export function FilterBar({ systems, filters, onChange, view, onViewChange }: {
 
   return (
     <div ref={toolbarRef} className={styles.toolbar}>
+      <MobileFilters
+        groups={mobileGroups}
+        resultCount={resultCount}
+        onClear={clearFilters}
+        sort={{ value: filters.sort, options: SORT_OPTIONS, onChange: (sort) => onChange({ ...filters, sort }) }}
+      />
       <div className={styles.filters}>
         <FilterMenu label="Resources" group="resources" options={RESOURCE_OPTIONS} systems={systems} filters={filters} onChange={onChange} />
         <FilterMenu label="Technology" group="technology" options={technology} systems={systems} filters={filters} onChange={onChange} />
@@ -97,7 +116,7 @@ export function FilterBar({ systems, filters, onChange, view, onViewChange }: {
         {activeCount > 0 && (
           <Button
             hierarchy="tertiaryGray"
-            onClick={() => onChange({ ...filters, resources: [], technology: [], guidance: [], bestFor: [] })}
+            onClick={clearFilters}
           >
             Clear all
           </Button>
