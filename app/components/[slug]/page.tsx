@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { ArrowLeft } from "lucide-react";
 import { notFound } from "next/navigation";
 import { ButtonLink } from "@/components/Button";
@@ -10,6 +11,20 @@ import styles from "./page.module.css";
 
 export function generateStaticParams() {
   return getComponentsCatalog().map((component) => ({ slug: component.slug }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const component = getComponentsCatalog().find((item) => item.slug === slug);
+  if (!component) return {};
+  const title = `${component.name} component`;
+  const description = `${component.description} Compare how ${component.systemCount} design systems build it.`;
+  return {
+    title,
+    description,
+    alternates: { canonical: `/components/${component.slug}` },
+    openGraph: { title, description, url: `/components/${component.slug}`, siteName: "Design Codex", images: "/opengraph-image.png" },
+  };
 }
 
 export default async function ComponentDetailPage({

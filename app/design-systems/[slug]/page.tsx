@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { ArrowLeft, ArrowUpRight, BookOpen, Boxes, Braces, Briefcase, Code2, Diamond, FileCheck2, Inbox, LockKeyhole, PackageOpen, PanelsTopLeft, RefreshCw, TriangleAlert, type LucideIcon } from "lucide-react";
 import { notFound } from "next/navigation";
@@ -76,6 +77,19 @@ const PATTERNS = [
 
 export function generateStaticParams() {
   return getCatalog().map((system) => ({ slug: system.id }));
+}
+
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const system = getCatalog().find((item) => item.id === slug);
+  if (!system) return {};
+  const title = system.company && system.company !== system.name ? `${system.name} by ${system.company}` : system.name;
+  return {
+    title,
+    description: system.description,
+    alternates: { canonical: `/design-systems/${system.id}` },
+    openGraph: { title, description: system.description, url: `/design-systems/${system.id}`, siteName: "Design Codex", images: "/opengraph-image.png" },
+  };
 }
 
 export default async function DesignSystemPage({

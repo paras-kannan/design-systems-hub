@@ -1,7 +1,13 @@
+import type { Metadata } from "next";
 import { CatalogView } from "@/components/CatalogView";
 import { SiteHeader } from "@/components/SiteHeader";
 import { getCatalog } from "@/lib/catalog";
 import styles from "./page.module.css";
+
+export const metadata: Metadata = {
+  title: "Design systems",
+  description: "Browse 155+ public design systems by resources, frameworks, guidance and maintenance health.",
+};
 
 export default async function DesignSystemsPage({
   searchParams,
