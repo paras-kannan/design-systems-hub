@@ -4,7 +4,11 @@ import { InsideCodexSection } from "@/components/InsideCodexSection";
 import { InsideDesignSystemSection } from "@/components/InsideDesignSystemSection";
 import { FeaturedSystemsSection } from "@/components/FeaturedSystemsSection";
 
-const editorialFeaturedIds = ["github-primer", "adobe-spectrum", "shopify-polaris", "carbon"];
+const editorialFeaturedIds = [
+  "github-primer", "adobe-spectrum", "shopify-polaris", "carbon", "google-material-design",
+  "atlassian-design-system", "fluent-ui", "aws-cloudscape-design-system", "patternfly",
+  "salesforce-lightning-design-system", "gov-uk-design-system", "gitlab-design-system-pajamas",
+];
 
 export default function Home() {
   const featuredIds = [
