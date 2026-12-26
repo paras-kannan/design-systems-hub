@@ -9,7 +9,7 @@ const PORTFOLIO_URL = "https://paraskannan.com";
 const GITHUB_URL = "https://github.com/paras-kannan";
 
 export const metadata: Metadata = {
-  title: "About · Design Codex",
+  title: "About",
   description: "Why Design Codex exists, who made it, and how to share feedback.",
 };
 

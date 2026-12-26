@@ -8,8 +8,11 @@ import "./globals.css";
 const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
 
 export const metadata: Metadata = {
-  title: "Design Codex",
+  metadataBase: new URL("https://designcodex.dev"),
+  title: { default: "Design Codex", template: "%s · Design Codex" },
   description: "A visual field guide to public design systems.",
+  openGraph: { siteName: "Design Codex", type: "website" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({

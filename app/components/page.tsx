@@ -5,7 +5,7 @@ import { getComponentsCatalog } from "@/lib/components-catalog";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
-  title: "Components · Design Codex",
+  title: "Components",
   description: "Browse common UI components and see how they're designed across leading design systems.",
 };
 
