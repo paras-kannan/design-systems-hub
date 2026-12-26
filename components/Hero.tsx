@@ -84,7 +84,7 @@ export function Hero({
           <div className={styles.copy}>
             <p className={styles.eyebrow}>Design systems, decoded</p>
             <h1>Explore the systems behind great products.</h1>
-            <p>Research 150+ design systems across foundations, components, patterns, guidance, and code.</p>
+            <p>Research 155+ design systems across foundations, components, patterns, guidance, and code.</p>
             <div className={styles.actions}>
               <Link className={styles.primaryAction} href="/design-systems">
                 Browse systems
