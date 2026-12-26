@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const component = getComponentsCatalog().find((item) => item.slug === slug);
   if (!component) return {};
   const title = `${component.name} component`;
-  const description = `${component.description} Compare how ${component.systemCount} design systems build it.`;
+  const description = `${component.description} Compare how ${component.systemCount} design systems name, design and build the ${component.name.toLowerCase()} component, side by side.`;
   return {
     title,
     description,

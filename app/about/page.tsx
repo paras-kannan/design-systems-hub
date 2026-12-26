@@ -10,7 +10,7 @@ const GITHUB_URL = "https://github.com/paras-kannan";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "Why Design Codex exists, who made it, and how to share feedback.",
+  description: "Why Design Codex exists, who made it, how the catalog of public design systems is researched, and how to share feedback or suggest a system.",
 };
 
 const external = { target: "_blank", rel: "noopener noreferrer" };
