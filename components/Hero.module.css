@@ -85,6 +85,7 @@
 .ecosystem {
   --grid-width: min(100%, 1520px);
   --grid-height: 456px;
+  --grid-motion: 360ms cubic-bezier(.2, .8, .2, 1);
   position: absolute;
   inset: 0;
   z-index: 1;
@@ -105,7 +106,12 @@
   background-size: 5% 16.6667%;
   mask-image: radial-gradient(ellipse at 50% 50%, #000 0 52%, transparent 78%);
   transform: translate(-50%, -50%);
+  transition: background-size var(--grid-motion);
 }
+
+/* Hovering any logo doubles the grid density (20x6 -> 40x12). */
+.ecosystem:has(.systemLogo:hover)::before,
+.ecosystem:has(.systemLogo:focus-visible)::before { background-size: 2.5% 8.3333%; }
 
 .ecosystem::after {
   content: "";
@@ -179,27 +185,59 @@
   top: 50%;
   z-index: 3;
   display: grid;
-  grid-template-columns: repeat(20, minmax(0, 1fr));
-  grid-template-rows: repeat(6, minmax(0, 1fr));
+  grid-template-columns: repeat(40, minmax(0, 1fr));
+  grid-template-rows: repeat(12, minmax(0, 1fr));
   gap: 0;
   transform: translate(-50%, -50%);
 }
 
+/* Experiment: hovered cell grows inside the grid (tracks resize) and fills white. */
 .systemLogo {
   --accent: var(--atlas);
   --scale: 1;
-  grid-column: var(--column);
-  grid-row: var(--row);
+  grid-column: var(--gc) / span 2;
+  grid-row: var(--gr) / span 2;
   min-width: 0;
   width: 100%;
   height: 100%;
   position: relative;
   display: grid;
   place-items: center;
+  align-content: center;
+  gap: 10px;
+  overflow: hidden;
+  isolation: isolate;
   color: var(--foreground);
-  transform: scale(var(--scale));
-  transition: opacity var(--motion-base) ease, transform var(--motion-base) var(--ease-out);
+  transition: opacity var(--motion-base) ease;
 }
+
+.systemLogo:hover,
+.systemLogo:focus-visible {
+  grid-column: var(--hc) / span 4;
+  grid-row: var(--hr) / span 4;
+}
+
+/* White fill grows from the logo's own cell; the hit area itself never animates (no hover flicker). */
+.systemLogo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: 2px;
+  background: var(--card, #fff);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--atlas) 22%, transparent);
+  opacity: 0;
+  pointer-events: none;
+}
+.systemLogo:hover::before,
+.systemLogo:focus-visible::before { opacity: 1; animation: cellGrow var(--grid-motion) both; }
+@keyframes cellGrow { from { opacity: 0; transform: scale(.5); } }
+
+/* Other logos shrink to sit in the finer grid. */
+.systemIndex:has(.systemLogo:hover) .systemLogo:not(:hover),
+.systemIndex:has(.systemLogo:focus-visible) .systemLogo:not(:focus-visible) { grid-column: var(--sc) / span 1; grid-row: var(--sr) / span 1; }
+.systemIndex:has(.systemLogo:hover) .systemLogo:not(:hover) img,
+.systemIndex:has(.systemLogo:focus-visible) .systemLogo:not(:focus-visible) img { width: calc(22px * var(--scale)); height: calc(22px * var(--scale)); }
 
 .systemIndex:has(.systemLogo:hover) .systemLogo,
 .systemIndex:has(.systemLogo:focus-visible) .systemLogo {
@@ -210,18 +248,14 @@
 .systemLogo:focus-visible {
   z-index: 4;
   opacity: 1 !important;
+  outline: 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .systemLogo:hover,
-  .systemLogo:focus-visible { transform: scale(calc(var(--scale) + 0.04)); }
-  .systemLogo:hover img,
-  .systemLogo:focus-visible img { transform: translateY(-6px); }
-}
 
 .systemLogo img {
-  width: 40px;
-  height: 40px;
+  position: relative;
+  width: calc(40px * var(--scale));
+  height: calc(40px * var(--scale));
   object-fit: contain;
   filter: grayscale(1) saturate(0) contrast(0.92);
   opacity: 0.58;
@@ -248,36 +282,17 @@
 .systemLogo:nth-child(4n + 4) img { animation-duration: 12s; }
 
 .systemMeta {
-  width: 148px;
-  position: absolute;
-  top: calc(100% - 8px);
-  left: 50%;
-  padding: 8px 10px;
-  display: grid;
+  width: 140px;
+  display: none;
   justify-items: center;
   gap: 2px;
-  border: 1px solid var(--edge, transparent);
-  border-radius: 10px;
-  background: color-mix(in srgb, var(--card, var(--background)) 88%, transparent);
-  backdrop-filter: blur(12px);
-  box-shadow: 0 12px 24px -14px color-mix(in srgb, var(--foreground) 40%, transparent);
-  opacity: 0;
   text-align: center;
-  transform: translateX(-50%) translateY(4px);
-  transition: opacity var(--motion-fast) ease, transform var(--motion-fast) ease;
-  pointer-events: none;
 }
 
 .systemLogo:hover .systemMeta,
-.systemLogo:focus-visible .systemMeta {
-  opacity: 1;
-  transform: translateX(-50%) translateY(0);
-}
-
-.systemLogo:nth-last-child(-n + 3) .systemMeta {
-  top: auto;
-  bottom: calc(100% - 8px);
-}
+.systemLogo:focus-visible .systemMeta { display: grid; animation: metaIn 220ms 120ms var(--ease-out) both; }
+@keyframes metaIn { from { opacity: 0; transform: translateY(4px); } }
+.systemLogo:focus-visible { box-shadow: inset 0 0 0 2px var(--atlas); }
 
 .systemMeta strong {
   color: var(--foreground);
@@ -295,9 +310,7 @@
   text-transform: capitalize;
 }
 
-.systemMeta small {
-  margin-bottom: 4px;
-}
+.systemMeta strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
 @media (prefers-reduced-motion: no-preference) {
   .copy,
@@ -417,6 +430,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ecosystem { --grid-motion: 0s; }
   .copy,
   .ecosystem,
   .traces i,

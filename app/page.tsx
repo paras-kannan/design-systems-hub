@@ -18,7 +18,7 @@ export default function Home() {
     "patternfly",
     "google-material-design",
     "alibaba-ant-design",
-    "amplify-ui",
+    "gitlab-design-system-pajamas",
     "apple-developer-design-guidelines",
     "chakra-ui",
     "gov-uk-design-system",
