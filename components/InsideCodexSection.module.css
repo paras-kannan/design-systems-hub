@@ -35,13 +35,9 @@
   border-radius: var(--radius);
   background: var(--card, transparent);
   color: var(--foreground);
-  transition: transform var(--motion-base) var(--ease-out), box-shadow var(--motion-base) ease, border-color var(--motion-base) ease;
 }
 
-.statCard:hover {
-  border-color: var(--edge-hover, var(--border-hover));
-  box-shadow: 0 16px 30px -18px color-mix(in srgb, var(--foreground) 45%, transparent);
-}
+/* Stat cards aren't links: hover only tints (gradient), no lift or shadow that would suggest a click. */
 
 .statCard::before {
   content: "";
@@ -361,9 +357,6 @@
 }
 
 /* Floating card: lifts on hover when motion is allowed. */
-@media (prefers-reduced-motion: no-preference) {
-  .statCard:hover { transform: translateY(-4px); }
-}
 
 @media (prefers-reduced-motion: no-preference) {
   .inside { animation: fadeInUp 420ms 120ms var(--ease-out) both; }
